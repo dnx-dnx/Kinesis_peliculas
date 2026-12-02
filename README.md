@@ -1,0 +1,53 @@
+# KYNESIS — plantilla para GitHub Pages
+
+Plantilla inicial de una plataforma audiovisual con catálogo por géneros y reproductor integrado mediante enlaces externos.
+
+## Publicación en GitHub Pages
+1. Sube el contenido de esta carpeta a la raíz de tu repositorio (o reemplaza los archivos de una carpeta dedicada).
+2. En GitHub, abre Settings → Pages.
+3. Selecciona la rama y la carpeta donde subiste `index.html`.
+4. Abre la URL de GitHub Pages.
+
+## Cómo agregar películas, series o anime
+Edita `catalogos/catalogo.json`. Cada registro tiene esta estructura:
+
+```json
+{
+  "id": "001",
+  "titulo": "Nombre del título",
+  "tipo": "Película",
+  "generos": ["Acción", "Ciencia ficción"],
+  "anio": "2026",
+  "poster": "https://dominio.com/poster.jpg",
+  "embedUrl": "https://drive.google.com/file/d/ID/preview",
+  "descripcion": "Descripción opcional"
+}
+```
+
+Valores admitidos en `tipo`: `Película`, `Serie`, `Anime`.
+Puedes asignar varios géneros a un título. Los géneros disponibles están definidos en `app.js`.
+
+## Enlaces compatibles
+- Google Drive: usa el enlace compartido `/file/d/ID/view`; la página lo convierte a `/preview`.
+- MEGA: usa `https://mega.nz/file/ID#CLAVE`; la página lo convierte a `/embed/`.
+- YouTube: acepta enlaces `watch?v=` o `youtu.be`; se convierten a `/embed/`.
+- Vídeo directo: URL HTTPS a un archivo MP4 u otro formato compatible con el navegador.
+
+## Importante
+- Los archivos alojados en Google Drive/MEGA deben permitir el acceso que requiere el reproductor. Un enlace privado, bloqueado, eliminado o limitado no funcionará.
+- No todos los proveedores permiten reproducción dentro de un iframe. Prueba cada enlace antes de publicar el título.
+- Esta plantilla incluye un registro de ejemplo vacío para mostrar el formato. Sustitúyelo por contenido que tengas derecho a distribuir.
+- La plantilla es independiente; no contiene el código fuente original de Dragon Ball by DNX. Si quieres una adaptación exacta de ese proyecto, será necesario proporcionar su ZIP más reciente.
+
+## Fuente de material
+
+Carpeta de Google Drive utilizada como fuente de material para KYNESIS:
+
+https://drive.google.com/drive/folders/1kGSDLYAFo4NZx2LPa7UhGkdOuJqrW-tb
+
+Consultar esta carpeta para localizar el material que se incorporará al catálogo. Verificar los enlaces y permisos de reproducción antes de publicar cada título.
+
+## Contenido incorporado
+
+- **Apolo 11** — Película; géneros: Documental e Histórico.
+- Reproducción mediante Google Drive (`/preview`). El archivo de Drive debe permitir el acceso a quienes visiten la página (por ejemplo, mediante la opción de compartir correspondiente).

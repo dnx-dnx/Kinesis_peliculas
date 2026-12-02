@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d1b">
+  <title>KYNESIS — Tu entretenimiento, tu universo</title>
+  <meta name="description" content="KYNESIS: películas, series y anime en un universo de entretenimiento.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a class="active" href="#inicio">Inicio</a>
+      <a href="#generos">Géneros</a>
+      <a href="#catalogo">Catálogo</a>
+    </nav>
+    <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar películas..." autocomplete="off"></label>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">ENTERTAINMENT UNIVERSE</p>
+        <h1>Tu entretenimiento.<br><span>Tu universo.</span></h1>
+        <p class="hero-text">Explora historias, descubre nuevos mundos y encuentra tu próxima película.</p>
+        <a class="primary-btn" href="#catalogo">Explorar catálogo <span>→</span></a>
+      </div>
+      <div class="orbital" aria-hidden="true"><div class="orbital-core">K</div><i></i><b></b></div>
+      <div class="hero-bottom"><span>PELÍCULAS</span><span>SERIES</span><span>ANIME</span><span>UN SOLO UNIVERSO</span></div>
+    </section>
+
+    <section class="section" id="generos">
+      <div class="section-heading"><div><p class="eyebrow">EXPLORA POR CATEGORÍA</p><h2>Géneros y universos</h2></div><p class="muted">Encuentra el tipo de historia que quieres ver.</p></div>
+      <div id="genreGrid" class="genre-grid"></div>
+    </section>
+
+    <section class="section catalog-section" id="catalogo">
+      <div class="section-heading"><div><p class="eyebrow">BIBLIOTECA KYNESIS</p><h2 id="catalogTitle">Todo el catálogo</h2></div><span id="resultCount" class="result-count"></span></div>
+      <div class="filter-row">
+        <button class="filter-chip selected" data-filter="Todos">Todos</button>
+        <button class="filter-chip" data-filter="Película">Películas</button>
+        <button class="filter-chip" data-filter="Serie">Series</button>
+        <button class="filter-chip" data-filter="Anime">Anime</button>
+      </div>
+      <div id="movieGrid" class="movie-grid"></div>
+      <div id="emptyState" class="empty-state">
+        <div class="empty-icon">✦</div><h3>PRÓXIMAMENTE</h3>
+        <p>Estamos preparando el universo de entretenimiento KYNESIS.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><p>Tu entretenimiento. Tu universo.</p><small>© <span id="year"></span> KYNESIS. Plataforma de catálogo audiovisual.</small></footer>
+
+  <div class="modal" id="playerModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <section class="player-panel" role="dialog" aria-modal="true" aria-labelledby="playerTitle">
+      <div class="player-head"><div><p class="eyebrow">KYNESIS PLAYER</p><h2 id="playerTitle">Reproduciendo</h2></div><button class="close-btn" id="closePlayer" aria-label="Cerrar">×</button></div>
+      <div class="video-wrap"><iframe id="videoFrame" src="about:blank" title="Reproductor KYNESIS" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <p class="player-note" id="playerNote">La reproducción depende de los permisos y la disponibilidad del enlace.</p>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
