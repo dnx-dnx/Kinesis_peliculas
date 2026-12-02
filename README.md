@@ -62,3 +62,8 @@ La imagen `cinema-bg.jpg` se utiliza como fondo global de la página. Mantén es
 
 ## Géneros y límite del catálogo
 La portada muestra Romance, Acción, Ciencia ficción y Drama. Los demás géneros se seleccionan desde el desplegable «Más géneros». La interfaz limita la visualización a los primeros 50 registros del catálogo.
+
+
+## Catálogo actual
+
+El catálogo incluye Apolo 11, El precio del mañana, Maléfica: Maestra del mal y Meteoro: La película (Speed Racer, 2008). La ficha de Meteoro utiliza un enlace de Google Drive en formato `/preview` y una miniatura del cartel.
