@@ -71,6 +71,20 @@ function closePlayer(){
 }
 movieGrid.addEventListener("click",e=>{const card=e.target.closest("[data-id]");if(!card)return;const item=catalog.find(x=>x.id===card.dataset.id);if(item)openPlayer(item);});
 document.getElementById("closePlayer").addEventListener("click",closePlayer);
+async function enterVideoFullscreen(){
+  const target=document.getElementById("videoWrap");
+  const frame=document.getElementById("videoFrame");
+  try{
+    if(document.fullscreenElement){await document.exitFullscreen();return;}
+    if(target.requestFullscreen){await target.requestFullscreen();}
+    else if(frame.requestFullscreen){await frame.requestFullscreen();}
+    else if(frame.webkitRequestFullscreen){frame.webkitRequestFullscreen();}
+    else {alert("Este navegador no permite pantalla completa desde este reproductor. Usa el botón de pantalla completa del propio vídeo.");}
+  }catch(err){
+    alert("No se pudo activar la pantalla completa. Prueba el control de pantalla completa del reproductor.");
+  }
+}
+document.getElementById("fullscreenBtn").addEventListener("click",enterVideoFullscreen);
 document.getElementById("playerModal").addEventListener("click",e=>{if(e.target.dataset.close)closePlayer();});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closePlayer();});
 searchInput.addEventListener("input",renderCatalog);
