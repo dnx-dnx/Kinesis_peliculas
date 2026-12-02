@@ -3,8 +3,31 @@
     "id": "apolo-11",
     "titulo": "Apolo 11",
     "tipo": "Película",
-    "generos": ["Documental", "Histórico"],
+    "generos": [
+      "Documental",
+      "Histórico"
+    ],
     "embedUrl": "https://drive.google.com/file/d/168r6djhyy7fIPmYskSRrXqKcfqIFxnyo/preview",
+    "nota": "La reproducción depende de que el archivo de Google Drive tenga permisos de acceso habilitados.",
+    "anio": 2019,
+    "poster": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A300%2Ccw%3A1200%2Cch%3A1200%2Cq%3A80%2Cw%3A1200/zn5uCEzZ3ebvAK5NFm5ps8.jpg",
+    "fechaEstreno": "2019-03-08"
+  },
+  {
+    "id": "el-precio-del-manana",
+    "titulo": "El precio del mañana",
+    "tituloOriginal": "In Time",
+    "tipo": "Película",
+    "anio": 2011,
+    "fechaEstreno": "2011-10-28",
+    "generos": [
+      "Acción",
+      "Ciencia ficción",
+      "Suspenso",
+      "Distopía"
+    ],
+    "poster": "https://i0.wp.com/www.heyuguys.com/images/2011/08/In-Time-UK-Poster.jpg",
+    "embedUrl": "https://drive.google.com/file/d/1ABU5XtYm7nIiEmk1RzUE9n9EmC6nJ5ur/preview",
     "nota": "La reproducción depende de que el archivo de Google Drive tenga permisos de acceso habilitados."
   }
 ]
