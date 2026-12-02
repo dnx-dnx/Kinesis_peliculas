@@ -9,6 +9,8 @@ const GENRES = [
 let catalog = [];
 let activeType = "Todos";
 let activeGenre = "Todos";
+const MAX_CATALOG_ITEMS = 50;
+const FEATURED_GENRES = ["Romance", "Acción", "Ciencia ficción", "Drama"];
 
 const genreGrid = document.getElementById("genreGrid");
 const movieGrid = document.getElementById("movieGrid");
@@ -16,11 +18,26 @@ const emptyState = document.getElementById("emptyState");
 const searchInput = document.getElementById("searchInput");
 
 function renderGenres(){
-  genreGrid.innerHTML = GENRES.map(([name,icon]) => `<button class="genre-card" data-genre="${escapeHtml(name)}"><span class="genre-icon">${icon}</span><strong>${escapeHtml(name)}</strong></button>`).join("");
+  const featured = GENRES.filter(([name]) => FEATURED_GENRES.includes(name));
+  const remaining = GENRES.filter(([name]) => !FEATURED_GENRES.includes(name));
+  genreGrid.innerHTML = featured.map(([name,icon]) => {
+    const label = name === "Romance" ? "Románticas" : name;
+    return `<button class="genre-card" data-genre="${escapeHtml(name)}"><span class="genre-icon">${icon}</span><strong>${escapeHtml(label)}</strong></button>`;
+  }).join("");
+  const moreSelect = document.getElementById("moreGenresSelect");
+  moreSelect.innerHTML = `<option value="Todos">Explorar todos los géneros</option>` +
+    remaining.map(([name]) => `<option value="${escapeHtml(name)}">${escapeHtml(name)}</option>`).join("");
   genreGrid.addEventListener("click", e => {
     const btn=e.target.closest("[data-genre]"); if(!btn)return;
     activeGenre=btn.dataset.genre;
-    document.getElementById("catalogTitle").textContent=activeGenre;
+    moreSelect.value="Todos";
+    document.getElementById("catalogTitle").textContent=activeGenre === "Romance" ? "Románticas" : activeGenre;
+    document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});
+    renderCatalog();
+  });
+  moreSelect.addEventListener("change", () => {
+    activeGenre=moreSelect.value;
+    document.getElementById("catalogTitle").textContent=activeGenre === "Todos" ? "50 películas" : activeGenre;
     document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});
     renderCatalog();
   });
@@ -32,13 +49,13 @@ function posterMarkup(item){
 }
 function renderCatalog(){
   const q=searchInput.value.trim().toLowerCase();
-  const filtered=catalog.filter(item=>{
+  const filtered=catalog.slice(0,MAX_CATALOG_ITEMS).filter(item=>{
     const typeOk=activeType==="Todos" || item.tipo===activeType;
     const genreOk=activeGenre==="Todos" || (item.generos||[]).includes(activeGenre);
     const textOk=!q || `${item.titulo} ${(item.generos||[]).join(" ")} ${item.descripcion||""}`.toLowerCase().includes(q);
     return typeOk && genreOk && textOk;
   });
-  document.getElementById("resultCount").textContent=`${filtered.length} título(s)`;
+  document.getElementById("resultCount").textContent=`${filtered.length} de ${MAX_CATALOG_ITEMS} espacios disponibles`;
   movieGrid.innerHTML=filtered.map(item=>`<article class="movie-card" data-id="${escapeHtml(item.id)}">${posterMarkup(item)}<div class="card-info"><h3>${escapeHtml(item.titulo)}</h3><div class="card-meta">${escapeHtml((item.generos||[]).slice(0,2).join(" · ")||"Sin género")}${item.anio?" · "+escapeHtml(item.anio):""}</div></div></article>`).join("");
   emptyState.hidden=filtered.length!==0;
 }

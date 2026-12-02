@@ -33,11 +33,14 @@
 
     <section class="section" id="generos">
       <div class="section-heading"><div><p class="eyebrow">EXPLORA POR CATEGORÍA</p><h2>Géneros y universos</h2></div><p class="muted">Encuentra el tipo de historia que quieres ver.</p></div>
-      <div id="genreGrid" class="genre-grid"></div>
+      <div class="genre-explorer">
+        <div id="genreGrid" class="genre-grid"></div>
+        <label class="more-genres-wrap" for="moreGenresSelect"><span>Más géneros</span><select id="moreGenresSelect" aria-label="Ver más géneros"><option value="Todos">Explorar todos los géneros</option></select><span class="select-chevron">⌄</span></label>
+      </div>
     </section>
 
     <section class="section catalog-section" id="catalogo">
-      <div class="section-heading"><div><p class="eyebrow">BIBLIOTECA KYNESIS</p><h2 id="catalogTitle">Todo el catálogo</h2></div><span id="resultCount" class="result-count"></span></div>
+      <div class="section-heading"><div><p class="eyebrow">BIBLIOTECA KYNESIS</p><h2 id="catalogTitle">50 películas</h2></div><span id="resultCount" class="result-count"></span></div>
       <div class="filter-row">
         <button class="filter-chip selected" data-filter="Todos">Todos</button>
         <button class="filter-chip" data-filter="Película">Películas</button>

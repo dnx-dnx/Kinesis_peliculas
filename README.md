@@ -55,3 +55,10 @@ Consultar esta carpeta para localizar el material que se incorporará al catálo
 
 ## Tema visual
 La versión actual utiliza una paleta cinematográfica de negro carbón, dorado y cobre.
+
+
+## Fondo cinematográfico
+La imagen `cinema-bg.jpg` se utiliza como fondo global de la página. Mantén este archivo junto a `index.html`, `style.css` y `app.js`.
+
+## Géneros y límite del catálogo
+La portada muestra Romance, Acción, Ciencia ficción y Drama. Los demás géneros se seleccionan desde el desplegable «Más géneros». La interfaz limita la visualización a los primeros 50 registros del catálogo.
