@@ -51,3 +51,7 @@ Consultar esta carpeta para localizar el material que se incorporará al catálo
 
 - **Apolo 11** — Película; géneros: Documental e Histórico.
 - Reproducción mediante Google Drive (`/preview`). El archivo de Drive debe permitir el acceso a quienes visiten la página (por ejemplo, mediante la opción de compartir correspondiente).
+
+
+## Tema visual
+La versión actual utiliza una paleta cinematográfica de negro carbón, dorado y cobre.
