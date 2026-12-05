@@ -91,19 +91,6 @@ function normalizeVideoUrl(url){
   const mega=u.match(/mega\.nz\/file\/([^#?]+)(?:#([^?]+))?/i);
   if(mega)return `https://mega.nz/embed/${mega[1]}${mega[2]?"#"+mega[2]:""}`;
 
-  // TeraBox: reconoce enlaces compartidos y los normaliza al formato web oficial.
-  // Esta URL abre la página compartida; no es una URL directa MP4/HLS.
-  let parsed;
-  try { parsed=new URL(u); } catch { return u; }
-  const host=parsed.hostname.toLowerCase();
-  const isTeraBox=/(^|\.)(1024terabox|terabox|teraboxapp|1024tera|teraboxlink|terasharelink|freeterabox|4funbox|mirrobox|nephobox|momerybox|tibibox)\.(com|app|fun|net)$/i.test(host);
-  if(isTeraBox){
-    const share=u.match(/\/s\/1?([A-Za-z0-9_-]+)/i);
-    const surl=share ? share[1] : parsed.searchParams.get("surl");
-    if(surl)return `https://www.terabox.com/sharing/link?surl=${encodeURIComponent(surl)}`;
-    return u;
-  }
-
   // YouTube: convierte enlaces normales a formato embed.
   const yt=u.match(/(?:youtube\.com\/(?:watch\?v=|embed\/)|youtu\.be\/)([A-Za-z0-9_-]+)/i);
   if(yt)return `https://www.youtube.com/embed/${yt[1]}`;
@@ -112,16 +99,16 @@ function normalizeVideoUrl(url){
   return u;
 }
 function openPlayer(item){
+  if(!item)return;
+  window.location.href=`ver.html?id=${encodeURIComponent(item.id)}`;
+}
+/* Reproductor modal conservado como respaldo para integraciones internas. */
+function openPlayerModal(item){
   const url=normalizeVideoUrl(item.embedUrl||item.url);
   if(!url){alert("Este título todavía no tiene un enlace de reproducción.");return;}
   document.getElementById("playerTitle").textContent=item.titulo;
   document.getElementById("videoFrame").src=url;
-  const sourceUrl=item.embedUrl||item.url||"";
-  let isTeraBox=false;
-  try { isTeraBox=/(^|\.)(1024terabox|terabox|teraboxapp|1024tera|teraboxlink|terasharelink|freeterabox|4funbox|mirrobox|nephobox|momerybox|tibibox)\.(com|app|fun|net)$/i.test(new URL(sourceUrl).hostname); } catch {}
-  document.getElementById("playerNote").textContent=isTeraBox
-    ? "Enlace TeraBox convertido al formato oficial de página compartida. La reproducción integrada depende de que TeraBox permita mostrar esa página dentro de KYNESIS. Para obtener un flujo MP4/HLS directo se requiere una integración API autorizada y un servicio backend."
-    : (item.nota||"La reproducción depende de los permisos, el formato y la disponibilidad del enlace externo.");
+  document.getElementById("playerNote").textContent=item.nota||"La reproducción depende de los permisos, el formato y la disponibilidad del enlace externo.";
   const modal=document.getElementById("playerModal");modal.classList.add("open");modal.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";
 }
 function closePlayer(){
