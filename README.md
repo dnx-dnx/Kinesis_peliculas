@@ -69,20 +69,15 @@ La portada muestra Romance, Acción, Ciencia ficción y Drama. Los demás géner
 El catálogo incluye Apolo 11, El precio del mañana, Maléfica: Maestra del mal y Meteoro: La película (Speed Racer, 2008). La ficha de Meteoro utiliza un enlace de Google Drive en formato `/preview` y una miniatura del cartel.
 
 
-### Película 006: Street Fighter (2026)
+## Prueba experimental de TeraBox
 
-Se añadió como sexta película. El enlace MEGA compartido se convirtió al formato de inserción `https://mega.nz/embed/` y se registró en `catalogos/catalogo.json`. Géneros: Acción, Aventura y Artes marciales. Año: 2026. El póster utiliza una imagen promocional oficial publicada para la película.
+Se agregó como sexto registro «Prueba TeraBox 006» con el enlace público proporcionado. El sitio intenta cargar la página compartida dentro del iframe del reproductor. TeraBox puede bloquear la inserción; el resultado debe comprobarse después de publicar en GitHub Pages.
 
 
-## Enlaces personalizados de reproducción
-Cada título tiene una dirección individual dentro de KYNESIS mediante `ver.html?id=ID`. Comparte esa dirección; el enlace de Google Drive o MEGA permanece dentro del catálogo y se carga en el reproductor. Para publicar en GitHub Pages, sube también `ver.html` junto con los archivos existentes.
+### Integración experimental de TeraBox
 
-Ejemplos (sustituye `TU-DOMINIO` por la URL real del sitio):
-- `TU-DOMINIO/ver.html?id=apolo-11`
-- `TU-DOMINIO/ver.html?id=el-precio-del-manana`
-- `TU-DOMINIO/ver.html?id=malefica-maestra-del-mal`
-- `TU-DOMINIO/ver.html?id=meteoro-2008`
-- `TU-DOMINIO/ver.html?id=x-men-fenix-oscura`
-- `TU-DOMINIO/ver.html?id=street-fighter-2026`
+El catálogo reconoce enlaces públicos de TeraBox y normaliza enlaces `/s/1...` al formato oficial `https://www.terabox.com/sharing/link?surl=...`. Esta conversión abre la página compartida, no crea una URL directa de vídeo. La reproducción embebida depende de las políticas de iframe de TeraBox. Para streaming MP4/HLS directo se requiere una integración API autorizada y un backend seguro con credenciales; no debe implementarse exponiendo secretos en GitHub Pages.
 
-Al agregar nuevas películas, conserva el `id` único y se generará su enlace personalizado con el mismo patrón.
+
+## Actualización de enlaces personalizados
+Cada película se abre desde una página individual mediante `ver.html?id=ID`. Los enlaces originales de Google Drive o MEGA se mantienen en `catalogos/catalogo.json` y se cargan dentro del reproductor. Para publicar, sustituye los archivos de la carpeta `kynesis_edit` en la raíz que utiliza GitHub Pages.
