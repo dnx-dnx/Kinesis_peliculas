@@ -83,5 +83,15 @@
     "poster": "https://m.media-amazon.com/images/M/MV5BN2I3ODg0ZDktYjRiOS00YzQ2LTg2NzYtMWIwYjkwMzNmMGE1XkEyXkFqcGc%40._V1_.jpg",
     "embedUrl": "https://drive.google.com/file/d/1yiuhjF1x_SXcoWbNOOoUVRkS2WAPulfL/preview",
     "nota": "La reproducción depende de que el archivo de Google Drive tenga permisos de acceso habilitados."
+  },
+  {
+    "id": "prueba-terabox-006",
+    "titulo": "Prueba TeraBox 006",
+    "tipo": "Película",
+    "generos": [],
+    "embedUrl": "https://www.terabox.com/sharing/link?surl=NSA_C9pCWovibI2O58eyGQ",
+    "nota": "Enlace compartido normalizado al formato web oficial de TeraBox. La reproducción dentro de KYNESIS depende de que TeraBox permita la carga en iframe. No es un enlace MP4/HLS directo.",
+    "proveedor": "TeraBox",
+    "url": "https://1024terabox.com/s/1NSA_C9pCWovibI2O58eyGQ"
   }
 ]
