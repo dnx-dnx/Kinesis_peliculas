@@ -67,3 +67,13 @@ La portada muestra Romance, Acción, Ciencia ficción y Drama. Los demás géner
 ## Catálogo actual
 
 El catálogo incluye Apolo 11, El precio del mañana, Maléfica: Maestra del mal y Meteoro: La película (Speed Racer, 2008). La ficha de Meteoro utiliza un enlace de Google Drive en formato `/preview` y una miniatura del cartel.
+
+
+## Prueba experimental de TeraBox
+
+Se agregó como sexto registro «Prueba TeraBox 006» con el enlace público proporcionado. El sitio intenta cargar la página compartida dentro del iframe del reproductor. TeraBox puede bloquear la inserción; el resultado debe comprobarse después de publicar en GitHub Pages.
+
+
+### Integración experimental de TeraBox
+
+El catálogo reconoce enlaces públicos de TeraBox y normaliza enlaces `/s/1...` al formato oficial `https://www.terabox.com/sharing/link?surl=...`. Esta conversión abre la página compartida, no crea una URL directa de vídeo. La reproducción embebida depende de las políticas de iframe de TeraBox. Para streaming MP4/HLS directo se requiere una integración API autorizada y un backend seguro con credenciales; no debe implementarse exponiendo secretos en GitHub Pages.
