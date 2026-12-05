@@ -85,13 +85,35 @@
     "nota": "La reproducción depende de que el archivo de Google Drive tenga permisos de acceso habilitados."
   },
   {
-    "id": "prueba-terabox-006",
-    "titulo": "Prueba TeraBox 006",
+    "id": "street-fighter-2026",
+    "titulo": "Street Fighter",
+    "tituloOriginal": "Street Fighter",
     "tipo": "Película",
-    "generos": [],
-    "embedUrl": "https://www.terabox.com/sharing/link?surl=NSA_C9pCWovibI2O58eyGQ",
-    "nota": "Enlace compartido normalizado al formato web oficial de TeraBox. La reproducción dentro de KYNESIS depende de que TeraBox permita la carga en iframe. No es un enlace MP4/HLS directo.",
-    "proveedor": "TeraBox",
-    "url": "https://1024terabox.com/s/1NSA_C9pCWovibI2O58eyGQ"
+    "anio": 2026,
+    "fechaEstreno": "2026-10-16",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Artes marciales"
+    ],
+    "poster": "https://dx35vtwkllhj9.cloudfront.net/paramountpictures/street-fighter-intl/images/regions/ie/onesheet.jpg",
+    "embedUrl": "https://mega.nz/embed/O2xmXAhJ#0OGUd43fKZ4fdmaAwxJch2nRWNWz5QxHrOGqGtzIscA",
+    "nota": "La reproducción depende de que el enlace MEGA esté disponible y tenga permisos de acceso."
+  },
+  {
+    "id": "lara-croft-tomb-raider-2001",
+    "titulo": "Lara Croft: Tomb Raider",
+    "tituloOriginal": "Lara Croft: Tomb Raider",
+    "tipo": "Película",
+    "anio": 2001,
+    "fechaEstreno": "2001-06-15",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Fantasía",
+      "Suspenso"
+    ],
+    "embedUrl": "https://mega.nz/embed/AjRU0bhL#dpQvYh_Zxw9ub_zD258asn5tGuUiRGFL22w5x21-V-0",
+    "nota": "La reproducción depende de que el enlace MEGA esté disponible y tenga permisos de acceso."
   }
 ]
