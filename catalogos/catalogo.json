@@ -161,5 +161,20 @@
     "poster": "https://image.tmdb.org/t/p/w500/placeholder-what-happens-in-vegas-2008.jpg",
     "embedUrl": "https://mega.nz/embed/JvQSUZga#cy0vZkkRvATF6Nf1vmJYy9-jJil6R8dbIpPph2VB2vY",
     "nota": "La reproducción depende de que el enlace MEGA esté disponible y tenga permisos de acceso."
+  },
+  {
+    "id": "hablame-flixlat",
+    "titulo": "Háblame",
+    "tituloOriginal": "Talk to Me",
+    "tipo": "Película",
+    "anio": 2022,
+    "generos": [
+      "Terror",
+      "Thriller"
+    ],
+    "poster": "https://img.flixlat.com/cover/20260512/1778569637194_0cb6046985bac44727ad8ca8d90a45abTalk%20to%20Me.webp?imageMogr2%2Fformat%2Fwebp=",
+    "proveedor": "flixlat",
+    "url": "https://flixlat.com/es/detail/movie/1bPs7FaClXHSOAEwTJqc7-Talk-to-Me",
+    "nota": "Prueba de compatibilidad FlixLat. KYNESIS intenta mostrar la página fuente dentro del reproductor; si FlixLat bloquea la inserción, utiliza el botón Abrir en FlixLat. No se ha verificado una URL de video o embed independiente."
   }
 ]
