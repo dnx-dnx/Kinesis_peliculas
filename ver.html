@@ -30,7 +30,7 @@
     <section class="watch-card" id="watchCard" hidden>
       <div class="watch-heading"><div><p class="eyebrow">KYNESIS PLAYER · REPRODUCCIÓN INDIVIDUAL</p><h1 id="movieTitle">Cargando…</h1><p class="watch-meta" id="movieMeta"></p></div></div>
       <div class="watch-screen"><iframe id="movieFrame" src="about:blank" title="Reproductor KYNESIS" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-      <div class="watch-details"><span id="movieNote">La reproducción depende de la disponibilidad y los permisos del proveedor.</span><div class="watch-actions"><button id="copyLink" type="button">Copiar enlace KYNESIS</button><a href="./#catalogo">Más películas</a></div></div>
+      <div class="watch-details"><span id="movieNote">La reproducción depende de la disponibilidad y los permisos del proveedor.</span><div class="watch-actions"><a id="openSource" href="#" target="_blank" rel="noopener noreferrer" hidden>Abrir en FlixLat</a><button id="copyLink" type="button">Copiar enlace KYNESIS</button><a href="./#catalogo">Más películas</a></div></div>
     </section>
     <section class="watch-card watch-error" id="watchError" hidden><h1>Contenido no disponible</h1><p>No encontramos este título en el catálogo KYNESIS.</p><a class="primary-btn" href="./#catalogo">Volver al catálogo</a></section>
   </main>
@@ -54,7 +54,20 @@
       document.getElementById('movieTitle').textContent=movie.titulo;
       document.getElementById('movieMeta').textContent=[movie.anio,(movie.generos||[]).join(' · ')].filter(Boolean).join('  |  ');
       document.getElementById('movieNote').textContent=movie.nota||'La reproducción depende de la disponibilidad y los permisos del proveedor.';
-      document.getElementById('movieFrame').src=normalizeVideoUrl(movie.embedUrl||movie.url);
+      const sourceUrl=movie.embedUrl||movie.url;
+      const frame=document.getElementById('movieFrame');
+      const openSource=document.getElementById('openSource');
+      if(movie.proveedor==='flixlat'){
+        // FlixLat no ha proporcionado una URL embed/video independiente.
+        // Se prueba la página pública en el iframe; si el proveedor impide el framing,
+        // el usuario dispone de un enlace directo a la fuente oficial.
+        frame.src=sourceUrl;
+        openSource.href=sourceUrl;
+        openSource.hidden=false;
+        document.getElementById('movieNote').textContent=movie.nota||'Prueba de inserción externa. Si no carga, abre la fuente original.';
+      }else{
+        frame.src=normalizeVideoUrl(sourceUrl);
+      }
       document.getElementById('watchCard').hidden=false;
       document.getElementById('copyLink').addEventListener('click',async()=>{
         const btn=document.getElementById('copyLink');

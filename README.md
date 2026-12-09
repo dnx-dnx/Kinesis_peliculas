@@ -81,3 +81,13 @@ El catálogo reconoce enlaces públicos de TeraBox y normaliza enlaces `/s/1...`
 
 ## Actualización de enlaces personalizados
 Cada película se abre desde una página individual mediante `ver.html?id=ID`. Los enlaces originales de Google Drive o MEGA se mantienen en `catalogos/catalogo.json` y se cargan dentro del reproductor. Para publicar, sustituye los archivos de la carpeta `kynesis_edit` en la raíz que utiliza GitHub Pages.
+
+## Integración experimental de FlixLat
+
+Se agregó «Háblame» como registro `hablame-flixlat` en `catalogos/catalogo.json`, usando la página pública proporcionada:
+
+`https://flixlat.com/es/detail/movie/1bPs7FaClXHSOAEwTJqc7-Talk-to-Me`
+
+`ver.html` detecta el proveedor `flixlat` e intenta cargar esa página dentro del marco del reproductor KYNESIS. También muestra el botón «Abrir en FlixLat» como alternativa si el proveedor no permite la inserción.
+
+**Limitación comprobada:** la página consultada muestra opciones de calidad 720P, 540P y 360P, pero no se ha identificado una URL oficial independiente de inserción ni una URL directa de vídeo. Esta integración es una prueba de compatibilidad; no garantiza reproducción dentro del iframe. No se extrae ni se transforma el flujo interno del proveedor.
