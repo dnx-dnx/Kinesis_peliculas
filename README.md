@@ -128,3 +128,11 @@ Cada película se abre desde una página individual mediante `ver.html?id=ID`. L
 - Se conserva la URL individual: `ver.html?id=resident-evil-noche-cero-2026`.
 - No se añadieron bibliotecas, CDN ni servicios externos nuevos; la imagen del cartel usa la URL oficial de Sony Pictures.
 - La reproducción en línea dentro de KYNESIS queda pendiente de una URL directa de streaming autorizada.
+
+
+## Actualización v25 — restauración de reproductores
+- Se corrigió el CSS del panel externo: el atributo `hidden` ahora se respeta aunque el panel tenga estilos de presentación.
+- Se restauró la ruta de reproducción original para todas las películas que no son MegaUp: `embedUrl` se normaliza para Google Drive, MEGA y YouTube y se carga en el iframe.
+- Únicamente los registros identificados como MegaUp (película 13) muestran el panel de fuente externa.
+- Se conservaron las 13 películas, sus identificadores y enlaces.
+- Se comprobó la sintaxis JavaScript, la estructura JSON y la integridad del ZIP.
