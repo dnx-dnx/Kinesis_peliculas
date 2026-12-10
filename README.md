@@ -82,12 +82,22 @@ El catálogo reconoce enlaces públicos de TeraBox y normaliza enlaces `/s/1...`
 ## Actualización de enlaces personalizados
 Cada película se abre desde una página individual mediante `ver.html?id=ID`. Los enlaces originales de Google Drive o MEGA se mantienen en `catalogos/catalogo.json` y se cargan dentro del reproductor. Para publicar, sustituye los archivos de la carpeta `kynesis_edit` en la raíz que utiliza GitHub Pages.
 
-## Integración experimental de FlixLat
 
-Se agregó «Háblame» como registro `hablame-flixlat` en `catalogos/catalogo.json`, usando la página pública proporcionada:
+## Actualización v19
+- Se retiró la entrada experimental de FlixLat / Háblame.
+- Se añadió la película 11: **El hechicero y la serpiente blanca** (2011).
+- Título original: *The Sorcerer and the White Snake*.
+- Géneros: Acción, Fantasía, Romance y Artes marciales.
+- Fuente MEGA convertida al formato de inserción `/embed/`.
+- No se añadieron dependencias externas ni servicios de terceros nuevos.
+- La reproducción real del archivo debe verificarse en el sitio publicado; la validez del registro JSON no garantiza permisos ni disponibilidad del archivo MEGA.
 
-`https://flixlat.com/es/detail/movie/1bPs7FaClXHSOAEwTJqc7-Talk-to-Me`
 
-`ver.html` detecta el proveedor `flixlat` e intenta cargar esa página dentro del marco del reproductor KYNESIS. También muestra el botón «Abrir en FlixLat» como alternativa si el proveedor no permite la inserción.
-
-**Limitación comprobada:** la página consultada muestra opciones de calidad 720P, 540P y 360P, pero no se ha identificado una URL oficial independiente de inserción ni una URL directa de vídeo. Esta integración es una prueba de compatibilidad; no garantiza reproducción dentro del iframe. No se extrae ni se transforma el flujo interno del proveedor.
+## Actualización v20 — enlace individual y reproductor de la película 11
+- Se conserva **El hechicero y la serpiente blanca** (2011) como película 11.
+- Se guarda el enlace original MEGA y su versión `/embed/`.
+- La ficha abre mediante `ver.html?id=el-hechicero-y-la-serpiente-blanca-2011`.
+- El reproductor normaliza enlaces MEGA, Google Drive y YouTube, muestra los metadatos y permite copiar el enlace propio de KYNESIS.
+- Se añade un enlace alternativo a la fuente original.
+- No se incorporan CDN, bibliotecas, servidores ni dependencias externas nuevas.
+- La reproducción real debe comprobarse en GitHub Pages: la estructura y la conversión del enlace no garantizan que el archivo MEGA esté disponible o permita reproducirse.
