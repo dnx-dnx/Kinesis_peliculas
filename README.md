@@ -136,3 +136,43 @@ Cada película se abre desde una página individual mediante `ver.html?id=ID`. L
 - Únicamente los registros identificados como MegaUp (película 13) muestran el panel de fuente externa.
 - Se conservaron las 13 películas, sus identificadores y enlaces.
 - Se comprobó la sintaxis JavaScript, la estructura JSON y la integridad del ZIP.
+
+
+## Actualización v26 — motores de reproducción de código abierto
+
+Se añadió un selector de motor para fuentes de vídeo directas y compatibles:
+- **Movi Player** — archivos MKV y formatos/códecs modernos compatibles con su motor WebAssembly/WebCodecs.
+- **Shaka Player** — streaming DASH y HLS.
+- **HLS.js** — listas HLS/M3U8 en navegadores con Media Source Extensions; utiliza HLS nativo cuando corresponde.
+- **Video.js** — interfaz alternativa para fuentes compatibles con HTML5.
+- **HTML5 nativo** — motor de respaldo.
+
+Los proyectos originales están publicados como código abierto:
+- Movi Player: https://github.com/mrujjwalg/movi-player
+- Shaka Player: https://github.com/shaka-project/shaka-player
+- HLS.js: https://github.com/video-dev/hls.js
+- Video.js: https://github.com/videojs/video.js
+
+Los motores se cargan bajo demanda desde jsDelivr; por tanto, se requiere conexión a Internet para descargarlos la primera vez. No se copiaron las distribuciones compiladas dentro de este ZIP. Movi Player puede descargar recursos WebAssembly adicionales al utilizarse.
+
+**Compatibilidad importante:** estos motores requieren una URL directa de vídeo/streaming (por ejemplo MP4, MKV, M3U8 o MPD). No convierten páginas de MEGA, Google Drive o MegaUp en archivos de vídeo directos. Las películas 1–12 conservan su reproducción original mediante los embeds de Drive/MEGA; MegaUp (película 13) continúa abriendo la fuente externa. El selector aparece únicamente cuando el registro contiene una fuente directa compatible.
+
+Para fuentes HTTP remotas, la reproducción y búsqueda dentro del vídeo pueden depender de que el servidor permita CORS y solicitudes HTTP Range. La compatibilidad final también depende del navegador, dispositivo y códec. La integración del motor no garantiza que una URL externa esté disponible ni que el proveedor permita reproducirla.
+
+No se modificaron los registros, identificadores, títulos ni enlaces del catálogo existente.
+
+
+## Actualización v27 — televisión en directo y lista IPTV Movies
+- Se añadió `en-vivo.html`, una pantalla independiente de reproducción en directo accesible desde la navegación principal.
+- La página carga dinámicamente la lista M3U pública `https://iptv-org.github.io/iptv/categories/movies.m3u` del proyecto iptv-org; no se copia ni se congela el catálogo de canales dentro del ZIP.
+- Se integra HLS.js para streams M3U8 y reproducción HTML5 nativa como alternativa cuando el navegador la admite.
+- Controles en pantalla completa: canal anterior/siguiente, reproducir/pausar, volumen +/− y pantalla completa.
+- Los controles generales se ocultan automáticamente después de unos segundos y se muestran al tocar la pantalla.
+- El botón «Más canales» abre un panel semitransparente con los canales disponibles; tocar fuera del panel lo cierra. Cada canal se puede seleccionar para reproducirlo.
+- El panel de imagen permite ajustar definición (realce por filtro de convolución), contraste, saturación y tono de color. Se oculta automáticamente después de unos segundos.
+- Las URLs de canales se validan para aceptar únicamente HTTP/HTTPS. La lista y los logos se muestran como datos, no como HTML ejecutable.
+- La página requiere conexión a Internet para descargar la lista, HLS.js y los streams.
+
+**Limitaciones de fuentes externas:** la disponibilidad, los derechos de emisión, el geobloqueo, CORS, los encabezados requeridos y la compatibilidad de cada canal dependen de su proveedor. No todos los 739 canales listados en la documentación de iptv-org necesariamente estarán activos ni serán reproducibles desde un navegador. El número del listado puede cambiar con las actualizaciones del proyecto.
+
+**Verificación realizada en este paquete:** sintaxis JavaScript de la página nueva, JSON del catálogo existente y estructura del ZIP. No fue posible descargar la lista M3U desde el entorno de trabajo para probar la reproducción real de canales; esa prueba debe realizarse al publicar en GitHub Pages o abrir la página con conexión.
