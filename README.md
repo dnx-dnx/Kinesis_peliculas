@@ -101,3 +101,30 @@ Cada película se abre desde una página individual mediante `ver.html?id=ID`. L
 - Se añade un enlace alternativo a la fuente original.
 - No se incorporan CDN, bibliotecas, servidores ni dependencias externas nuevas.
 - La reproducción real debe comprobarse en GitHub Pages: la estructura y la conversión del enlace no garantizan que el archivo MEGA esté disponible o permita reproducirse.
+
+
+## Actualización v22 — miniatura de la película 11
+- Se añadió el campo `poster` a **El hechicero y la serpiente blanca** (2011).
+- La miniatura apunta a un cartel identificado de la película.
+- No se modificaron las otras diez fichas ni el sistema de reproducción.
+- La imagen se sirve desde Cinematerial; por tanto, la miniatura requiere conexión a ese proveedor externo. No se añadió ninguna biblioteca ni dependencia de ejecución.
+
+
+## Actualización v23 — película 12
+- Se añadió **El corazón de la bestia** (*Heart of the Beast*, 2026) como película 12.
+- Géneros: Acción, Aventura, Drama y Thriller, según Paramount Pictures.
+- Se agregó el enlace MEGA original y su conversión `/embed/`.
+- Se añadió cartel de la película (incluido localmente en `assets/` cuando fue posible obtenerlo).
+- Se conservaron las once películas anteriores y el reproductor existente.
+- No se añadieron bibliotecas JavaScript, CDN ni servicios de reproducción externos.
+- La reproducción real del archivo MEGA debe verificarse en GitHub Pages.
+
+
+## Actualización v24 — película 13
+- Se añadió **Resident Evil: Noche Cero** (2026) como película 13.
+- Título original: *Resident Evil*. Géneros: Terror, Acción, Ciencia ficción y Suspenso, contrastados con Sony Pictures.
+- Se incorporó el enlace MegaUp proporcionado y la contraseña indicada.
+- Como MegaUp entrega una página de descarga y no una URL directa de video, KYNESIS muestra una pantalla de fuente externa con contraseña y botón para abrirla; no finge reproducirla en el iframe.
+- Se conserva la URL individual: `ver.html?id=resident-evil-noche-cero-2026`.
+- No se añadieron bibliotecas, CDN ni servicios externos nuevos; la imagen del cartel usa la URL oficial de Sony Pictures.
+- La reproducción en línea dentro de KYNESIS queda pendiente de una URL directa de streaming autorizada.

@@ -29,7 +29,7 @@
     <a class="watch-back" href="./#catalogo">← Volver al catálogo</a>
     <section class="watch-card" id="watchCard" hidden>
       <div class="watch-heading"><div><p class="eyebrow">KYNESIS PLAYER · REPRODUCCIÓN INDIVIDUAL</p><h1 id="movieTitle">Cargando…</h1><p class="watch-meta" id="movieMeta"></p></div></div>
-      <div class="watch-screen"><iframe id="movieFrame" src="about:blank" title="Reproductor KYNESIS" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <div class="watch-screen" id="watchScreen"><iframe id="movieFrame" src="about:blank" title="Reproductor KYNESIS" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div id="externalSourcePanel" hidden style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;color:#f5e8da;background:radial-gradient(circle,#302219,#080605)"><strong id="externalSourceTitle">Fuente externa</strong><p id="externalSourceText" style="max-width:560px;color:#c9b9aa">Esta fuente no ofrece un reproductor web directo.</p><p id="externalPassword" style="font-weight:700"></p><a id="externalOpen" href="#" target="_blank" rel="noopener noreferrer" style="border:1px solid #b99363;padding:12px 18px;border-radius:9px;color:#fff;text-decoration:none">Abrir fuente original</a></div></div>
       <div class="watch-details"><span id="movieNote">La reproducción depende de la disponibilidad y los permisos del proveedor.</span><div class="watch-actions"><button id="copyLink" type="button">Copiar enlace KYNESIS</button><a id="openSource" href="#" target="_blank" rel="noopener noreferrer">Abrir fuente original</a><a href="./#catalogo">Más películas</a></div></div>
     </section>
     <section class="watch-card watch-error" id="watchError" hidden><h1>Contenido no disponible</h1><p>No encontramos este título en el catálogo KYNESIS.</p><a class="primary-btn" href="./#catalogo">Volver al catálogo</a></section>
@@ -59,9 +59,20 @@
         document.getElementById('movieTitle').textContent=movie.titulo;
         document.getElementById('movieMeta').textContent=[movie.anio,(movie.generos||[]).join(' · ')].filter(Boolean).join('  |  ');
         document.getElementById('movieNote').textContent=movie.nota||'La reproducción depende de la disponibilidad y los permisos del proveedor.';
-        document.getElementById('movieFrame').src=normalizeVideoUrl(movie.embedUrl||source);
         const sourceLink=document.getElementById('openSource');
         sourceLink.href=source;
+        if(movie.modoReproduccion==='external-download' || movie.proveedor==='MegaUp'){
+          document.getElementById('movieFrame').hidden=true;
+          const panel=document.getElementById('externalSourcePanel');
+          panel.hidden=false;
+          document.getElementById('externalSourceTitle').textContent=movie.titulo;
+          document.getElementById('externalSourceText').textContent=movie.nota||'Esta fuente requiere abrirse fuera del reproductor.';
+          document.getElementById('externalPassword').textContent=movie.password ? 'Contraseña: '+movie.password : '';
+          document.getElementById('externalOpen').href=source;
+          document.getElementById('openSource').hidden=true;
+        }else{
+          document.getElementById('movieFrame').src=normalizeVideoUrl(movie.embedUrl||source);
+        }
         const copyButton=document.getElementById('copyLink');
         copyButton.addEventListener('click',async()=>{
           try{await navigator.clipboard.writeText(location.href);copyButton.textContent='Enlace copiado';}
