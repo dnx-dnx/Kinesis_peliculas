@@ -38,11 +38,11 @@
     function normalizeVideoUrl(url){
       if(!url)return '';
       const u=String(url).trim();
-      const drive=u.match(/drive\\.google\\.com\\/file\\/d\\/([^/?#]+)/i);
+      const drive=u.match(/drive\.google\.com\/file\/d\/([^/?#]+)/i);
       if(drive)return `https://drive.google.com/file/d/${drive[1]}/preview`;
-      const mega=u.match(/mega\\.nz\\/(?:file|embed)\\/([^#?]+)(?:#([^?]+))?/i);
+      const mega=u.match(/mega\.nz\/(?:file|embed)\/([^#?]+)(?:#([^?]+))?/i);
       if(mega)return `https://mega.nz/embed/${mega[1]}${mega[2]?'#'+mega[2]:''}`;
-      const yt=u.match(/(?:youtube\\.com\\/(?:watch\\?v=|embed\\/)|youtu\\.be\\/)([A-Za-z0-9_-]+)/i);
+      const yt=u.match(/(?:youtube\.com\/(?:watch\\?v=|embed\/)|youtu\.be\/)([A-Za-z0-9_-]+)/i);
       if(yt)return `https://www.youtube.com/embed/${yt[1]}`;
       return u;
     }
