@@ -49,7 +49,7 @@
       if(!url)return '';
       const u=String(url).trim();
       const driveFile=u.match(/drive\.google\.com\/file\/d\/([^/?#]+)/i);
-      const driveOpen=u.match(/drive\.google\.com\/(?:open|uc)\/\?[^#]*[?&]id=([^&#]+)/i);
+      const driveOpen=u.match(/drive\.google\.com\/(?:open|uc)\?(?:[^#]*&)?id=([^&#]+)/i);
       const driveId=driveFile?driveFile[1]:(driveOpen?driveOpen[1]:'');
       if(driveId)return 'https://drive.google.com/file/d/'+driveId+'/preview';
       const mega=u.match(/mega\.nz\/(?:file|embed)\/([^#?]+)(?:#([^?]+))?/i);
