@@ -178,6 +178,45 @@
     "nota": "Reproductor MEGA integrado en la página individual de KYNESIS. Si MEGA no permite la reproducción, utiliza el enlace original.",
     "fechaEstreno": "2011-09-28",
     "url": "https://mega.nz/file/pJx3iIBa#chxXWvk0YnhhnC0cjFPCaZHca0TYkulDCXsF0NlRMSA",
-    "proveedor": "MEGA"
+    "proveedor": "MEGA",
+    "poster": "https://media-cache.cinematerial.com/p/500x/bay76onr/the-sorcerer-and-the-white-snake-movie-poster.jpg?v=1456719542"
+  },
+  {
+    "id": "el-corazon-de-la-bestia-2026",
+    "titulo": "El corazón de la bestia",
+    "tituloOriginal": "Heart of the Beast",
+    "tipo": "Película",
+    "anio": 2026,
+    "fechaEstreno": "2026-09-24",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Drama",
+      "Thriller"
+    ],
+    "poster": "https://s3proxygw.cineplexx.at/cms-live/asset/RKS/movies/Heart%20of%20the%20Beast/posterImage.jpg",
+    "url": "https://mega.nz/file/2ixVga7K#UnYhB9yUFkJTw7PVWknKkTxfGEbNpCYNsDpHhCmZLu8",
+    "embedUrl": "https://mega.nz/embed/2ixVga7K#UnYhB9yUFkJTw7PVWknKkTxfGEbNpCYNsDpHhCmZLu8",
+    "proveedor": "MEGA",
+    "nota": "Reproducción mediante el reproductor MEGA integrado en KYNESIS. La disponibilidad y reproducción del archivo deben comprobarse en el sitio publicado."
+  },
+  {
+    "id": "resident-evil-noche-cero-2026",
+    "titulo": "Resident Evil: Noche Cero",
+    "tituloOriginal": "Resident Evil",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Terror",
+      "Acción",
+      "Ciencia ficción",
+      "Suspenso"
+    ],
+    "poster": "https://www.sonypictures.com.mx/sites/mexico/files/2026-11/ResidentEvil_Mx_1400-X-2100-%28Vertical%29.jpg",
+    "proveedor": "MegaUp",
+    "url": "https://download.megaup.net/?url=l9OwIz8mqd2LDNCTvf69KR+NLgjid+L5K5amII+WIJHO6LtC3dSCPnlXut2YKamjZfPVGVVp5exSx5JgSZGqrNein9THDBglPchMD9VKz6IFnKFvJLIPAMFFQ2DOpgF7rz0HDORnJ4ddLPT7DfGL+T4mo5IW42rq+xNhrgPuKgex2+6WU8zMQZUvTCAL6d84Y68Z6J0rB+Ya/N9JeB0daFdvjAIu1XFb1BwhM5Ci3HMDRGWGoFoRez2SZu8luodkYhnxiaJ2MRHVOXGhNsWs5vY3l14fdWZe+qkbrT9EudLjMaYePRK5Y5JcfhJYYZqAi2uDv5eGB9CvPWYkZgTwDq0DxKYc/VhZbo58JBSmFDDjPfl8TIe4mpUFuEMNr6isqEVZG0v6E5pOGxx7fu38acsKs9lT/4pTVPvAA2Gt7ELEB89lplH+/l2Uc3PMX4Ycm2frRsMf9q7vOX8U9GZhmi9GrIeLwSihMwDKz54dH8kxAtpFiJCwBvjKeyoBtWY3+f6T6AUNEh33gN9mTDbD6gem/jA5XDclsyLC77P+GucskLBlXrCmHoqJVmzVrqKWgWfSvf0GOrxdoSVhfvokhjWOAZ2oMVuQJly6S42qOm1gorgMAmYhHT1sB0kifm3rwJe5nHK0D9851qpwhN2MRczNx+bEPY5/zgZbQHpORkc=",
+    "password": "hackstore.ac",
+    "modoReproduccion": "external-download",
+    "nota": "Fuente MegaUp. Abre la fuente original para continuar; contraseña: hackstore.ac. Este enlace es una página de descarga y no una URL de video directa, por lo que no puede reproducirse dentro del iframe de KYNESIS sin una fuente de streaming compatible."
   }
 ]
