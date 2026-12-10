@@ -208,6 +208,7 @@
         sourceLink.href=source;
         const panel=document.getElementById('externalSourcePanel');
         const isMegaUp=movie.proveedor==='MegaUp' || movie.modoReproduccion==='external-download';
+        const isMega = String(movie.proveedor||'').toLowerCase()==='mega' || /mega\\.nz/i.test(source) || /mega\\.nz/i.test(movie.embedUrl||'');
         if(isMegaUp){
           movieFrame.hidden=true;engineMount.hidden=true;playerTools.hidden=true;panel.hidden=false;
           document.getElementById('externalSourceTitle').textContent=movie.titulo;
@@ -215,6 +216,16 @@
           document.getElementById('externalPassword').textContent=movie.password ? 'Contraseña: '+movie.password : '';
           document.getElementById('externalOpen').href=source;
           sourceLink.hidden=true;
+        }else if(isMega){
+          // MEGA siempre debe abrirse con su embed; no pasar su URL por motores de archivos directos.
+          playerTools.hidden=true;
+          engineMount.hidden=true;
+          clearEngine();
+          panel.hidden=true;
+          movieFrame.hidden=false;
+          movieFrame.src=normalizeVideoUrl(movie.embedUrl||source);
+          sourceLink.hidden=false;
+          setStatus('Reproductor MEGA integrado · cargando fuente…');
         }else if(isDirectMedia(source,movie)){
           directSource=source;panel.hidden=true;playerTools.hidden=false;sourceLink.hidden=false;
           engineSelect.value='auto';
