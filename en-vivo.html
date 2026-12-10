@@ -40,7 +40,20 @@
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.18/dist/hls.min.js"></script>
 <script>
 (()=>{
- const PLAYLIST='https://iptv-org.github.io/iptv/categories/movies.m3u';
+ const PLAYLISTS={
+  spa:'https://iptv-org.github.io/iptv/languages/spa.m3u',
+  mx:'https://iptv-org.github.io/iptv/countries/mx.m3u',
+  gt:'https://iptv-org.github.io/iptv/countries/gt.m3u',
+  co:'https://iptv-org.github.io/iptv/countries/co.m3u',
+  ar:'https://iptv-org.github.io/iptv/countries/ar.m3u',
+  cl:'https://iptv-org.github.io/iptv/countries/cl.m3u',
+  pe:'https://iptv-org.github.io/iptv/countries/pe.m3u',
+  movies:'https://iptv-org.github.io/iptv/categories/movies.m3u',
+  series:'https://iptv-org.github.io/iptv/categories/series.m3u',
+  kids:'https://iptv-org.github.io/iptv/categories/kids.m3u'
+ };
+ const selectedList=new URLSearchParams(location.search).get('lista')||'movies';
+ const PLAYLIST=PLAYLISTS[selectedList]||PLAYLISTS.movies;
  const video=document.getElementById('video'),stage=document.getElementById('stage'),controls=document.getElementById('controls'),topline=document.getElementById('topline'),status=document.getElementById('status'),channelName=document.getElementById('channelName');
  const list=document.getElementById('channelList'),channelOverlay=document.getElementById('channelOverlay'),settingsOverlay=document.getElementById('settingsOverlay');
  let channels=[],current=-1,hls=null,hideTimer=null,settingsTimer=null,playbackTimer=null,uiVisible=true,lastTap=0;
