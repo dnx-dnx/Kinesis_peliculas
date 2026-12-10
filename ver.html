@@ -15,18 +15,13 @@
     .watch-heading h1{font-size:clamp(1.6rem,4vw,2.5rem);margin:5px 0 8px}
     .watch-meta{color:#b8aaa0;font-size:.92rem}
     .watch-screen{position:relative;background:#050505;aspect-ratio:16/9}
-    .watch-screen iframe,.watch-screen #engineMount{position:absolute;inset:0;width:100%;height:100%;border:0}
-    #engineMount{background:#000;display:flex;align-items:center;justify-content:center}
-    #engineMount video,#engineMount movi-player{width:100%;height:100%;max-height:100%;background:#000}
-    .player-tools{padding:14px 26px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid rgba(218,177,126,.14);border-bottom:1px solid rgba(218,177,126,.14)}
-    .player-tools label{color:#d9c9b8;font-size:.9rem}
-    .player-tools select{background:#211b17;color:#f5e8da;border:1px solid rgba(218,177,126,.35);padding:9px 12px;border-radius:8px;font:inherit}
-    #engineStatus{font-size:.82rem;color:#b8aaa0}
-    @media(max-width:600px){.player-tools{padding:12px 18px}.player-tools select{max-width:100%}}
+    .watch-screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
     .watch-details{padding:18px 26px 24px;color:#b8aaa0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     .watch-actions{display:flex;gap:10px;flex-wrap:wrap}
     .watch-actions button,.watch-actions a{border:1px solid rgba(218,177,126,.35);background:#211b17;color:#f5e8da;padding:10px 14px;border-radius:9px;text-decoration:none;cursor:pointer;font:inherit}
-    .watch-error{padding:55px 25px;text-align:center;color:#eee}\n    [hidden]{display:none!important}\n    #externalSourcePanel:not([hidden]){display:flex!important}
+    .watch-error{padding:55px 25px;text-align:center;color:#eee}
+    [hidden]{display:none!important}
+    #externalSourcePanel:not([hidden]){display:flex!important}
     @media(max-width:600px){.watch-heading{padding:20px;display:block}.watch-details{padding:16px 20px}.watch-main{width:calc(100% - 20px);margin-top:24px}}
   </style>
 </head>
@@ -36,19 +31,15 @@
     <a class="watch-back" href="./#catalogo">← Volver al catálogo</a>
     <section class="watch-card" id="watchCard" hidden>
       <div class="watch-heading"><div><p class="eyebrow">KYNESIS PLAYER · REPRODUCCIÓN INDIVIDUAL</p><h1 id="movieTitle">Cargando…</h1><p class="watch-meta" id="movieMeta"></p></div></div>
-      <div class="player-tools" id="playerTools" hidden>
-        <label for="engineSelect">Motor de reproducción</label>
-        <select id="engineSelect">
-          <option value="auto">Automático (recomendado)</option>
-          <option value="movi">Movi Player · MKV / HEVC / AV1</option>
-          <option value="shaka">Shaka Player · DASH / HLS</option>
-          <option value="hls">HLS.js · M3U8</option>
-          <option value="videojs">Video.js · HTML5</option>
-          <option value="native">HTML5 nativo · Respaldo</option>
-        </select>
-        <span id="engineStatus" role="status" aria-live="polite">Detectando formato…</span>
+      <div class="watch-screen" id="watchScreen">
+        <iframe id="movieFrame" src="about:blank" title="Reproductor KYNESIS" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <div id="externalSourcePanel" hidden style="position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;color:#f5e8da;background:radial-gradient(circle,#302219,#080605)">
+          <strong id="externalSourceTitle">Fuente externa</strong>
+          <p id="externalSourceText" style="max-width:560px;color:#c9b9aa">Esta fuente no ofrece un reproductor web directo.</p>
+          <p id="externalPassword" style="font-weight:700"></p>
+          <a id="externalOpen" href="#" target="_blank" rel="noopener noreferrer" style="border:1px solid #b99363;padding:12px 18px;border-radius:9px;color:#fff;text-decoration:none">Abrir fuente original</a>
+        </div>
       </div>
-      <div class="watch-screen" id="watchScreen"><iframe id="movieFrame" src="about:blank" title="Reproductor KYNESIS" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div id="engineMount" hidden></div><div id="externalSourcePanel" hidden style="position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;color:#f5e8da;background:radial-gradient(circle,#302219,#080605)"><strong id="externalSourceTitle">Fuente externa</strong><p id="externalSourceText" style="max-width:560px;color:#c9b9aa">Esta fuente no ofrece un reproductor web directo.</p><p id="externalPassword" style="font-weight:700"></p><a id="externalOpen" href="#" target="_blank" rel="noopener noreferrer" style="border:1px solid #b99363;padding:12px 18px;border-radius:9px;color:#fff;text-decoration:none">Abrir fuente original</a></div></div>
       <div class="watch-details"><span id="movieNote">La reproducción depende de la disponibilidad y los permisos del proveedor.</span><div class="watch-actions"><button id="copyLink" type="button">Copiar enlace KYNESIS</button><a id="openSource" href="#" target="_blank" rel="noopener noreferrer">Abrir fuente original</a><a href="./#catalogo">Más películas</a></div></div>
     </section>
     <section class="watch-card watch-error" id="watchError" hidden><h1>Contenido no disponible</h1><p>No encontramos este título en el catálogo KYNESIS.</p><a class="primary-btn" href="./#catalogo">Volver al catálogo</a></section>
@@ -57,186 +48,49 @@
     function normalizeVideoUrl(url){
       if(!url)return '';
       const u=String(url).trim();
-      const drive=u.match(/drive\.google\.com\/file\/d\/([^/?#]+)/i);
-      if(drive)return `https://drive.google.com/file/d/${drive[1]}/preview`;
-      const mega=u.match(/mega\.nz\/(?:file|embed)\/([^#?]+)(?:#([^?]+))?/i);
-      if(mega)return `https://mega.nz/embed/${mega[1]}${mega[2]?'#'+mega[2]:''}`;
-      const yt=u.match(/(?:youtube\.com\/(?:watch\?v=|embed\/)|youtu\.be\/)([A-Za-z0-9_-]+)/i);
-      if(yt)return `https://www.youtube.com/embed/${yt[1]}`;
-      return u;
-    }
-
-    const scriptPromises = {};
-    function loadScript(key, src, module=false){
-      if(scriptPromises[key])return scriptPromises[key];
-      scriptPromises[key]=new Promise((resolve,reject)=>{
-        const s=document.createElement('script');
-        s.src=src;s.async=true;s.dataset.kynesis=key;
-        if(module)s.type='module';
-        s.onload=()=>resolve();
-        s.onerror=()=>reject(new Error('No se pudo cargar '+key));
-        document.head.appendChild(s);
-      });
-      return scriptPromises[key];
-    }
-    function loadStyle(key,href){
-      if(document.querySelector(`link[data-kynesis="${key}"]`))return;
-      const l=document.createElement('link');l.rel='stylesheet';l.href=href;l.dataset.kynesis=key;document.head.appendChild(l);
+      const driveFile=u.match(/drive\\.google\\.com\\/file\\/d\\/([^/?#]+)/i);
+      const driveOpen=u.match(/drive\\.google\\.com\\/(?:open|uc)\\/\\?[^#]*[?&]id=([^&#]+)/i);
+      const driveId=driveFile?driveFile[1]:(driveOpen?driveOpen[1]:'');
+      if(driveId)return 'https://drive.google.com/file/d/'+driveId+'/preview';
+      const mega=u.match(/mega\\.nz\\/(?:file|embed)\\/([^#?]+)(?:#([^?]+))?/i);
+      if(mega)return 'https://mega.nz/embed/'+mega[1]+(mega[2]?'#'+mega[2]:'');
+      const yt=u.match(/(?:youtube\\.com\\/(?:watch\\?v=|embed\\/)|youtu\\.be\\/)([A-Za-z0-9_-]+)/i);
+      if(yt)return 'https://www.youtube.com/embed/'+yt[1];
+      return '';
     }
 
     const id=new URLSearchParams(location.search).get('id');
     const watchCard=document.getElementById('watchCard');
     const watchError=document.getElementById('watchError');
     const movieFrame=document.getElementById('movieFrame');
-    const engineMount=document.getElementById('engineMount');
-    const playerTools=document.getElementById('playerTools');
-    const engineSelect=document.getElementById('engineSelect');
-    const engineStatus=document.getElementById('engineStatus');
-    let activeEngineObject=null;
-    let currentMovie=null;
-    let directSource='';
-
-    function setStatus(text){engineStatus.textContent=text;}
-    function clearEngine(){
-      if(activeEngineObject){
-        try{if(activeEngineObject.destroy)activeEngineObject.destroy();else if(activeEngineObject.dispose)activeEngineObject.dispose();}catch(e){}
-        activeEngineObject=null;
-      }
-      engineMount.replaceChildren();
-    }
-    function makeVideo(){
-      const video=document.createElement('video');
-      video.controls=true;video.playsInline=true;video.preload='metadata';
-      video.style.width='100%';video.style.height='100%';video.style.background='#000';
-      engineMount.appendChild(video);
-      return video;
-    }
-    function guessEngine(url,movie){
-      const hint=String(movie.formato||movie.tipoFuente||'').toLowerCase();
-      const path=String(url).split('?')[0].toLowerCase();
-      if(hint.includes('mkv')||hint.includes('hevc')||hint.includes('av1')||/\.(mkv|avi|mov)$/.test(path))return 'movi';
-      if(hint.includes('dash')||/\.mpd$/.test(path))return 'shaka';
-      if(hint.includes('hls')||/\.m3u8$/.test(path))return 'hls';
-      return 'videojs';
-    }
-    async function startEngine(engine,source){
-      clearEngine();
-      movieFrame.hidden=true;engineMount.hidden=false;
-      const path=source.split('?')[0].toLowerCase();
-      const mime=path.endsWith('.m3u8')?'application/x-mpegURL':path.endsWith('.mpd')?'application/dash+xml':'video/mp4';
-      try{
-        if(engine==='movi'){
-          setStatus('Cargando Movi Player…');
-          await loadScript('movi-player','https://cdn.jsdelivr.net/npm/movi-player@latest/dist/element.js',true);
-          if(!customElements.get('movi-player'))throw new Error('Movi Player no quedó registrado en este navegador.');
-          const player=document.createElement('movi-player');
-          player.setAttribute('src',source);player.setAttribute('controls','');
-          player.style.width='100%';player.style.height='100%';
-          engineMount.appendChild(player);activeEngineObject=player;
-          setStatus('Movi Player activo · compatibilidad según navegador y códec.');
-          return;
-        }
-        if(engine==='shaka'){
-          setStatus('Cargando Shaka Player…');
-          await loadScript('shaka-player','https://cdn.jsdelivr.net/npm/shaka-player@latest/dist/shaka-player.ui.js');
-          if(!window.shaka)throw new Error('Shaka Player no está disponible.');
-          const video=makeVideo();
-          shaka.polyfill.installAll();
-          if(!shaka.Player.isBrowserSupported())throw new Error('Este navegador no es compatible con Shaka Player.');
-          const player=new shaka.Player();
-          await player.attach(video);activeEngineObject=player;
-          await player.load(source);
-          setStatus('Shaka Player activo · DASH/HLS.');
-          return;
-        }
-        if(engine==='hls'){
-          setStatus('Cargando HLS.js…');
-          await loadScript('hls-js','https://cdn.jsdelivr.net/npm/hls.js@latest/dist/hls.min.js');
-          const video=makeVideo();
-          if(window.Hls && Hls.isSupported()){
-            const hls=new Hls();hls.loadSource(source);hls.attachMedia(video);activeEngineObject=hls;
-            hls.on(Hls.Events.ERROR,(event,data)=>{if(data.fatal)setStatus('HLS.js: error de reproducción. Prueba otro motor o revisa la fuente.');});
-          }else if(video.canPlayType('application/vnd.apple.mpegurl')){
-            video.src=source;
-          }else throw new Error('HLS no es compatible con este navegador.');
-          setStatus('HLS.js activo · M3U8.');
-          return;
-        }
-        if(engine==='videojs'){
-          setStatus('Cargando Video.js…');
-          loadStyle('videojs-css','https://cdn.jsdelivr.net/npm/video.js@8/dist/video-js.min.css');
-          await loadScript('videojs','https://cdn.jsdelivr.net/npm/video.js@8/dist/video.min.js');
-          if(!window.videojs)throw new Error('Video.js no está disponible.');
-          const video=makeVideo();video.className='video-js vjs-big-play-centered';
-          video.setAttribute('playsinline','');
-          const player=videojs(video,{controls:true,responsive:true,fluid:false,preload:'auto',sources:[{src:source,type:mime}]});
-          activeEngineObject=player;
-          setStatus('Video.js activo · reproductor HTML5.');
-          return;
-        }
-        const video=makeVideo();video.src=source;video.load();
-        setStatus('HTML5 nativo activo · respaldo.');
-      }catch(error){
-        console.error('KYNESIS player:',error);
-        clearEngine();
-        if(engine!=='native'){
-          setStatus((error.message||'No se pudo iniciar el motor.')+' Se intenta HTML5 nativo…');
-          await startEngine('native',source);
-        }else setStatus(error.message||'No se pudo iniciar la reproducción.');
-      }
-    }
-    function isDirectMedia(url,movie){
-      const value=String(url||'');
-      const hint=String(movie.formato||movie.tipoFuente||'').toLowerCase();
-      if(/drive\.google\.com|mega\.nz|youtube\.com|youtu\.be|megaup/i.test(value))return false;
-      return /\.(mp4|m4v|webm|ogv|mov|mkv|avi|m3u8|mpd|ts)(?:$|[?#])/i.test(value) ||
-        /^(mp4|mkv|webm|hls|dash|m3u8|mpd|avi|mov)$/.test(hint);
-    }
 
     fetch('catalogos/catalogo.json')
       .then(r=>{if(!r.ok)throw Error('No se pudo cargar el catálogo');return r.json();})
       .then(items=>{
         const movie=items.find(x=>x.id===id);
-        const source=movie && (movie.url||movie.embedUrl);
-        if(!movie || !source){watchError.hidden=false;return;}
-        currentMovie=movie;
-        document.title=`${movie.titulo} | KYNESIS`;
+        const source=movie&&(movie.url||movie.embedUrl);
+        if(!movie||!source){watchError.hidden=false;return;}
+        document.title=movie.titulo+' | KYNESIS';
         document.getElementById('movieTitle').textContent=movie.titulo;
         document.getElementById('movieMeta').textContent=[movie.anio,(movie.generos||[]).join(' · ')].filter(Boolean).join('  |  ');
         document.getElementById('movieNote').textContent=movie.nota||'La reproducción depende de la disponibilidad y los permisos del proveedor.';
         const sourceLink=document.getElementById('openSource');
         sourceLink.href=source;
         const panel=document.getElementById('externalSourcePanel');
-        const isMegaUp=movie.proveedor==='MegaUp' || movie.modoReproduccion==='external-download';
-        const isMega = String(movie.proveedor||'').toLowerCase()==='mega' || /mega\\.nz/i.test(source) || /mega\\.nz/i.test(movie.embedUrl||'');
-        if(isMegaUp){
-          movieFrame.hidden=true;engineMount.hidden=true;playerTools.hidden=true;panel.hidden=false;
+        const isMegaUp=movie.proveedor==='MegaUp'||movie.modoReproduccion==='external-download';
+        const playerSource=normalizeVideoUrl(movie.embedUrl||source);
+        if(isMegaUp||!playerSource){
+          movieFrame.hidden=true;
+          panel.hidden=false;
           document.getElementById('externalSourceTitle').textContent=movie.titulo;
-          document.getElementById('externalSourceText').textContent=movie.nota||'Esta fuente requiere abrirse fuera del reproductor.';
-          document.getElementById('externalPassword').textContent=movie.password ? 'Contraseña: '+movie.password : '';
+          document.getElementById('externalSourceText').textContent=movie.nota||'Esta fuente no pertenece a los reproductores compatibles de KYNESIS.';
+          document.getElementById('externalPassword').textContent=movie.password?'Contraseña: '+movie.password:'';
           document.getElementById('externalOpen').href=source;
           sourceLink.hidden=true;
-        }else if(isMega){
-          // MEGA siempre debe abrirse con su embed; no pasar su URL por motores de archivos directos.
-          playerTools.hidden=true;
-          engineMount.hidden=true;
-          clearEngine();
+        }else{
           panel.hidden=true;
           movieFrame.hidden=false;
-          movieFrame.src=normalizeVideoUrl(movie.embedUrl||source);
-          sourceLink.hidden=false;
-          setStatus('Reproductor MEGA integrado · cargando fuente…');
-        }else if(isDirectMedia(source,movie)){
-          directSource=source;panel.hidden=true;playerTools.hidden=false;sourceLink.hidden=false;
-          engineSelect.value='auto';
-          startEngine(guessEngine(source,movie),source);
-          engineSelect.addEventListener('change',()=>{
-            const selected=engineSelect.value==='auto'?guessEngine(directSource,currentMovie):engineSelect.value;
-            startEngine(selected,directSource);
-          });
-        }else{
-          panel.hidden=true;engineMount.hidden=true;playerTools.hidden=true;
-          movieFrame.hidden=false;movieFrame.src=normalizeVideoUrl(movie.embedUrl||source);
+          movieFrame.src=playerSource;
           sourceLink.hidden=false;
         }
         document.getElementById('copyLink').addEventListener('click',async()=>{
