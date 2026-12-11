@@ -51,3 +51,26 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradi
 @media(max-width:650px){
   .support-dropdown summary{font-size:14px;padding:13px 16px}
 }
+
+
+/* Submenú desplegable del método de aporte */
+.support-method{padding:0;overflow:hidden}
+.support-method-title{
+  list-style:none;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin:0;
+  padding:14px 15px;
+  color:#e9b968;
+  font:700 12px Orbitron,sans-serif;
+  letter-spacing:.7px;
+  cursor:pointer;
+}
+.support-method-title::-webkit-details-marker{display:none}
+.support-method-title::marker{content:""}
+.support-method-title:hover{color:#ffda91}
+.support-method-chevron{font-size:18px;transition:transform .2s}
+.support-method[open] .support-method-chevron{transform:rotate(180deg)}
+.support-method-details{padding:0 13px 13px}
