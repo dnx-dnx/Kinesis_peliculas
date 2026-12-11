@@ -5,7 +5,7 @@
   box.className="kynesis-data-meter";
   box.setAttribute("role","status");
   box.setAttribute("aria-live","off");
-  box.innerHTML='<span class="kynesis-meter-arrow" aria-hidden="true">↓</span><span class="kynesis-meter-value">0.0</span><span class="kynesis-meter-unit">KB/s</span>';
+  box.innerHTML='<span class="kynesis-meter-arrow" aria-hidden="true">↓</span><span class="kynesis-meter-value">0.0</span><span class="kynesis-meter-unit">kbps</span>';
   document.body.appendChild(box);
   let pendingBytes=0;
   let lastTick=performance.now();
@@ -24,7 +24,7 @@
   function tick(){
     const now=performance.now();
     const elapsed=Math.max(250,now-lastTick);
-    const kbps=(pendingBytes/1024)/(elapsed/1000);
+    const kbps=(pendingBytes*8/1000)/(elapsed/1000);
     value.textContent=kbps.toFixed(1);
     box.classList.toggle("is-active",kbps>=1);
     pendingBytes=0;
