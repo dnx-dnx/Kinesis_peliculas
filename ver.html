@@ -12,6 +12,14 @@
     .watch-back{display:inline-flex;margin-bottom:22px;color:#d9b78b;text-decoration:none;font-weight:700}
     .watch-card{background:#171311;border:1px solid rgba(218,177,126,.22);border-radius:18px;overflow:hidden}
     .watch-heading{padding:24px 26px 18px;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+    .watch-title-group{width:100%;min-width:0}
+    .watch-title-line{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+    .watch-title-line h1{margin:5px 0 8px}
+    .watch-support{width:auto;max-width:100%;margin:0 0 0 auto;flex-shrink:0}
+    .watch-support>summary{font-size:12px;padding:9px 12px}
+    .watch-support .support-content{position:absolute;right:0;top:calc(100% + 8px);width:min(390px,calc(100vw - 40px));max-height:70vh;overflow:auto;z-index:15}
+    .watch-support .support-method-title{font-size:11px}
+    @media(max-width:600px){.watch-title-line{align-items:flex-start}.watch-title-line h1{flex:1 1 100%}.watch-support{margin:0 0 8px}.watch-support .support-content{left:0;right:auto}}
     .watch-heading h1{font-size:clamp(1.6rem,4vw,2.5rem);margin:5px 0 8px}
     .watch-meta{color:#b8aaa0;font-size:.92rem}
     .watch-screen{position:relative;background:#050505;aspect-ratio:16/9}
@@ -30,7 +38,28 @@
   <main class="watch-main">
     <a class="watch-back" href="./#catalogo">← Volver al catálogo</a>
     <section class="watch-card" id="watchCard" hidden>
-      <div class="watch-heading"><div><p class="eyebrow">KYNESIS PLAYER · REPRODUCCIÓN INDIVIDUAL</p><h1 id="movieTitle">Cargando…</h1><p class="watch-meta" id="movieMeta"></p></div></div>
+      <div class="watch-heading"><div class="watch-title-group"><p class="eyebrow">KYNESIS PLAYER · REPRODUCCIÓN INDIVIDUAL</p><div class="watch-title-line"><h1 id="movieTitle">Cargando…</h1><details class="support-dropdown watch-support" id="watchSupport">
+          <summary><span class="support-heart">♡</span> Apoya a KYNESIS <span class="support-chevron">⌄</span></summary>
+          <div class="support-content">
+            <p class="support-intro">Tu aporte es voluntario y nos ayuda a mantener y mejorar este proyecto.</p>
+            <details class="support-method">
+              <summary class="support-method-title">Transferencia bancaria <span class="support-method-chevron">⌄</span></summary>
+              <div class="support-method-details">
+                <dl class="support-bank-data">
+                  <div><dt>Banco</dt><dd>Promerica</dd></div><div><dt>Titular</dt><dd>DANIEL</dd></div><div><dt>Tipo de cuenta</dt><dd>Ahorro</dd></div><div><dt>Moneda</dt><dd>Quetzales (GTQ)</dd></div>
+                  <div class="support-account-row"><dt>Número de cuenta</dt><dd><strong id="watchSupportAccount">32996620772586</strong></dd></div>
+                </dl>
+                <button class="support-copy-btn" id="watchCopyAccount" type="button">Copiar número de cuenta</button>
+                <p class="support-copy-status" id="watchCopyStatus" role="status" aria-live="polite"></p>
+                <p class="support-transfer-note">Desde cualquier banco que permita transferencias interbancarias en Guatemala, selecciona Banco Promerica y cuenta de ahorro.</p>
+              </div>
+            </details>
+            <details class="support-method support-qr-method"><summary class="support-method-title">Cuik · Q5 <span class="support-method-chevron">⌄</span></summary><div class="support-method-details"><div class="support-qr-frame"><img class="support-qr-image" alt="QR Cuik Q5" loading="lazy" src="https://api.qrserver.com/v1/create-qr-code/?size=700x700&margin=4&ecc=H&data=00020101021233810160KG%2BmwQxobpGUsfIQasQWa3OjTvSuo9vyEZ%2BpNxocHlYP2TEg6DJKJU%2F7upE%3D0208BPRCGTGC03012530332054045.005802GT5920ANGEL%20DANIEL%20POP%20XOY6009GUATEMALA8195003223563e0c19fb476d80a45a655f0d1d7a0119apoyo%20kinesis%205%20QGT023251F9CD33033CAA17876399D0281B94F882120108215316706304C3A8"></div><p class="support-transfer-note">Escanea desde Cuik para aportar Q5.</p></div></details>
+            <details class="support-method support-qr-method"><summary class="support-method-title">Cuik · Q10 <span class="support-method-chevron">⌄</span></summary><div class="support-method-details"><div class="support-qr-frame"><img class="support-qr-image" alt="QR Cuik Q10" loading="lazy" src="https://api.qrserver.com/v1/create-qr-code/?size=700x700&margin=4&ecc=H&data=00020101021233810160ISYu1Voa9k9MfS27u9%2FraSDfiR4NGL5yjyieejbcieMFVtp1IBj3HdomNN0%3D0208BPRCGTGC030125303320540510.005802GT5920ANGEL%20DANIEL%20POP%20XOY6009GUATEMALA81960032272e6a7c2a114f6190721bf729cc02600120apoyo%20kinesis%2010%20QGT0232E3EF744B8B2CB2D053D7B2629C366F9B821201082222321663044F2D"></div><p class="support-transfer-note">Escanea desde Cuik para aportar Q10.</p></div></details>
+            <details class="support-method support-qr-method"><summary class="support-method-title">Cuik · Q20 <span class="support-method-chevron">⌄</span></summary><div class="support-method-details"><div class="support-qr-frame"><img class="support-qr-image" alt="QR Cuik Q20" loading="lazy" src="https://api.qrserver.com/v1/create-qr-code/?size=700x700&margin=4&ecc=H&data=00020101021233810160HffUupjFy8x8t%2FR%2FIxeeR5B6wvo7OpKivAmbGQ6Z1VC%2B7RqVBX481Up%2B33g%3D0208BPRCGTGC030125303320540520.005802GT5920ANGEL%20DANIEL%20POP%20XOY6009GUATEMALA81960032376270153ab84ea39709fc1431ce53e90120apoyo%20kinesis%20QGT%2020023250455788A0D3B15827F5E81AFBFD31D482120108230227346304D01E"></div><p class="support-transfer-note">Escanea desde Cuik para aportar Q20.</p></div></details>
+            <p class="support-anonymous-note">Los aportes son anónimos por defecto. Gracias por apoyar KYNESIS.</p>
+          </div>
+        </details></div><p class="watch-meta" id="movieMeta"></p></div></div>
       <div class="watch-screen" id="watchScreen">
         <iframe id="movieFrame" src="about:blank" title="Reproductor KYNESIS" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
         <div id="externalSourcePanel" hidden style="position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;color:#f5e8da;background:radial-gradient(circle,#302219,#080605)">
@@ -93,6 +122,16 @@
           movieFrame.src=playerSource;
           sourceLink.hidden=false;
         }
+        const accountCopy=document.getElementById('watchCopyAccount');
+        accountCopy.addEventListener('click',async()=>{
+          const value=document.getElementById('watchSupportAccount').textContent.trim();
+          const status=document.getElementById('watchCopyStatus');
+          try{
+            if(navigator.clipboard&&window.isSecureContext) await navigator.clipboard.writeText(value);
+            else {const field=document.createElement('textarea');field.value=value;field.setAttribute('readonly','');field.style.position='absolute';field.style.left='-9999px';document.body.appendChild(field);field.select();const ok=document.execCommand('copy');field.remove();if(!ok)throw Error('copy failed');}
+            accountCopy.textContent='¡Número copiado!';status.textContent='Ya puedes pegarlo en tu banco.';
+          }catch(e){status.textContent='No se pudo copiar. Mantén pulsado el número para copiarlo.';}
+        });
         document.getElementById('copyLink').addEventListener('click',async()=>{
           const copyButton=document.getElementById('copyLink');
           try{await navigator.clipboard.writeText(location.href);copyButton.textContent='Enlace copiado';}
