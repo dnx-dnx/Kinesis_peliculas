@@ -218,5 +218,23 @@
     "password": "hackstore.ac",
     "modoReproduccion": "external-download",
     "nota": "Fuente MegaUp. Abre la fuente original para continuar; contraseña: hackstore.ac. Este enlace es una página de descarga y no una URL de video directa, por lo que no puede reproducirse dentro del iframe de KYNESIS sin una fuente de streaming compatible."
+  },
+  {
+    "id": "libranos-del-mal-2014",
+    "titulo": "Líbranos del mal",
+    "tituloOriginal": "Deliver Us from Evil",
+    "tipo": "Película",
+    "anio": 2014,
+    "fechaEstreno": "2014-07-02",
+    "generos": [
+      "Terror",
+      "Suspenso",
+      "Acción"
+    ],
+    "poster": "https://www.impawards.com/2014/posters/deliver_us_from_evil.jpg",
+    "url": "https://mega.nz/file/ihRBHSKI#f0chMIh7gCi7QbKpL1fA0cmsdqWZq4p7MG5mZQTf2a8",
+    "embedUrl": "https://mega.nz/embed/ihRBHSKI#f0chMIh7gCi7QbKpL1fA0cmsdqWZq4p7MG5mZQTf2a8",
+    "proveedor": "MEGA",
+    "nota": "Reproducción mediante el reproductor MEGA integrado en KYNESIS. La disponibilidad y reproducción del archivo deben comprobarse en el sitio publicado."
   }
 ]
