@@ -29,3 +29,25 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradi
 .support-transfer-note{margin:10px 0 0;font-size:10px}
 .support-anonymous-note{margin:12px 0 0}
 @media(max-width:650px){.support-dropdown{width:min(100%,390px);margin-top:15px}.support-content{padding:13px}.support-bank-data div{font-size:10px}.support-account-row dd strong{font-size:12px}}
+
+/* Mayor énfasis visual para el acceso de apoyo */
+.support-dropdown summary{
+  border:2px solid #f0b45a;
+  color:#ffe0a0;
+  font-size:14px;
+  font-weight:800;
+  letter-spacing:.25px;
+  padding:13px 18px;
+  box-shadow:0 0 0 3px rgba(240,180,90,.13),0 7px 24px rgba(0,0,0,.48);
+  text-shadow:0 1px 8px rgba(240,180,90,.28);
+}
+.support-dropdown summary:hover,.support-dropdown[open] summary{
+  color:#fff1cb;
+  border-color:#ffd17a;
+  box-shadow:0 0 0 4px rgba(240,180,90,.18),0 8px 28px rgba(0,0,0,.5);
+}
+.support-heart{font-size:21px;color:#ffd17a}
+.support-chevron{font-size:20px;color:#ffd17a}
+@media(max-width:650px){
+  .support-dropdown summary{font-size:14px;padding:13px 16px}
+}
