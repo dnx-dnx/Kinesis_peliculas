@@ -82,6 +82,7 @@
   }
   async function playFile(url){
     clearError();video.hidden=false;frame.hidden=true;
+    video.classList.add("video-js");
     const ext=url.toLowerCase().split("?")[0].split("#")[0];
     if(/\.(mp3|m4a|aac|wav|ogg)$/.test(ext))video.setAttribute("data-setup",'{"fluid":true}');
     setStatus("Preparando archivo","Video.js");
@@ -190,7 +191,8 @@
     playlistBox.hidden=false;
     playlistSelect.onchange=()=>route(playlistSelect.value).then(()=>{playlistBox.hidden=false;}).catch(e=>showError(e.message));
     setStatus(entries.length+" elementos encontrados","Lista M3U");
-    await route(entries[0].url);\n    playlistBox.hidden=false;
+    await route(entries[0].url);
+    playlistBox.hidden=false;
   }
   async function route(rawUrl){
     const url=validHttp(rawUrl);if(!url)throw new Error("El enlace no es una URL HTTP o HTTPS válida.");
