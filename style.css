@@ -79,4 +79,3 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradi
 /* Código QR Cuik */
 .support-qr-frame{position:relative;width:min(100%,290px);margin:8px auto 12px;padding:10px;background:#fff;border-radius:12px;box-shadow:0 8px 24px #0005}
 .support-qr-image{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain}
-.support-qr-k{position:absolute;z-index:1;left:50%;top:50%;transform:translate(-50%,-50%);width:42px;height:42px;display:grid;place-items:center;border:3px solid #c18b43;border-radius:10px;background:#fff;color:#17100c;font:900 27px Arial,sans-serif;box-shadow:0 0 0 5px #fff}
