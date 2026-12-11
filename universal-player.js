@@ -188,9 +188,9 @@
       const option=document.createElement("option");option.value=item.url;option.textContent=item.title;playlistSelect.appendChild(option);
     });
     playlistBox.hidden=false;
-    playlistSelect.onchange=()=>route(playlistSelect.value);
+    playlistSelect.onchange=()=>route(playlistSelect.value).then(()=>{playlistBox.hidden=false;}).catch(e=>showError(e.message));
     setStatus(entries.length+" elementos encontrados","Lista M3U");
-    await route(entries[0].url);
+    await route(entries[0].url);\n    playlistBox.hidden=false;
   }
   async function route(rawUrl){
     const url=validHttp(rawUrl);if(!url)throw new Error("El enlace no es una URL HTTP o HTTPS válida.");
