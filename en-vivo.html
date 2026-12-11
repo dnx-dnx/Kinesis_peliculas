@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="es">
 <head>
+<link rel="stylesheet" href="data-meter.css">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#050505">
 <title>KYNESIS · Cine en directo</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
@@ -88,4 +89,5 @@
  fetch(PLAYLIST,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(text=>{channels=parseM3U(text);if(!channels.length)throw new Error('La lista no contiene canales reproducibles.');renderChannels();playChannel(0)}).catch(err=>{showStatus('No se pudo cargar la lista M3U. Verifica tu conexión o intenta más tarde.');console.error('KYNESIS IPTV:',err)});
 })();
 </script>
+<script src="data-meter.js"></script>
 </body></html>
