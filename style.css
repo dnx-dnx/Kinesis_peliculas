@@ -197,3 +197,17 @@ body> #watchSupport.watch-support>.support-content{
   font-weight:700!important;
 }
 .support-copy-status{font-size:12px!important}
+
+
+/* Acceso directo Dragon Ball en el hero */
+.dragon-ball-btn{
+ display:inline-flex;align-items:center;justify-content:center;gap:18px;
+ margin:14px 0 0;padding:12px 18px;min-width:190px;
+ border:1px solid #e5b66c;border-radius:7px;
+ background:linear-gradient(110deg,rgba(58,35,23,.96),rgba(24,16,12,.96));
+ color:#f5d39a;font:700 13px Inter,Arial,sans-serif;letter-spacing:1.1px;
+ text-decoration:none;box-shadow:0 6px 22px #0006,0 0 0 2px #e5b66c20;
+ transition:transform .2s,border-color .2s,background .2s;
+}
+.dragon-ball-btn span{font-size:18px;line-height:1}
+.dragon-ball-btn:hover{transform:translateY(-2px);border-color:#ffd78d;background:linear-gradient(110deg,#694020,#302015)}
