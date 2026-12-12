@@ -379,5 +379,23 @@
     "embedUrl": "https://cineflix.click/embed/movie/791523?lang=es&audio=es-419",
     "poster": "https://www.impawards.com/2026/posters/wildwood_ver5.jpg",
     "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
+    "id": "dragon-ball-z-la-batalla-de-los-dioses",
+    "titulo": "Dragon Ball Z: La batalla de los dioses",
+    "tituloOriginal": "Dragon Ball Z: Battle of Gods",
+    "tipo": "Película",
+    "anio": 2013,
+    "generos": [
+      "Animación",
+      "Acción",
+      "Ciencia ficción",
+      "Artes marciales"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/126963?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/126963?lang=es&audio=es-419",
+    "poster": "https://www.impawards.com/intl/japan/2013/posters/dragon_ball_z_battle_of_gods.jpg",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   }
 ]
