@@ -255,5 +255,14 @@
     "url": "https://cineflix.click/embed/movie/969681?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/969681?lang=es&audio=es-419",
     "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
+    "id": "godzilla-minus-zero",
+    "titulo": "Godzilla Minus Zero",
+    "tipo": "Película",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1381071?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1381071?lang=es&audio=es-419",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   }
 ]
