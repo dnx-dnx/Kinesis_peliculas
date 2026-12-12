@@ -344,5 +344,15 @@
     "embedUrl": "https://cineflix.click/embed/movie/99861?lang=es&audio=es-419",
     "poster": "https://image.tmdb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
     "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
+    "id": "como-robar-un-banco",
+    "titulo": "Cómo robar un banco",
+    "tituloOriginal": "How to Rob a Bank",
+    "tipo": "Película",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1437511?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1437511?lang=es&audio=es-419",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   }
 ]
