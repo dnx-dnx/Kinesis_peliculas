@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#100d0c">
   <meta name="robots" content="index,follow">
   <title>KYNESIS PLAYER</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261212-2">
   <style>
     .watch-main{width:min(1120px,calc(100% - 32px));margin:46px auto 80px}
     .watch-back{display:inline-flex;margin-bottom:22px;color:#d9b78b;text-decoration:none;font-weight:700}
@@ -84,6 +84,12 @@
     </section>
     <section class="watch-card watch-error" id="watchError" hidden><h1>Contenido no disponible</h1><p>No encontramos este título en el catálogo KYNESIS.</p><a class="primary-btn" href="./#catalogo">Volver al catálogo</a></section>
   </main>
+  <script>
+    (function(){
+      const support=document.getElementById('watchSupport');
+      if(support)document.body.appendChild(support);
+    })();
+  </script>
   <script>
     (function(){
       const loading=document.getElementById('watchLoading');
