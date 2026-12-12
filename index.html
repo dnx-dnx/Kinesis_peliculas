@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#100d0c">
   <title>KYNESIS — Tu entretenimiento, tu universo</title>
   <meta name="description" content="KYNESIS: películas, series y anime en un universo de entretenimiento.">
-  <link rel="stylesheet" href="style.css?v=20261212-3">
+  <link rel="stylesheet" href="style.css?v=20261212-4">
 
 <style>
 .main-nav{align-items:center}.nav-dropdown{position:relative;color:var(--muted);font-size:13px}.nav-dropdown summary{list-style:none;cursor:pointer;white-space:nowrap;display:flex;align-items:center;gap:7px;padding:10px 0}.nav-dropdown summary::-webkit-details-marker{display:none}.nav-dropdown[open] summary,.nav-dropdown summary:hover{color:var(--cyan)}.nav-dropdown summary span{font-size:17px;transition:transform .2s}.nav-dropdown[open] summary span{transform:rotate(180deg)}.nav-dropdown-menu{position:absolute;top:calc(100% + 10px);left:0;z-index:30;min-width:175px;padding:7px;border:1px solid var(--line);border-radius:11px;background:rgba(18,13,10,.96);backdrop-filter:blur(18px);box-shadow:0 14px 34px #0009;display:grid;gap:3px}.nav-dropdown-menu a{padding:10px 12px;border-radius:7px;color:var(--muted);white-space:nowrap}.nav-dropdown-menu a:hover{background:#ffffff10;color:var(--cyan)}@media(max-width:760px){.main-nav{gap:clamp(12px,3vw,22px);overflow:visible}.nav-dropdown-menu{position:fixed;top:auto;margin-top:2px}}
@@ -178,30 +178,42 @@
       const hero=document.querySelector('.hero');
       const artifacts=hero&&hero.querySelector('.hero-artifacts');
       if(!hero||!artifacts||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-      let queued=false;
-      function updateDepth(){
-        queued=false;
+      let frame=0;
+      let target={y:0,scale:1,rotate:0,orbital:0,copy:0};
+      let current={...target};
+      function measureDepth(){
         const rect=hero.getBoundingClientRect();
-        const span=window.innerHeight+rect.height;
+        const span=Math.max(1,window.innerHeight+rect.height);
         const progress=Math.max(0,Math.min(1,(window.innerHeight-rect.top)/span));
         const centered=progress-.5;
-        const y=(progress-.12)*-72;
-        const scale=.88+Math.sin(progress*Math.PI)*.27;
-        const rotate=centered*17;
-        const orbitalY=(progress-.5)*-30;
-        const copyY=(progress-.5)*-12;
-        artifacts.style.setProperty('--kynesis-parallax-y',y.toFixed(2)+'px');
-        artifacts.style.setProperty('--kynesis-parallax-scale',scale.toFixed(3));
-        artifacts.style.setProperty('--kynesis-parallax-rotate',rotate.toFixed(2)+'deg');
-        hero.style.setProperty('--kynesis-orbital-y',orbitalY.toFixed(2)+'px');
-        hero.style.setProperty('--kynesis-copy-y',copyY.toFixed(2)+'px');
+        target={
+          y:(.5-progress)*34,
+          scale:1+Math.sin(progress*Math.PI)*.045,
+          rotate:centered*3.5,
+          orbital:centered*-15,
+          copy:centered*-5
+        };
+        if(!frame)frame=requestAnimationFrame(animateDepth);
       }
-      function requestUpdate(){
-        if(!queued){queued=true;requestAnimationFrame(updateDepth);}
+      function animateDepth(){
+        const ease=0.085;
+        let moving=false;
+        for(const key of Object.keys(current)){
+          const delta=target[key]-current[key];
+          if(Math.abs(delta)>.015){current[key]+=delta*ease;moving=true;}
+          else current[key]=target[key];
+        }
+        artifacts.style.setProperty('--kynesis-parallax-y',current.y.toFixed(2)+'px');
+        artifacts.style.setProperty('--kynesis-parallax-scale',current.scale.toFixed(4));
+        artifacts.style.setProperty('--kynesis-parallax-rotate',current.rotate.toFixed(2)+'deg');
+        hero.style.setProperty('--kynesis-orbital-y',current.orbital.toFixed(2)+'px');
+        hero.style.setProperty('--kynesis-copy-y',current.copy.toFixed(2)+'px');
+        if(moving)frame=requestAnimationFrame(animateDepth);
+        else frame=0;
       }
-      window.addEventListener('scroll',requestUpdate,{passive:true});
-      window.addEventListener('resize',requestUpdate,{passive:true});
-      updateDepth();
+      window.addEventListener('scroll',measureDepth,{passive:true});
+      window.addEventListener('resize',measureDepth,{passive:true});
+      measureDepth();
     })();
   </script>
 
