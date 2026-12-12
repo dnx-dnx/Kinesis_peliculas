@@ -21,6 +21,9 @@
 <div class="radio-status" id="radioStatus" role="status" aria-live="polite">Elige una lista para cargar sus emisoras.</div>
 </section>
 <aside class="radio-library"><h2>COLECCIONES DE RADIO M3U</h2><div class="source-list" id="sourceList">
+<button class="source-card" data-source="hits"><strong>Hits Pop Internacional</strong><span>Pop actual y éxitos internacionales en inglés · Capital, Hits Radio y BBC Radio 1.</span></button>
+<button class="source-card" data-source="dance"><strong>Pop &amp; Dance Internacional</strong><span>Dance-pop, grandes éxitos y energía continua.</span></button>
+<button class="source-card" data-source="urban"><strong>R&amp;B y Urbano Internacional</strong><span>Hip-hop, R&amp;B y sonidos urbanos en inglés.</span></button>
 <button class="source-card" data-source="metalwar"><strong>Metal Music Online · Metalwar</strong><span>Emisora oficial Metalwar, streaming continuo 24/7.</span></button>
 <button class="source-card" data-source="metal"><strong>Metal · Colección global</strong><span>Lista de emisoras metal recopiladas desde Radio Browser.</span></button>
 </div><p class="radio-note">Las listas son externas y pueden cambiar. Algunas emisoras pueden estar temporalmente fuera de servicio o bloquear la reproducción desde navegadores.</p><a class="back-link" href="listas.html">Ver también las listas M3U de televisión →</a></aside>
@@ -31,6 +34,9 @@
 <script>
 (()=>{
  const SOURCES={
+  hits:{name:'Hits Pop Internacional',url:'https://raw.githubusercontent.com/dnx-dnx/Kinesis_peliculas/main/listas-radio/hits-pop-internacional.m3u'},
+  dance:{name:'Pop & Dance Internacional',url:'https://raw.githubusercontent.com/dnx-dnx/Kinesis_peliculas/main/listas-radio/pop-dance-internacional.m3u'},
+  urban:{name:'R&B y Urbano Internacional',url:'https://raw.githubusercontent.com/dnx-dnx/Kinesis_peliculas/main/listas-radio/rnb-urbano-internacional.m3u'},
   metalwar:{name:'Metal Music Online · Metalwar',url:'https://c2.radioboss.fm/playlist/674/stream.m3u'},
   metal:{name:'Metal · Colección global',url:'https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/metal.m3u'}
  };
@@ -134,7 +140,7 @@
  audio.addEventListener('play',syncControls);audio.addEventListener('pause',syncControls);audio.addEventListener('ended',()=>{if(stations.length>1&&current>=0)playStation((current+1)%stations.length);});audio.addEventListener('waiting',()=>status.textContent='Cargando audio…');audio.addEventListener('error',()=>{status.textContent='Error de reproducción: el formato o la señal puede no ser compatible con este navegador.';syncControls();});
  const volume=document.getElementById('volume'),volumeValue=document.getElementById('volumeValue');audio.volume=.8;volume.addEventListener('input',()=>{audio.volume=Number(volume.value);volumeValue.textContent=Math.round(audio.volume*100)+'%';});
  document.querySelectorAll('[data-source]').forEach(b=>b.addEventListener('click',()=>loadSource(b.dataset.source)));
- syncControls();loadSource('metalwar');
+ syncControls();loadSource('hits');
 })();
 </script>
 <script src="data-meter.js"></script>
