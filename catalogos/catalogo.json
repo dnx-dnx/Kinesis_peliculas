@@ -353,6 +353,13 @@
     "proveedor": "CineFlix",
     "url": "https://cineflix.click/embed/movie/1437511?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/1437511?lang=es&audio=es-419",
-    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado.",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Crimen",
+      "Comedia"
+    ],
+    "poster": "https://www.impawards.com/2026/posters/how_to_rob_a_bank.jpg"
   }
 ]
