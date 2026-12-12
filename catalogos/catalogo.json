@@ -245,5 +245,15 @@
     "url": "https://cineflix.click/embed/movie/1300968?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/1300968?lang=es&audio=es-419",
     "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
+    "id": "spider-man-un-nuevo-dia-2026",
+    "titulo": "Spider-Man: Un nuevo día",
+    "tipo": "Película",
+    "anio": 2026,
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/969681?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/969681?lang=es&audio=es-419",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   }
 ]
