@@ -172,5 +172,38 @@
     })();
   </script>
   <script src="app.js"></script>
+
+  <script>
+    (function(){
+      const hero=document.querySelector('.hero');
+      const artifacts=hero&&hero.querySelector('.hero-artifacts');
+      if(!hero||!artifacts||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+      let queued=false;
+      function updateDepth(){
+        queued=false;
+        const rect=hero.getBoundingClientRect();
+        const span=window.innerHeight+rect.height;
+        const progress=Math.max(0,Math.min(1,(window.innerHeight-rect.top)/span));
+        const centered=progress-.5;
+        const y=(progress-.12)*-72;
+        const scale=.88+Math.sin(progress*Math.PI)*.27;
+        const rotate=centered*17;
+        const orbitalY=(progress-.5)*-30;
+        const copyY=(progress-.5)*-12;
+        artifacts.style.setProperty('--kynesis-parallax-y',y.toFixed(2)+'px');
+        artifacts.style.setProperty('--kynesis-parallax-scale',scale.toFixed(3));
+        artifacts.style.setProperty('--kynesis-parallax-rotate',rotate.toFixed(2)+'deg');
+        hero.style.setProperty('--kynesis-orbital-y',orbitalY.toFixed(2)+'px');
+        hero.style.setProperty('--kynesis-copy-y',copyY.toFixed(2)+'px');
+      }
+      function requestUpdate(){
+        if(!queued){queued=true;requestAnimationFrame(updateDepth);}
+      }
+      window.addEventListener('scroll',requestUpdate,{passive:true});
+      window.addEventListener('resize',requestUpdate,{passive:true});
+      updateDepth();
+    })();
+  </script>
+
 </body>
 </html>
