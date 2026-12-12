@@ -263,7 +263,14 @@
     "proveedor": "CineFlix",
     "url": "https://cineflix.click/embed/movie/1381071?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/1381071?lang=es&audio=es-419",
-    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado.",
+    "poster": "https://www.impawards.com/intl/japan/2026/posters/godzilla_minus_zero_ver8.jpg",
+    "tituloOriginal": "Godzilla -0.0",
+    "generos": [
+      "Ciencia ficción",
+      "Acción",
+      "Monstruos"
+    ]
   },
   {
     "id": "la-bolsa-magica-2026",
@@ -273,6 +280,14 @@
     "proveedor": "CineFlix",
     "url": "https://cineflix.click/embed/movie/1137888?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/1137888?lang=es&audio=es-419",
-    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado.",
+    "poster": "https://townsquare.media/site/442/files/2026/09/attachment-mwtb_2026_static2x3_arnold_2000x3000_evrgrn_pv_final_en-us_kaps.jpg?format=natural&q=75&w=1200",
+    "tituloOriginal": "The Man with the Bag",
+    "generos": [
+      "Comedia",
+      "Acción",
+      "Familiar",
+      "Fantasía"
+    ]
   }
 ]
