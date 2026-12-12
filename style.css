@@ -251,3 +251,30 @@ body> #watchSupport.watch-support>.support-content{
  .hero:before,.hero .orbital,.artifact{animation:none!important}
  html{scroll-behavior:auto}
 }
+
+
+/* Scroll-reactive depth for the KYNESIS hero */
+.hero-artifacts{
+ transform:translate3d(0,var(--kynesis-parallax-y,0px),0)
+   scale(var(--kynesis-parallax-scale,1))
+   rotateZ(var(--kynesis-parallax-rotate,0deg));
+ transform-origin:55% 48%;
+ will-change:transform;
+ transition:filter .25s ease;
+ filter:drop-shadow(0 18px 28px rgba(0,0,0,.28));
+}
+.hero-artifacts .artifact{backface-visibility:hidden}
+.hero-artifacts .artifact-image{--depth:1.18}
+.hero-artifacts .artifact-video{--depth:.88}
+.hero-artifacts .artifact-folder{--depth:1.32}
+.hero-artifacts .artifact-audio{--depth:1.08}
+.hero-artifacts .artifact-data{--depth:.72}
+.hero-artifacts .artifact{filter:drop-shadow(0 12px 10px rgba(0,0,0,.24))}
+.hero .orbital{translate:0 var(--kynesis-orbital-y,0px)}
+.hero-copy{translate:0 var(--kynesis-copy-y,0px)}
+@media(max-width:650px){
+ .hero-artifacts{transform-origin:80% 35%}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero-artifacts,.hero .orbital,.hero-copy{transform:none!important;translate:none!important;will-change:auto!important}
+}
