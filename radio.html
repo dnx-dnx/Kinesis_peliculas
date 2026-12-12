@@ -38,7 +38,7 @@
  const nowTitle=document.getElementById('nowTitle'),nowSubtitle=document.getElementById('nowSubtitle');
  const playPause=document.getElementById('playPause'),nextButton=document.getElementById('nextStation'),prevButton=document.getElementById('prevStation');
  const recordButton=document.getElementById('recordRadio'),recordStatus=document.getElementById('recordStatus');
- let recorder=null,recordedChunks=[],recordingStartedAt=0;
+ let recorder=null,recordedChunks=[],recordingStartedAt=0,recordingTimer=null;
  let stations=[],current=-1,activeSource='';
  function recordingLabel(){
   const seconds=Math.max(0,Math.floor((Date.now()-recordingStartedAt)/1000));
@@ -59,6 +59,7 @@
    recorder.ondataavailable=event=>{if(event.data&&event.data.size)recordedChunks.push(event.data);};
    recorder.onerror=()=>{recordStatus.textContent='Ocurrió un error durante la grabación.';recordButton.textContent='● REC';recordButton.classList.remove('recording');};
    recorder.onstop=()=>{
+    if(recordingTimer){clearInterval(recordingTimer);recordingTimer=null;}
     const type=recorder.mimeType||'audio/webm';
     const blob=new Blob(recordedChunks,{type});
     recordedChunks=[];
@@ -70,11 +71,12 @@
     document.body.appendChild(link);link.click();link.remove();
     setTimeout(()=>URL.revokeObjectURL(url),60000);
     recordStatus.textContent='Grabación finalizada. Se preparó la descarga ('+(blob.size/1048576).toFixed(2)+' MB). Revisa Descargas.';
-    recordButton.textContent='● REC';recordButton.classList.remove('recording');recorder=null;
+    recordButton.textContent='● REC';recordButton.classList.remove('recording');recorder=null;syncControls();
    };
    recorder.start(1000);
    recordButton.textContent='■ Finalizar y descargar';recordButton.classList.add('recording');
    recordStatus.textContent=recordingLabel();
+   recordingTimer=setInterval(()=>{if(recorder&&recorder.state==='recording')recordStatus.textContent=recordingLabel();},1000);
   }catch(error){recordStatus.textContent='No se pudo iniciar la grabación: '+error.message;}
  }
  function finishRecording(){
