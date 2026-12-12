@@ -211,3 +211,43 @@ body> #watchSupport.watch-support>.support-content{
 }
 .dragon-ball-btn span{font-size:18px;line-height:1}
 .dragon-ball-btn:hover{transform:translateY(-2px);border-color:#ffd78d;background:linear-gradient(110deg,#694020,#302015)}
+
+
+/* KYNESIS spatial media field — original CSS implementation inspired by open motion patterns */
+.hero{isolation:isolate}
+.hero:before{animation:heroAmberBreath 12s ease-in-out infinite alternate}
+.hero-artifacts{position:absolute;z-index:1;right:5%;top:72px;width:min(46vw,500px);height:360px;pointer-events:none;perspective:900px}
+.artifact{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:82px;height:96px;border:1px solid rgba(255,213,151,.62);border-radius:17px;background:linear-gradient(145deg,rgba(255,255,255,.19),rgba(255,255,255,.035) 45%,rgba(104,55,25,.3)),rgba(28,19,14,.68);box-shadow:inset 0 1px 0 #fff5,0 16px 30px #0008,0 0 24px #e4a85a24;backdrop-filter:blur(12px);transform-style:preserve-3d;animation:artifactFloat 7s ease-in-out infinite}
+.artifact span{font:500 34px Inter,Arial,sans-serif;color:#ffe0a5;text-shadow:0 0 16px #f0b45a99;line-height:1}
+.artifact small{font:600 8px Inter,Arial,sans-serif;letter-spacing:1.4px;color:#d6b98d}
+.artifact-image{left:8%;top:28px;transform:rotateY(-18deg) rotateZ(-9deg);animation-delay:-1s}
+.artifact-video{right:12%;top:18px;width:76px;height:92px;animation-delay:-3.4s}
+.artifact-video span{color:#ffcc77}
+.artifact-folder{left:29%;bottom:20px;width:94px;height:72px;border-radius:13px;transform:rotateY(16deg) rotateZ(7deg);animation-delay:-2.1s}
+.artifact-audio{right:2%;bottom:24px;width:70px;height:82px;animation-delay:-4.6s}
+.artifact-data{left:58%;top:132px;width:62px;height:72px;animation-delay:-5.2s}
+.artifact-orbit{position:absolute;inset:14px 7% 12px 8%;border:1px solid #f0b45a40;border-radius:50%;transform:rotateX(67deg) rotateZ(-18deg);box-shadow:0 0 30px #f0b45a16}
+@keyframes artifactFloat{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -16px;rotate:3deg}}
+@keyframes heroAmberBreath{0%{opacity:.65;filter:hue-rotate(-5deg)}100%{opacity:1;filter:hue-rotate(8deg)}}
+.hero .orbital{animation:orbitalDrift 16s ease-in-out infinite}
+@keyframes orbitalDrift{0%,100%{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(0,-9px,0) rotate(4deg)}}
+.genre-card,.movie-card,.movie-item{transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s}
+.genre-card:hover,.movie-card:hover,.movie-item:hover{transform:translateY(-5px);box-shadow:0 14px 32px #0008,0 0 20px #f0b45a18}
+@media(max-width:950px){.hero-artifacts{right:0;opacity:.8;transform:scale(.9);transform-origin:right center}}
+@media(max-width:650px){
+ .hero-artifacts{right:-28px;top:104px;width:245px;height:250px;opacity:.68;transform:scale(.78);transform-origin:top right}
+ .artifact{width:66px;height:78px;border-radius:13px}
+ .artifact span{font-size:27px}
+ .artifact small{font-size:7px}
+ .artifact-image{left:4%;top:12px}
+ .artifact-video{right:9%;top:2px}
+ .artifact-folder{left:20%;bottom:8px}
+ .artifact-audio{right:0;bottom:10px}
+ .artifact-data{left:55%;top:94px}
+ .hero .orbital{opacity:.32}
+ .hero-bottom{position:relative}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero:before,.hero .orbital,.artifact{animation:none!important}
+ html{scroll-behavior:auto}
+}
