@@ -306,7 +306,7 @@
     "proveedor": "CineFlix",
     "url": "https://cineflix.click/embed/movie/299536?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/299536?lang=es&audio=es-419",
-    "poster": "https://www.impawards.com/2018/posters/avengers_infinity_war.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGamongd6e1j1.jpg",
     "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   },
   {
@@ -362,5 +362,22 @@
       "Drama"
     ],
     "poster": "https://es.web.img3.acsta.net/img/66/5f/665f62ff56055a7e0e2c93faffaa4210.jpg"
+  },
+  {
+    "id": "wildwood-2026",
+    "titulo": "Wildwood",
+    "tituloOriginal": "Wildwood",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Animación",
+      "Aventura",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/791523?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/791523?lang=es&audio=es-419",
+    "poster": "https://www.impawards.com/2026/posters/wildwood_ver5.jpg",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   }
 ]
