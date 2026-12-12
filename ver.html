@@ -38,6 +38,11 @@
   <header class="topbar"><a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><nav class="main-nav"><a href="./#inicio">Inicio</a><a href="./#catalogo">Catálogo</a><a href="en-vivo.html">En vivo</a></nav></header>
   <main class="watch-main">
     <a class="watch-back" href="./#catalogo">← Volver al catálogo</a>
+    <section id="watchLoading" class="watch-card watch-error" role="status" aria-live="polite">
+      <h1>Preparando KYNESIS Player…</h1>
+      <p>Estamos cargando la ficha y verificando el enlace. Esto no debería tardar más de unos segundos.</p>
+      <a class="primary-btn" href="./#catalogo">Volver al catálogo</a>
+    </section>
     <section class="watch-card" id="watchCard" hidden>
       <div class="watch-heading"><div class="watch-title-group"><p class="eyebrow">KYNESIS PLAYER · REPRODUCCIÓN INDIVIDUAL</p><div class="watch-title-line"><h1 id="movieTitle">Cargando…</h1><details class="support-dropdown watch-support" id="watchSupport">
           <summary><span class="support-heart">♡</span> Apoya a KYNESIS <span class="support-chevron">⌄</span></summary>
@@ -75,35 +80,114 @@
     <section class="watch-card watch-error" id="watchError" hidden><h1>Contenido no disponible</h1><p>No encontramos este título en el catálogo KYNESIS.</p><a class="primary-btn" href="./#catalogo">Volver al catálogo</a></section>
   </main>
   <script>
-    (async function(){
-      const id=new URLSearchParams(location.search).get('id'),watchCard=document.getElementById('watchCard'),watchError=document.getElementById('watchError');
-      try{
-        const response=await fetch('./catalogos/catalogo.json',{cache:'no-store'});
-        if(!response.ok)throw new Error('No se pudo cargar el catálogo ('+response.status+')');
-        const items=await response.json(),movie=items.find(x=>String(x.id)===String(id)),source=movie&&(movie.embedUrl||movie.url);
-        if(!movie||!source){watchError.hidden=false;return;}
-        document.title=movie.titulo+' | KYNESIS';
-        document.getElementById('movieTitle').textContent=movie.titulo||'';
+    (function(){
+      const loading=document.getElementById('watchLoading');
+      const watchCard=document.getElementById('watchCard');
+      const watchError=document.getElementById('watchError');
+      const params=new URLSearchParams(location.search);
+      const id=params.get('id');
+      let finished=false;
+
+      function showFailure(message){
+        if(finished)return;
+        finished=true;
+        loading.hidden=true;
+        watchCard.hidden=true;
+        watchError.hidden=false;
+        const p=watchError.querySelector('p');
+        if(p)p.textContent=message;
+      }
+      function showPlayerProblem(message){
+        const box=document.querySelector('[data-player-error]');
+        if(box){box.hidden=false;box.textContent=message;}
+        const status=document.querySelector('[data-player-status]');
+        if(status)status.textContent='Revisa el enlace o inténtalo de nuevo';
+      }
+      function loadScriptWithTimeout(src,ms){
+        return new Promise((resolve,reject)=>{
+          const script=document.createElement('script');
+          let settled=false;
+          const timer=setTimeout(()=>{
+            if(settled)return;
+            settled=true;
+            script.remove();
+            reject(new Error('El reproductor tardó demasiado en responder.'));
+          },ms);
+          script.src=src;
+          script.async=true;
+          script.onload=()=>{if(settled)return;settled=true;clearTimeout(timer);resolve();};
+          script.onerror=()=>{if(settled)return;settled=true;clearTimeout(timer);reject(new Error('No se pudo descargar el motor del reproductor.'))};
+          document.head.appendChild(script);
+        });
+      }
+      async function init(){
+        if(!id){showFailure('No se recibió el identificador de la película. Regresa al catálogo y vuelve a seleccionarla.');return;}
+        const controller=new AbortController();
+        const fetchTimer=setTimeout(()=>controller.abort(),12000);
+        let items;
+        try{
+          const response=await fetch('./catalogos/catalogo.json?nocache='+Date.now(),{cache:'no-store',signal:controller.signal});
+          if(!response.ok)throw new Error('El catálogo respondió con HTTP '+response.status+'.');
+          items=await response.json();
+          if(!Array.isArray(items))throw new Error('El catálogo tiene un formato no válido.');
+        }catch(error){
+          showFailure(error.name==='AbortError'
+            ?'La carga del catálogo agotó el tiempo de espera. Comprueba tu conexión e inténtalo otra vez.'
+            :'No se pudo cargar el catálogo: '+(error.message||'error desconocido'));
+          return;
+        }finally{clearTimeout(fetchTimer);}
+
+        const movie=items.find(item=>String(item.id)===String(id));
+        const source=movie&&(movie.embedUrl||movie.url);
+        if(!movie||!source){showFailure('No encontramos esta película o todavía no tiene un enlace de reproducción.');return;}
+
+        document.title=(movie.titulo||'KYNESIS Player')+' | KYNESIS';
+        document.getElementById('movieTitle').textContent=movie.titulo||'Sin título';
         document.getElementById('movieMeta').textContent=[movie.anio,(movie.generos||[]).join(' · ')].filter(Boolean).join('  |  ');
         document.getElementById('movieNote').textContent=movie.nota||'La reproducción depende de la disponibilidad y los permisos del proveedor.';
-        const sourceLink=document.getElementById('openSource');sourceLink.href=source;
+        const sourceLink=document.getElementById('openSource');
+        sourceLink.href=source;
+
+        loading.hidden=true;
+        watchCard.hidden=false;
+        finished=true;
+
         if(movie.proveedor==='MegaUp'||movie.modoReproduccion==='external-download'){
           document.getElementById('kynesis-player').hidden=true;
-          const panel=document.getElementById('externalSourcePanel');panel.hidden=false;
-          document.getElementById('externalSourceTitle').textContent=movie.titulo;
+          const panel=document.getElementById('externalSourcePanel');
+          panel.hidden=false;
+          document.getElementById('externalSourceTitle').textContent=movie.titulo||'Fuente externa';
           document.getElementById('externalSourceText').textContent=movie.nota||'Esta fuente requiere abrir el proveedor original.';
           document.getElementById('externalPassword').textContent=movie.password?'Contraseña: '+movie.password:'';
-          document.getElementById('externalOpen').href=source;sourceLink.hidden=true;
+          document.getElementById('externalOpen').href=source;
+          sourceLink.hidden=true;
         }else{
-          const playerScript=document.createElement('script');playerScript.src='./universal-player.js';
-          await new Promise((resolve,reject)=>{playerScript.onload=resolve;playerScript.onerror=()=>reject(new Error('No se pudo cargar universal-player.js'));document.head.appendChild(playerScript);});
-          if(!window.KynesisUniversalPlayer)throw new Error('El reproductor universal no se inicializó.');
-          window.KynesisUniversalPlayer.load(source);
+          try{
+            await loadScriptWithTimeout('./universal-player.js',10000);
+            if(!window.KynesisUniversalPlayer)throw new Error('El motor se descargó, pero no se inicializó.');
+            window.KynesisUniversalPlayer.load(source);
+          }catch(error){
+            showPlayerProblem('No se pudo iniciar el reproductor: '+error.message+' Puedes abrir la fuente original con el botón inferior.');
+          }
         }
-        document.getElementById('watchCopyAccount').addEventListener('click',async()=>{const status=document.getElementById('watchCopyStatus');try{await navigator.clipboard.writeText(document.getElementById('watchSupportAccount').textContent.trim());status.textContent='Número copiado.';}catch(e){status.textContent='Mantén pulsado el número para copiarlo.';}});
-        document.getElementById('copyLink').addEventListener('click',async()=>{const b=document.getElementById('copyLink');try{await navigator.clipboard.writeText(location.href);b.textContent='Enlace copiado';}catch(e){b.textContent='Copia la URL del navegador';}});
-        watchCard.hidden=false;
-      }catch(error){console.error('KYNESIS PLAYER:',error);watchError.hidden=false;watchError.querySelector('p').textContent='Error al iniciar el reproductor: '+error.message;}
+
+        const copyAccount=document.getElementById('watchCopyAccount');
+        if(copyAccount)copyAccount.addEventListener('click',async()=>{
+          const status=document.getElementById('watchCopyStatus');
+          try{await navigator.clipboard.writeText(document.getElementById('watchSupportAccount').textContent.trim());status.textContent='Número copiado.';}
+          catch(e){status.textContent='Mantén pulsado el número para copiarlo.';}
+        });
+        const copyLink=document.getElementById('copyLink');
+        if(copyLink)copyLink.addEventListener('click',async()=>{
+          try{await navigator.clipboard.writeText(location.href);copyLink.textContent='Enlace copiado';}
+          catch(e){copyLink.textContent='Copia la URL del navegador';}
+        });
+      }
+
+      init().catch(error=>showFailure('Error inesperado al abrir la película: '+(error.message||error)));
+      setTimeout(()=>{
+        if(!finished)showFailure('La página no terminó de inicializarse. Usa Volver al catálogo y vuelve a intentarlo.');
+      },18000);
     })();
   </script>
 <script src="data-meter.js"></script>
