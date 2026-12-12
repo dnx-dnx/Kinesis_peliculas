@@ -306,7 +306,7 @@
     "proveedor": "CineFlix",
     "url": "https://cineflix.click/embed/movie/299536?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/299536?lang=es&audio=es-419",
-    "poster": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGamongd6e1j1.jpg",
+    "poster": "https://image.tmdb.org/t/p/w780/7WsyChQLEftFiDOVTGamongd6e1j1.jpg",
     "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   },
   {
@@ -324,7 +324,7 @@
     "proveedor": "CineFlix",
     "url": "https://cineflix.click/embed/movie/299534?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/299534?lang=es&audio=es-419",
-    "poster": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+    "poster": "https://image.tmdb.org/t/p/w780/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
     "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   },
   {
@@ -342,7 +342,7 @@
     "proveedor": "CineFlix",
     "url": "https://cineflix.click/embed/movie/99861?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/99861?lang=es&audio=es-419",
-    "poster": "https://image.tmdb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
+    "poster": "https://image.tmdb.org/t/p/w780/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
     "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   },
   {
@@ -361,7 +361,7 @@
       "Suspenso",
       "Drama"
     ],
-    "poster": "https://www.impawards.com/2026/posters/how_to_rob_a_bank.jpg"
+    "poster": "https://www.impawards.com/2026/posters/how_to_rob_a_bank_ver4.jpg"
   },
   {
     "id": "wildwood-2026",
