@@ -213,11 +213,10 @@
       "Suspenso"
     ],
     "poster": "https://storage.googleapis.com/citicinemas-store/Movie-2332/poster/eUbClzTVSYkc/RESIDENT%20EVIL%20NOCHE%20CERO.jpg",
-    "proveedor": "MegaUp",
-    "url": "https://download.megaup.net/?url=l9OwIz8mqd2LDNCTvf69KR+NLgjid+L5K5amII+WIJHO6LtC3dSCPnlXut2YKamjZfPVGVVp5exSx5JgSZGqrNein9THDBglPchMD9VKz6IFnKFvJLIPAMFFQ2DOpgF7rz0HDORnJ4ddLPT7DfGL+T4mo5IW42rq+xNhrgPuKgex2+6WU8zMQZUvTCAL6d84Y68Z6J0rB+Ya/N9JeB0daFdvjAIu1XFb1BwhM5Ci3HMDRGWGoFoRez2SZu8luodkYhnxiaJ2MRHVOXGhNsWs5vY3l14fdWZe+qkbrT9EudLjMaYePRK5Y5JcfhJYYZqAi2uDv5eGB9CvPWYkZgTwDq0DxKYc/VhZbo58JBSmFDDjPfl8TIe4mpUFuEMNr6isqEVZG0v6E5pOGxx7fu38acsKs9lT/4pTVPvAA2Gt7ELEB89lplH+/l2Uc3PMX4Ycm2frRsMf9q7vOX8U9GZhmi9GrIeLwSihMwDKz54dH8kxAtpFiJCwBvjKeyoBtWY3+f6T6AUNEh33gN9mTDbD6gem/jA5XDclsyLC77P+GucskLBlXrCmHoqJVmzVrqKWgWfSvf0GOrxdoSVhfvokhjWOAZ2oMVuQJly6S42qOm1gorgMAmYhHT1sB0kifm3rwJe5nHK0D9851qpwhN2MRczNx+bEPY5/zgZbQHpORkc=",
-    "password": "hackstore.ac",
-    "modoReproduccion": "external-download",
-    "nota": "Fuente MegaUp. Abre la fuente original para continuar; contraseña: hackstore.ac. Este enlace es una página de descarga y no una URL de video directa, por lo que no puede reproducirse dentro del iframe de KYNESIS sin una fuente de streaming compatible."
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1423191?lang=es&audio=es-419",
+    "nota": "Fuente MegaUp. Abre la fuente original para continuar; contraseña: hackstore.ac. Este enlace es una página de descarga y no una URL de video directa, por lo que no puede reproducirse dentro del iframe de KYNESIS sin una fuente de streaming compatible.",
+    "embedUrl": "https://cineflix.click/embed/movie/1423191?lang=es&audio=es-419"
   },
   {
     "id": "libranos-del-mal-2014",
