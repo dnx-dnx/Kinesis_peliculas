@@ -79,3 +79,43 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradi
 /* Código QR Cuik */
 .support-qr-frame{position:relative;width:min(100%,290px);margin:8px auto 12px;padding:10px;background:#fff;border-radius:12px;box-shadow:0 8px 24px #0005}
 .support-qr-image{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+
+
+/* Acceso flotante permanente para apoyar a KYNESIS */
+.support-dropdown{
+  position:fixed!important;
+  right:16px!important;
+  bottom:18px!important;
+  top:auto!important;
+  left:auto!important;
+  z-index:10050!important;
+  width:auto!important;
+  max-width:calc(100vw - 24px)!important;
+  margin:0!important;
+}
+.support-dropdown>summary{
+  width:auto!important;
+  min-height:48px;
+  justify-content:center;
+  border-radius:999px!important;
+  padding:13px 19px!important;
+  background:linear-gradient(110deg,#6b3c20,#24170f)!important;
+  box-shadow:0 8px 28px #000b,0 0 0 3px #f0b45a22!important;
+}
+.support-dropdown>.support-content{
+  position:absolute!important;
+  top:auto!important;
+  bottom:calc(100% + 12px)!important;
+  right:0!important;
+  left:auto!important;
+  width:min(390px,calc(100vw - 28px))!important;
+  max-height:min(72dvh,620px)!important;
+  overflow-y:auto!important;
+  overscroll-behavior:contain;
+  margin:0!important;
+}
+@media(max-width:650px){
+  .support-dropdown{right:12px!important;bottom:14px!important}
+  .support-dropdown>summary{font-size:12px!important;padding:12px 16px!important}
+  .support-dropdown>.support-content{width:min(370px,calc(100vw - 24px))!important;max-height:70dvh!important}
+}
