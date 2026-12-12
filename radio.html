@@ -16,7 +16,7 @@
 <section class="radio-player">
 <div class="radio-now"><div class="radio-art">♫</div><div><small>REPRODUCIENDO AHORA</small><h2 id="nowTitle">Selecciona una emisora</h2><p id="nowSubtitle">KYNESIS Radio Player</p></div></div>
 <audio id="radioAudio" preload="none" playsinline></audio>
-<div class="radio-actions"><button class="primary" id="playPause" type="button" disabled>▶ Reproducir</button><button id="stopRadio" type="button">■ Detener</button><button id="nextStation" type="button" disabled>⏭ Siguiente</button></div>
+<div class="radio-actions"><button id="prevStation" type="button" disabled>⏮ Anterior</button><button class="primary" id="playPause" type="button" disabled>▶ Reproducir</button><button id="stopRadio" type="button">■ Detener</button><button id="nextStation" type="button" disabled>⏭ Siguiente</button></div>
 <label class="volume-row">Volumen <input id="volume" type="range" min="0" max="1" step=".01" value=".8"><output id="volumeValue">80%</output></label>
 <div class="radio-status" id="radioStatus" role="status" aria-live="polite">Elige una lista para cargar sus emisoras.</div>
 </section>
@@ -36,12 +36,13 @@
  };
  const audio=document.getElementById('radioAudio'),status=document.getElementById('radioStatus'),list=document.getElementById('stationList');
  const nowTitle=document.getElementById('nowTitle'),nowSubtitle=document.getElementById('nowSubtitle');
- const playPause=document.getElementById('playPause'),nextButton=document.getElementById('nextStation');
+ const playPause=document.getElementById('playPause'),nextButton=document.getElementById('nextStation'),prevButton=document.getElementById('prevStation');
  let stations=[],current=-1,activeSource='';
  function syncControls(){
   const hasStation=current>=0&&current<stations.length;
   playPause.disabled=!hasStation;
   nextButton.disabled=stations.length<2||!hasStation;
+  prevButton.disabled=stations.length<2||!hasStation;
   playPause.textContent=audio.paused?'▶ Reproducir':'Ⅱ Pausar';
  }
  const safeUrl=value=>{try{const u=new URL(value);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}};
@@ -83,6 +84,7 @@
  });
  document.getElementById('stopRadio').addEventListener('click',()=>{audio.pause();audio.removeAttribute('src');audio.load();current=-1;syncControls();status.textContent='Reproducción detenida.';});
  nextButton.addEventListener('click',()=>{if(stations.length>1&&current>=0)playStation((current+1)%stations.length);});
+ prevButton.addEventListener('click',()=>{if(stations.length>1&&current>=0)playStation((current-1+stations.length)%stations.length);});
  audio.addEventListener('play',syncControls);audio.addEventListener('pause',syncControls);audio.addEventListener('ended',()=>{if(stations.length>1&&current>=0)playStation((current+1)%stations.length);});audio.addEventListener('waiting',()=>status.textContent='Cargando audio…');audio.addEventListener('error',()=>{status.textContent='Error de reproducción: el formato o la señal puede no ser compatible con este navegador.';syncControls();});
  const volume=document.getElementById('volume'),volumeValue=document.getElementById('volumeValue');audio.volume=.8;volume.addEventListener('input',()=>{audio.volume=Number(volume.value);volumeValue.textContent=Math.round(audio.volume*100)+'%';});
  document.querySelectorAll('[data-source]').forEach(b=>b.addEventListener('click',()=>loadSource(b.dataset.source)));
