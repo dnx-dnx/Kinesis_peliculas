@@ -264,5 +264,15 @@
     "url": "https://cineflix.click/embed/movie/1381071?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/1381071?lang=es&audio=es-419",
     "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
+    "id": "la-bolsa-magica-2026",
+    "titulo": "La bolsa mágica",
+    "tipo": "Película",
+    "anio": 2026,
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1137888?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1137888?lang=es&audio=es-419",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   }
 ]
