@@ -215,7 +215,7 @@
     "poster": "https://storage.googleapis.com/citicinemas-store/Movie-2332/poster/eUbClzTVSYkc/RESIDENT%20EVIL%20NOCHE%20CERO.jpg",
     "proveedor": "CineFlix",
     "url": "https://cineflix.click/embed/movie/1423191?lang=es&audio=es-419",
-    "nota": "Fuente MegaUp. Abre la fuente original para continuar; contraseña: hackstore.ac. Este enlace es una página de descarga y no una URL de video directa, por lo que no puede reproducirse dentro del iframe de KYNESIS sin una fuente de streaming compatible.",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado.",
     "embedUrl": "https://cineflix.click/embed/movie/1423191?lang=es&audio=es-419"
   },
   {
@@ -235,5 +235,15 @@
     "embedUrl": "https://mega.nz/embed/ihRBHSKI#f0chMIh7gCi7QbKpL1fA0cmsdqWZq4p7MG5mZQTf2a8",
     "proveedor": "MEGA",
     "nota": "Reproducción mediante el reproductor MEGA integrado en KYNESIS. La disponibilidad y reproducción del archivo deben comprobarse en el sitio publicado."
+  },
+  {
+    "id": "los-juegos-del-hambre-2026",
+    "titulo": "Los juegos del hambre 2026",
+    "tipo": "Película",
+    "anio": 2026,
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1300968?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1300968?lang=es&audio=es-419",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   }
 ]
