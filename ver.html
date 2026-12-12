@@ -113,6 +113,29 @@
           document.head.appendChild(script);
         });
       }
+      function normalizeEmbedUrl(raw){
+        if(!raw)return '';
+        let value=String(raw).trim();
+        try{
+          const parsed=new URL(value,location.href);
+          if(!['http:','https:'].includes(parsed.protocol))return '';
+          value=parsed.href;
+        }catch(e){return '';}
+
+        let match=value.match(/drive\.google\.com\/file\/d\/([^/?#]+)/i);
+        if(match)return 'https://drive.google.com/file/d/'+match[1]+'/preview';
+        match=value.match(/drive\.google\.com\/(?:open|uc)\?(?:[^#]*&)?id=([^&#]+)/i);
+        if(match)return 'https://drive.google.com/file/d/'+match[1]+'/preview';
+
+        match=value.match(/mega\.nz\/(?:file|embed)\/([^#?]+)(?:#([^?]+))?/i);
+        if(match)return 'https://mega.nz/embed/'+match[1]+(match[2]?'#'+match[2]:'');
+
+        match=value.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]+)/i);
+        if(match)return 'https://www.youtube.com/embed/'+match[1];
+
+        return value;
+      }
+
       async function init(){
         if(!id){showFailure('No se recibió el identificador de la película. Regresa al catálogo y vuelve a seleccionarla.');return;}
         const controller=new AbortController();
