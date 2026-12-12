@@ -1,0 +1,19 @@
+{
+  "name": "KYNESIS TV",
+  "short_name": "KYNESIS",
+  "description": "Cine y entretenimiento KYNESIS para pantallas grandes.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#090b12",
+  "theme_color": "#090b12",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
