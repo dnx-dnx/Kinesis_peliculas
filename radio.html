@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100d0c">
+<title>KYNESIS · Radio</title><link rel="stylesheet" href="style.css">
+<style>
+.radio-main{width:min(1180px,calc(100% - 32px));margin:38px auto 76px}.radio-hero{position:relative;overflow:hidden;padding:clamp(24px,5vw,52px);border:1px solid #d7a66b35;border-radius:20px;background:linear-gradient(115deg,rgba(20,13,10,.96),rgba(48,24,17,.82)),radial-gradient(circle at 85% 20%,#a84b2544,transparent 40%)}.radio-hero h1{font:700 clamp(2rem,5vw,3.4rem) Orbitron,sans-serif;margin:0 0 12px}.radio-hero p{max-width:680px;color:#c9b7a4;line-height:1.65}.radio-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(270px,.8fr);gap:18px;margin-top:22px}.radio-player,.radio-library{border:1px solid #d7a66b35;border-radius:16px;background:rgba(22,16,13,.72);backdrop-filter:blur(18px);box-shadow:0 16px 42px #0005}.radio-player{padding:22px;min-width:0}.radio-now{display:flex;align-items:center;gap:16px;margin-bottom:20px}.radio-art{width:82px;height:82px;flex:none;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#6d291d,#171014);border:1px solid #e5a85b66;font-size:34px}.radio-now small{color:#d7a66b;letter-spacing:2px;font:600 10px Orbitron}.radio-now h2{font-size:19px;margin:6px 0}.radio-now p{margin:0;color:#b8aaa0;font-size:12px}.radio-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.radio-actions button,.radio-source-btn{border:1px solid #d7a66b55;background:#ffffff0c;color:#f5e8da;border-radius:10px;padding:11px 15px;cursor:pointer}.radio-actions button.primary{background:linear-gradient(100deg,#a65c2c,#c18b43);border:0;color:white;font-weight:700}.radio-actions button:disabled{opacity:.45;cursor:not-allowed}.volume-row{display:flex;align-items:center;gap:12px;margin-top:18px;color:#b8aaa0;font-size:12px}.volume-row input{flex:1;accent-color:#d7a66b}.radio-status{margin-top:14px;color:#d7b98f;font-size:12px;min-height:18px}.radio-library{padding:18px}.radio-library h2{font:600 14px Orbitron;margin:2px 0 14px}.source-list{display:grid;gap:9px}.source-card{width:100%;text-align:left;padding:13px;border:1px solid #ffffff20;border-radius:11px;background:rgba(255,255,255,.055);color:#f5e8da;cursor:pointer}.source-card.active{border-color:#d7a66b;background:rgba(215,166,107,.15)}.source-card strong{display:block;font-size:12px}.source-card span{display:block;margin-top:5px;color:#b8aaa0;font-size:11px;line-height:1.4}.station-panel{margin-top:22px;padding:20px;border:1px solid #d7a66b35;border-radius:16px;background:rgba(22,16,13,.72);backdrop-filter:blur(18px)}.station-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}.station-head h2{font:600 15px Orbitron;margin:0}.station-head span{font-size:11px;color:#b8aaa0}.station-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:9px}.station-item{display:flex;align-items:center;gap:10px;text-align:left;min-width:0;padding:12px;border:1px solid #ffffff1c;border-radius:10px;background:rgba(255,255,255,.045);color:#f5e8da;cursor:pointer}.station-item.active{border-color:#d7a66b;background:rgba(215,166,107,.14)}.station-item .station-icon{width:30px;height:30px;flex:none;display:grid;place-items:center;border-radius:8px;background:#d7a66b22;color:#e4b978}.station-item strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px}.station-item small{display:block;color:#b8aaa0;font-size:10px;margin-top:4px}.radio-note{margin-top:18px;padding:14px;border:1px solid #ffffff20;border-radius:12px;color:#b8aaa0;font-size:11px;line-height:1.6}.back-link{display:inline-block;margin-bottom:16px;color:#d7b98f;font-size:12px}
+@media(max-width:760px){.radio-layout{grid-template-columns:1fr}.radio-player{padding:17px}.radio-library{padding:15px}.radio-hero{border-radius:14px}.station-list{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header class="topbar"><a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><nav class="main-nav"><a href="./">Inicio</a><a href="en-vivo.html">TV Mundo</a><a href="listas.html">TV en Latino</a><a class="active" href="radio.html">Radio</a></nav></header>
+<main class="radio-main">
+<a class="back-link" href="./">← Volver a KYNESIS</a>
+<section class="radio-hero"><p class="eyebrow">KYNESIS · AUDIO EN DIRECTO</p><h1>Radio online</h1><p>Escucha emisoras en directo desde un reproductor integrado de KYNESIS. Selecciona una colección M3U y después elige la estación que quieras reproducir.</p></section>
+<div class="radio-layout">
+<section class="radio-player">
+<div class="radio-now"><div class="radio-art">♫</div><div><small>REPRODUCIENDO AHORA</small><h2 id="nowTitle">Selecciona una emisora</h2><p id="nowSubtitle">KYNESIS Radio Player</p></div></div>
+<audio id="radioAudio" preload="none" playsinline></audio>
+<div class="radio-actions"><button class="primary" id="playPause" type="button" disabled>▶ Reproducir</button><button id="stopRadio" type="button">■ Detener</button><button id="nextStation" type="button" disabled>⏭ Siguiente</button></div>
+<label class="volume-row">Volumen <input id="volume" type="range" min="0" max="1" step=".01" value=".8"><output id="volumeValue">80%</output></label>
+<div class="radio-status" id="radioStatus" role="status" aria-live="polite">Elige una lista para cargar sus emisoras.</div>
+</section>
+<aside class="radio-library"><h2>COLECCIONES DE RADIO M3U</h2><div class="source-list" id="sourceList">
+<button class="source-card" data-source="metalwar"><strong>Metal Music Online · Metalwar</strong><span>Emisora oficial Metalwar, streaming continuo 24/7.</span></button>
+<button class="source-card" data-source="metal"><strong>Metal · Colección global</strong><span>Lista de emisoras metal recopiladas desde Radio Browser.</span></button>
+</div><p class="radio-note">Las listas son externas y pueden cambiar. Algunas emisoras pueden estar temporalmente fuera de servicio o bloquear la reproducción desde navegadores.</p><a class="back-link" href="listas.html">Ver también las listas M3U de televisión →</a></aside>
+</div>
+<section class="station-panel"><div class="station-head"><h2>EMISORAS DISPONIBLES</h2><span id="stationCount">0 emisoras</span></div><div class="station-list" id="stationList"><p class="radio-status">Carga una colección para mostrar las emisoras.</p></div></section>
+<div class="radio-note">El reproductor utiliza audio HTML5 del navegador. No aloja ni retransmite el audio: la señal llega directamente desde cada emisora. El consumo de datos depende del bitrate de la estación y del tiempo de escucha.</div>
+</main>
+<script>
+(()=>{
+ const SOURCES={
+  metalwar:{name:'Metal Music Online · Metalwar',url:'https://c2.radioboss.fm/playlist/674/stream.m3u'},
+  metal:{name:'Metal · Colección global',url:'https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/metal.m3u'}
+ };
+ const audio=document.getElementById('radioAudio'),status=document.getElementById('radioStatus'),list=document.getElementById('stationList');
+ const nowTitle=document.getElementById('nowTitle'),nowSubtitle=document.getElementById('nowSubtitle');
+ const playPause=document.getElementById('playPause'),nextButton=document.getElementById('nextStation');
+ let stations=[],current=-1,activeSource='';
+ const safeUrl=value=>{try{const u=new URL(value);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}};
+ function parseM3U(raw){
+  const lines=raw.replace(/^\uFEFF/,'').split(/\r?\n/);const result=[];let meta={name:'Emisora'};
+  for(const rawLine of lines){const line=rawLine.trim();if(!line)continue;
+   if(line.startsWith('#EXTINF')){const comma=line.indexOf(',');const head=comma>=0?line.slice(0,comma):line;meta={name:comma>=0?line.slice(comma+1).trim():'Emisora',logo:(head.match(/tvg-logo="([^"]*)"/i)||[])[1]||'',group:(head.match(/group-title="([^"]*)"/i)||[])[1]||''};}
+   else if(!line.startsWith('#')){const url=safeUrl(line);if(url){result.push({...meta,url});meta={name:'Emisora'};}}
+  }
+  return result;
+ }
+ function renderStations(){
+  list.replaceChildren();
+  if(!stations.length){list.textContent='No se encontraron emisoras en esta lista.';return;}
+  const frag=document.createDocumentFragment();
+  stations.forEach((station,index)=>{const button=document.createElement('button');button.type='button';button.className='station-item'+(index===current?' active':'');const ico=document.createElement('span');ico.className='station-icon';ico.textContent='♫';const text=document.createElement('span');text.style.minWidth='0';const title=document.createElement('strong');title.textContent=station.name||'Emisora';const detail=document.createElement('small');detail.textContent=station.group||'Radio online';text.append(title,detail);button.append(ico,text);button.addEventListener('click',()=>playStation(index));frag.append(button);});
+  list.append(frag);document.getElementById('stationCount').textContent=stations.length+' emisoras';
+ }
+ async function loadSource(key){
+  const source=SOURCES[key];if(!source)return;
+  activeSource=key;current=-1;audio.pause();audio.removeAttribute('src');audio.load();stations=[];renderStations();
+  document.querySelectorAll('[data-source]').forEach(b=>b.classList.toggle('active',b.dataset.source===key));
+  status.textContent='Cargando lista M3U…';
+  try{const response=await fetch(source.url,{cache:'no-store'});if(!response.ok)throw new Error('HTTP '+response.status);const raw=await response.text();stations=parseM3U(raw);renderStations();status.textContent=stations.length?source.name+' · '+stations.length+' emisoras cargadas.':'La lista se descargó, pero no contiene emisoras compatibles.';}
+  catch(error){status.textContent='No se pudo leer la lista desde el navegador (posible bloqueo CORS o fuente temporalmente inaccesible). Abre la lista original para comprobarla.';list.replaceChildren();const link=document.createElement('a');link.href=source.url;link.target='_blank';link.rel='noopener';link.textContent='Abrir lista M3U original';link.style.color='#e4b978';list.append(link);document.getElementById('stationCount').textContent='Lista no disponible';}
+ }
+ async function playStation(index){
+  const station=stations[index];if(!station)return;current=index;audio.src=station.url;nowTitle.textContent=station.name||'Emisora';nowSubtitle.textContent=SOURCES[activeSource]?.name||'KYNESIS Radio';renderStations();status.textContent='Conectando con la emisora…';
+  try{await audio.play();playPause.textContent='Ⅱ Pausar';status.textContent='Reproduciendo · '+(station.group||'Radio online');}
+  catch(error){status.textContent='No se pudo iniciar la señal. Comprueba la conexión o prueba otra emisora.';playPause.textContent='▶ Reproducir';}
+ }
+ playPause.addEventListener('click',async()=>{if(current<0)return;if(audio.paused){try{await audio.play();}catch{status.textContent='El navegador no pudo iniciar la reproducción.';}}else audio.pause();});
+ document.getElementById('stopRadio').addEventListener('click',()=>{audio.pause();audio.removeAttribute('src');audio.load();playPause.textContent='▶ Reproducir';status.textContent='Reproducción detenida.';});
+ nextButton.addEventListener('click',()=>{if(stations.length)playStation((current+1)%stations.length);});
+ audio.addEventListener('play',()=>playPause.textContent='Ⅱ Pausar');audio.addEventListener('pause',()=>playPause.textContent='▶ Reproducir');audio.addEventListener('waiting',()=>status.textContent='Cargando audio…');audio.addEventListener('error',()=>status.textContent='Error de reproducción: el formato o la señal puede no ser compatible con este navegador.');
+ const volume=document.getElementById('volume'),volumeValue=document.getElementById('volumeValue');audio.volume=.8;volume.addEventListener('input',()=>{audio.volume=Number(volume.value);volumeValue.textContent=Math.round(audio.volume*100)+'%';});
+ document.querySelectorAll('[data-source]').forEach(b=>b.addEventListener('click',()=>loadSource(b.dataset.source)));
+ loadSource('metalwar');
+})();
+</script>
+<script src="data-meter.js"></script>
+</body></html>
