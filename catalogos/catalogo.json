@@ -291,5 +291,22 @@
       "Familiar",
       "Fantasía"
     ]
+  },
+  {
+    "id": "avengers-infinity-war",
+    "titulo": "Avengers: Infinity War",
+    "tipo": "Película",
+    "anio": 2018,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción",
+      "Superhéroes"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/299536?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/299536?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGf3T7F6zBT.jpg",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   }
 ]
