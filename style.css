@@ -278,3 +278,24 @@ body> #watchSupport.watch-support>.support-content{
 @media(prefers-reduced-motion:reduce){
  .hero-artifacts,.hero .orbital,.hero-copy{transform:none!important;translate:none!important;will-change:auto!important}
 }
+
+
+/* Movimiento ambiental más lento y orgánico; parallax suavizado por interpolación */
+.hero-artifacts .artifact{
+  animation:artifactFloatSmooth 18s cubic-bezier(.45,.05,.55,.95) infinite;
+}
+.hero-artifacts .artifact-image{animation-delay:-2s}
+.hero-artifacts .artifact-video{animation-delay:-7s}
+.hero-artifacts .artifact-folder{animation-delay:-11s}
+.hero-artifacts .artifact-audio{animation-delay:-5s}
+.hero-artifacts .artifact-data{animation-delay:-14s}
+@keyframes artifactFloatSmooth{
+  0%,100%{translate:0 0;rotate:0deg}
+  50%{translate:0 -7px;rotate:1deg}
+}
+.hero-artifacts{
+  transition:filter .45s ease;
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-artifacts .artifact{animation:none!important}
+}
