@@ -244,7 +244,8 @@
     "proveedor": "CineFlix",
     "url": "https://cineflix.click/embed/movie/1300968?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/1300968?lang=es&audio=es-419",
-    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado.",
+    "poster": "https://www.impawards.com/2026/hunger_games_sunrise_on_the_reaping_ver26.jpg"
   },
   {
     "id": "spider-man-un-nuevo-dia-2026",
@@ -254,7 +255,8 @@
     "proveedor": "CineFlix",
     "url": "https://cineflix.click/embed/movie/969681?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/969681?lang=es&audio=es-419",
-    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado.",
+    "poster": "https://www.impawards.com/2026/spiderman_brand_new_day_ver25.jpg"
   },
   {
     "id": "godzilla-minus-zero",
