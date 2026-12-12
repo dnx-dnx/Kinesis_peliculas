@@ -8,7 +8,6 @@
   <meta name="robots" content="index,follow">
   <title>KYNESIS PLAYER</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="universal-player.css">
   <style>
     .watch-main{width:min(1120px,calc(100% - 32px));margin:46px auto 80px}
     .watch-back{display:inline-flex;margin-bottom:22px;color:#d9b78b;text-decoration:none;font-weight:700}
@@ -67,7 +66,7 @@
           </div>
         </details></div><p class="watch-meta" id="movieMeta"></p></div></div>
       <div class="watch-screen" id="watchScreen">
-        <div id="kynesis-player"><div class="kup-stage"><video id="kup-video" playsinline controls preload="metadata" hidden></video><iframe id="kup-frame" src="about:blank" title="Reproductor externo KYNESIS" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" hidden></iframe></div><div class="kup-playlist" data-playlist-box hidden><label for="kup-playlist-select">Elementos de la lista M3U</label><select id="kup-playlist-select" data-playlist-select></select></div><div class="kup-status"><span data-player-status>Detectando formato…</span><span>Motor: <strong data-player-engine>Automático</strong></span></div><div class="kup-error" data-player-error hidden></div></div>
+        <div id="kynesis-player"><div class="kup-stage"><iframe id="kynesis-frame" src="about:blank" title="Reproductor KYNESIS" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="kup-status"><span id="playerStatus">Reproductor integrado</span><span>Motor: <strong id="playerEngine">Embed / Preview</strong></span></div><div id="playerError" class="kup-error" hidden></div></div>
         <div id="externalSourcePanel" hidden style="position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;color:#f5e8da;background:radial-gradient(circle,#302219,#080605)">
           <strong id="externalSourceTitle">Fuente externa</strong>
           <p id="externalSourceText" style="max-width:560px;color:#c9b9aa">Esta fuente no ofrece un reproductor web directo.</p>
@@ -96,12 +95,6 @@
         watchError.hidden=false;
         const p=watchError.querySelector('p');
         if(p)p.textContent=message;
-      }
-      function showPlayerProblem(message){
-        const box=document.querySelector('[data-player-error]');
-        if(box){box.hidden=false;box.textContent=message;}
-        const status=document.querySelector('[data-player-status]');
-        if(status)status.textContent='Revisa el enlace o inténtalo de nuevo';
       }
       function loadScriptWithTimeout(src,ms){
         return new Promise((resolve,reject)=>{
@@ -163,11 +156,30 @@
           sourceLink.hidden=true;
         }else{
           try{
-            await loadScriptWithTimeout('./universal-player.js',10000);
-            if(!window.KynesisUniversalPlayer)throw new Error('El motor se descargó, pero no se inicializó.');
-            window.KynesisUniversalPlayer.load(source);
+            const frame=document.getElementById('kynesis-frame');
+            const status=document.getElementById('playerStatus');
+            const engine=document.getElementById('playerEngine');
+            const embedUrl=normalizeEmbedUrl(source);
+            if(!embedUrl)throw new Error('El enlace de reproducción no es válido.');
+            frame.src=embedUrl;
+            const host=new URL(embedUrl).hostname.toLowerCase();
+            if(host.includes('youtube')||host==='youtu.be'){
+              status.textContent='Reproduciendo mediante YouTube';
+              engine.textContent='YouTube Embed';
+            }else if(host.includes('drive.google.com')){
+              status.textContent='Reproducción mediante Google Drive';
+              engine.textContent='Google Drive Preview';
+            }else if(host.includes('mega.nz')){
+              status.textContent='Reproducción mediante MEGA';
+              engine.textContent='MEGA Embed';
+            }else{
+              status.textContent='Reproductor externo integrado';
+              engine.textContent='Iframe Embed';
+            }
           }catch(error){
-            showPlayerProblem('No se pudo iniciar el reproductor: '+error.message+' Puedes abrir la fuente original con el botón inferior.');
+            const box=document.getElementById('playerError');
+            box.hidden=false;
+            box.textContent='No se pudo abrir el reproductor integrado: '+error.message+' Usa el botón Abrir fuente original.';
           }
         }
 
