@@ -434,5 +434,24 @@
     "embedUrl": "https://cineflix.click/embed/movie/503314?lang=es&audio=es-419",
     "poster": "https://posters.onesheet.org/posters/modern/2018/dragon-ball-super-broly-2018-us-theatrical.jpg",
     "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
+    "id": "dragon-ball-super-super-hero",
+    "titulo": "Dragon Ball Super: Super Hero",
+    "tituloOriginal": "Dragon Ball Super: Super Hero",
+    "tipo": "Película",
+    "anio": 2022,
+    "generos": [
+      "Animación",
+      "Acción",
+      "Aventura",
+      "Ciencia ficción",
+      "Artes marciales"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/610150?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/610150?lang=es&audio=es-419",
+    "poster": "https://www.impawards.com/intl/japan/2022/posters/doragon_boru_supa_supa_hiro.jpg",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   }
 ]
