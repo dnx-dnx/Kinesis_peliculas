@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#100d0c">
   <title>KYNESIS — Tu entretenimiento, tu universo</title>
   <meta name="description" content="KYNESIS: películas, series y anime en un universo de entretenimiento.">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261212-2">
 </head>
 <body>
   <header class="topbar">
@@ -130,6 +130,8 @@
   </div>
   <script>
     (function(){
+      const support=document.getElementById("supportDropdown");
+      if(support)document.body.appendChild(support);
       const button=document.getElementById("copySupportAccount");
       const number=document.getElementById("supportAccountNumber");
       const status=document.getElementById("supportCopyStatus");
