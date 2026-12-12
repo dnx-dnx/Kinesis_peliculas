@@ -7,14 +7,14 @@
   <title>KYNESIS — Tu entretenimiento, tu universo</title>
   <meta name="description" content="KYNESIS: películas, series y anime en un universo de entretenimiento.">
   <link rel="stylesheet" href="style.css?v=20261212-2">
-</head>
+\n<style>\n.main-nav{align-items:center}.nav-dropdown{position:relative;color:var(--muted);font-size:13px}.nav-dropdown summary{list-style:none;cursor:pointer;white-space:nowrap;display:flex;align-items:center;gap:7px;padding:10px 0}.nav-dropdown summary::-webkit-details-marker{display:none}.nav-dropdown[open] summary,.nav-dropdown summary:hover{color:var(--cyan)}.nav-dropdown summary span{font-size:17px;transition:transform .2s}.nav-dropdown[open] summary span{transform:rotate(180deg)}.nav-dropdown-menu{position:absolute;top:calc(100% + 10px);left:0;z-index:30;min-width:175px;padding:7px;border:1px solid var(--line);border-radius:11px;background:rgba(18,13,10,.96);backdrop-filter:blur(18px);box-shadow:0 14px 34px #0009;display:grid;gap:3px}.nav-dropdown-menu a{padding:10px 12px;border-radius:7px;color:var(--muted);white-space:nowrap}.nav-dropdown-menu a:hover{background:#ffffff10;color:var(--cyan)}@media(max-width:760px){.main-nav{gap:clamp(12px,3vw,22px);overflow:visible}.nav-dropdown-menu{position:fixed;top:auto;margin-top:2px}}\n</style>\n</head>
 <body>
   <header class="topbar">
     <a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a>
     <nav class="main-nav" aria-label="Navegación principal">
       <a class="active" href="#inicio">Inicio</a>
       <a href="#generos">Géneros</a>
-      <a href="#catalogo">Catálogo</a><a href="en-vivo.html">TV Mundo</a><a href="listas.html">TV en Latino</a><a href="tv2.html">2 TV Latino</a><a href="radio.html">Radio</a>
+      <a href="#catalogo">Catálogo</a><details class="nav-dropdown" id="tvM3uMenu"><summary>TV M3U <span aria-hidden="true">⌄</span></summary><div class="nav-dropdown-menu"><a href="en-vivo.html">TV Mundo</a><a href="listas.html">TV en Latino</a><a href="tv2.html">2 TV Latino</a></div></details><a href="radio.html">Radio</a>
     </nav>
     <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar películas..." autocomplete="off"></label>
   </header>
