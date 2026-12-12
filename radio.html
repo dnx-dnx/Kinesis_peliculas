@@ -38,6 +38,12 @@
  const nowTitle=document.getElementById('nowTitle'),nowSubtitle=document.getElementById('nowSubtitle');
  const playPause=document.getElementById('playPause'),nextButton=document.getElementById('nextStation');
  let stations=[],current=-1,activeSource='';
+ function syncControls(){
+  const hasStation=current>=0&&current<stations.length;
+  playPause.disabled=!hasStation;
+  nextButton.disabled=stations.length<2||!hasStation;
+  playPause.textContent=audio.paused?'▶ Reproducir':'Ⅱ Pausar';
+ }
  const safeUrl=value=>{try{const u=new URL(value);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}};
  function parseM3U(raw){
   const lines=raw.replace(/^\uFEFF/,'').split(/\r?\n/);const result=[];let meta={name:'Emisora'};
@@ -52,28 +58,35 @@
   if(!stations.length){list.textContent='No se encontraron emisoras en esta lista.';return;}
   const frag=document.createDocumentFragment();
   stations.forEach((station,index)=>{const button=document.createElement('button');button.type='button';button.className='station-item'+(index===current?' active':'');const ico=document.createElement('span');ico.className='station-icon';ico.textContent='♫';const text=document.createElement('span');text.style.minWidth='0';const title=document.createElement('strong');title.textContent=station.name||'Emisora';const detail=document.createElement('small');detail.textContent=station.group||'Radio online';text.append(title,detail);button.append(ico,text);button.addEventListener('click',()=>playStation(index));frag.append(button);});
-  list.append(frag);document.getElementById('stationCount').textContent=stations.length+' emisoras';
+  list.append(frag);document.getElementById('stationCount').textContent=stations.length+' emisoras';syncControls();
  }
  async function loadSource(key){
   const source=SOURCES[key];if(!source)return;
-  activeSource=key;current=-1;audio.pause();audio.removeAttribute('src');audio.load();stations=[];renderStations();
+  activeSource=key;current=-1;audio.pause();audio.removeAttribute('src');audio.load();stations=[];renderStations();syncControls();
   document.querySelectorAll('[data-source]').forEach(b=>b.classList.toggle('active',b.dataset.source===key));
   status.textContent='Cargando lista M3U…';
   try{const response=await fetch(source.url,{cache:'no-store'});if(!response.ok)throw new Error('HTTP '+response.status);const raw=await response.text();stations=parseM3U(raw);renderStations();status.textContent=stations.length?source.name+' · '+stations.length+' emisoras cargadas.':'La lista se descargó, pero no contiene emisoras compatibles.';}
   catch(error){status.textContent='No se pudo leer la lista desde el navegador (posible bloqueo CORS o fuente temporalmente inaccesible). Abre la lista original para comprobarla.';list.replaceChildren();const link=document.createElement('a');link.href=source.url;link.target='_blank';link.rel='noopener';link.textContent='Abrir lista M3U original';link.style.color='#e4b978';list.append(link);document.getElementById('stationCount').textContent='Lista no disponible';}
  }
  async function playStation(index){
-  const station=stations[index];if(!station)return;current=index;audio.src=station.url;nowTitle.textContent=station.name||'Emisora';nowSubtitle.textContent=SOURCES[activeSource]?.name||'KYNESIS Radio';renderStations();status.textContent='Conectando con la emisora…';
+  const station=stations[index];if(!station)return;current=index;audio.pause();audio.src=station.url;nowTitle.textContent=station.name||'Emisora';nowSubtitle.textContent=SOURCES[activeSource]?.name||'KYNESIS Radio';renderStations();syncControls();status.textContent='Conectando con la emisora…';
   try{await audio.play();playPause.textContent='Ⅱ Pausar';status.textContent='Reproduciendo · '+(station.group||'Radio online');}
   catch(error){status.textContent='No se pudo iniciar la señal. Comprueba la conexión o prueba otra emisora.';playPause.textContent='▶ Reproducir';}
  }
- playPause.addEventListener('click',async()=>{if(current<0)return;if(audio.paused){try{await audio.play();}catch{status.textContent='El navegador no pudo iniciar la reproducción.';}}else audio.pause();});
- document.getElementById('stopRadio').addEventListener('click',()=>{audio.pause();audio.removeAttribute('src');audio.load();playPause.textContent='▶ Reproducir';status.textContent='Reproducción detenida.';});
- nextButton.addEventListener('click',()=>{if(stations.length)playStation((current+1)%stations.length);});
- audio.addEventListener('play',()=>playPause.textContent='Ⅱ Pausar');audio.addEventListener('pause',()=>playPause.textContent='▶ Reproducir');audio.addEventListener('waiting',()=>status.textContent='Cargando audio…');audio.addEventListener('error',()=>status.textContent='Error de reproducción: el formato o la señal puede no ser compatible con este navegador.');
+ playPause.addEventListener('click',async()=>{
+  if(current<0||!stations[current])return;
+  if(audio.paused){
+   try{await audio.play();status.textContent='Reproduciendo · '+(stations[current].group||'Radio online');}
+   catch(error){status.textContent='No se pudo reanudar la emisora. Comprueba la conexión.';}
+  }else{audio.pause();status.textContent='Reproducción pausada.';}
+  syncControls();
+ });
+ document.getElementById('stopRadio').addEventListener('click',()=>{audio.pause();audio.removeAttribute('src');audio.load();current=-1;syncControls();status.textContent='Reproducción detenida.';});
+ nextButton.addEventListener('click',()=>{if(stations.length>1&&current>=0)playStation((current+1)%stations.length);});
+ audio.addEventListener('play',syncControls);audio.addEventListener('pause',syncControls);audio.addEventListener('ended',()=>{if(stations.length>1&&current>=0)playStation((current+1)%stations.length);});audio.addEventListener('waiting',()=>status.textContent='Cargando audio…');audio.addEventListener('error',()=>{status.textContent='Error de reproducción: el formato o la señal puede no ser compatible con este navegador.';syncControls();});
  const volume=document.getElementById('volume'),volumeValue=document.getElementById('volumeValue');audio.volume=.8;volume.addEventListener('input',()=>{audio.volume=Number(volume.value);volumeValue.textContent=Math.round(audio.volume*100)+'%';});
  document.querySelectorAll('[data-source]').forEach(b=>b.addEventListener('click',()=>loadSource(b.dataset.source)));
- loadSource('metalwar');
+ syncControls();loadSource('metalwar');
 })();
 </script>
 <script src="data-meter.js"></script>
