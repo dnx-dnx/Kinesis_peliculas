@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090b12">
+<meta name="description" content="KYNESIS TV: cine y entretenimiento para televisores Hisense VIDAA.">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./tv.css">
+<title>KYNESIS TV</title>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#inicio" aria-label="KYNESIS TV inicio"><span class="mark">K</span><span>KYNESIS <small>TV</small></span></a>
+  <nav aria-label="Secciones"><button class="nav active" data-view="home">Inicio</button><button class="nav" data-view="movies">Películas</button></nav>
+  <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar título…" autocomplete="off"></label>
+</header>
+<main id="inicio">
+<section class="hero">
+ <p class="eyebrow">TU ENTRETENIMIENTO · TU UNIVERSO</p>
+ <h1>Cine en tu<br><span>pantalla.</span></h1>
+ <p class="sub">Explora el catálogo KYNESIS desde tu televisor.</p>
+ <button id="browse" class="primary">EXPLORAR CATÁLOGO <b>→</b></button>
+</section>
+<section class="catalog" id="movies">
+ <div class="section-head"><div><p class="eyebrow">BIBLIOTECA KYNESIS</p><h2 id="heading">Películas</h2></div><span id="count" class="count"></span></div>
+ <div id="status" class="status" role="status">Cargando catálogo…</div>
+ <div id="grid" class="grid" aria-label="Catálogo de películas"></div>
+</section>
+</main>
+<footer>KYNESIS TV · Interfaz optimizada para control remoto</footer>
+<script src="./tv.js"></script>
+</body>
+</html>
