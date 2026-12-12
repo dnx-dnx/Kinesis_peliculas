@@ -397,5 +397,23 @@
     "embedUrl": "https://cineflix.click/embed/movie/126963?lang=es&audio=es-419",
     "poster": "https://www.impawards.com/intl/japan/2013/posters/dragon_ball_z_battle_of_gods.jpg",
     "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
+    "id": "dragon-ball-z-la-resurreccion-de-freezer",
+    "titulo": "Dragon Ball Z: La resurrección de Freezer",
+    "tituloOriginal": "Dragon Ball Z: Resurrection 'F'",
+    "tipo": "Película",
+    "anio": 2015,
+    "generos": [
+      "Animación",
+      "Acción",
+      "Ciencia ficción",
+      "Artes marciales"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/303857?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/303857?lang=es&audio=es-419",
+    "poster": "https://www.impawards.com/intl/japan/2015/posters/dragon_ball_z_doragon_boru_z__fukkatsu_no_f.jpg",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   }
 ]
