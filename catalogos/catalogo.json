@@ -326,5 +326,23 @@
     "embedUrl": "https://cineflix.click/embed/movie/299534?lang=es&audio=es-419",
     "poster": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
     "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
+    "id": "avengers-age-of-ultron",
+    "titulo": "Avengers: Era de Ultrón",
+    "tituloOriginal": "Avengers: Age of Ultron",
+    "tipo": "Película",
+    "anio": 2015,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción",
+      "Superhéroes"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/99861?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/99861?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   }
 ]
