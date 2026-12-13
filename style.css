@@ -427,3 +427,12 @@ body::after{
 .premieres-filter:hover,.premieres-filter.selected{border-color:#fff0a6;box-shadow:0 0 0 3px #ffd24a88,0 0 26px #ffca3a99,0 12px 30px #0009}
 .premieres-main{color:#fff4d5;text-shadow:0 0 10px #ffd24a55}
 .premieres-main strong,.premieres-arrow{color:#ffe16b;text-shadow:0 0 12px #ffca3a99}
+
+
+/* Navegación temporal de episodios, visible únicamente en pantalla completa */
+.series-nav-controls{position:absolute;z-index:12;left:0;right:0;bottom:max(24px,env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:center;padding:0 max(18px,env(safe-area-inset-left));opacity:0;visibility:hidden;pointer-events:none;transform:translateY(8px);transition:opacity .22s ease,transform .22s ease,visibility .22s}
+.series-watch-screen.is-fullscreen.show-nav .series-nav-controls{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0)}
+.series-nav-button{display:flex;align-items:center;gap:9px;min-height:54px;padding:12px 20px;border:1px solid #ffffff70;border-radius:999px;background:rgba(12,10,18,.88);color:#fff;font:700 15px Inter,Arial,sans-serif;box-shadow:0 5px 22px #0009;backdrop-filter:blur(12px);cursor:pointer}
+.series-nav-button:active{transform:scale(.97)}
+.series-watch-screen.is-fullscreen .series-fullscreen-control{z-index:13}
+@media(max-width:680px){.series-nav-controls{bottom:max(20px,env(safe-area-inset-bottom));padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}.series-nav-button{min-height:48px;padding:10px 15px;font-size:13px;gap:7px}}
