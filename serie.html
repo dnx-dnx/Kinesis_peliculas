@@ -19,6 +19,10 @@
 <div class="series-watch-head"><div><p class="eyebrow">KYNESIS PLAYER</p><h2 id="episodeTitle">Selecciona un episodio</h2></div></div>
 <div class="series-watch-screen" id="seriesWatchScreen">
 <iframe id="seriesFrame" src="about:blank" title="Reproductor de episodios KYNESIS" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen webkitallowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<div id="seriesNavControls" class="series-nav-controls" aria-label="Navegación de episodios">
+<button id="screenPreviousEpisode" class="series-nav-button series-nav-previous" type="button" aria-label="Episodio anterior">⏮ <span>Anterior</span></button>
+<button id="screenNextEpisode" class="series-nav-button series-nav-next" type="button" aria-label="Episodio siguiente"><span>Siguiente</span> ⏭</button>
+</div>
 <button id="seriesFullscreen" class="series-fullscreen-control" type="button" aria-label="Pantalla completa" title="Pantalla completa">⛶</button>
 </div>
 </section>
@@ -57,6 +61,12 @@
   history.replaceState(null,"",location.pathname+"?id="+encodeURIComponent(show.id)+"&s="+currentSeason+"&e="+currentEpisode);
  }
  function move(delta){const idx=seasonEpisodes.findIndex(x=>Number(x.numero)===currentEpisode);const next=seasonEpisodes[idx+delta];if(next)playEpisode(next.numero);}
+ const nav=document.getElementById("seriesNavControls");let navHideTimer=null;
+ function showNav(){if(!document.fullscreenElement)return;screen.classList.add("show-nav");clearTimeout(navHideTimer);navHideTimer=setTimeout(()=>screen.classList.remove("show-nav"),3200);}
+ document.getElementById("screenPreviousEpisode").addEventListener("click",e=>{e.stopPropagation();move(-1);showNav();});
+ document.getElementById("screenNextEpisode").addEventListener("click",e=>{e.stopPropagation();move(1);showNav();});
+ screen.addEventListener("click",e=>{if(document.fullscreenElement&&e.target!==frame&&!nav.contains(e.target))showNav();});
+ screen.addEventListener("touchstart",e=>{if(document.fullscreenElement&&e.target!==frame&&!nav.contains(e.target))showNav();},{passive:true});
  list.addEventListener("click",e=>{const b=e.target.closest("[data-episode]");if(b)playEpisode(Number(b.dataset.episode));});
  select.addEventListener("change",()=>{currentSeason=Number(select.value);currentEpisode=0;renderSeason();if(seasonEpisodes[0])playEpisode(seasonEpisodes[0].numero);});
  document.getElementById("seriesFullscreen").addEventListener("click",async()=>{
@@ -66,7 +76,7 @@
    else if(screen.webkitRequestFullscreen)screen.webkitRequestFullscreen();
   }catch(err){console.warn("KYNESIS fullscreen:",err);}
  });
- document.addEventListener("fullscreenchange",()=>screen.classList.toggle("is-fullscreen",document.fullscreenElement===screen));
+ document.addEventListener("fullscreenchange",()=>{const active=document.fullscreenElement===screen;screen.classList.toggle("is-fullscreen",active);if(active)showNav();else{clearTimeout(navHideTimer);screen.classList.remove("show-nav");}});
 
  window.addEventListener("message",e=>{if(e.origin!=="https://cineflix.click")return;const m=e.data;if(m?.source!=="cineflix-embed"||m.event!=="episodechange")return;const s=Number(m.media?.season),ep=Number(m.media?.episode);if(s&&ep&&s===currentSeason){currentEpisode=ep;renderSeason();}});
  document.getElementById("year").textContent=new Date().getFullYear();
