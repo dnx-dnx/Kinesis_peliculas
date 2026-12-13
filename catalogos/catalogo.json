@@ -470,5 +470,24 @@
     "embedUrl": "https://cineflix.click/embed/movie/610150?lang=es&audio=es-419",
     "poster": "https://en.dragon-ball-official.com/dragonball/en/news/2021/12/n211215003-5.jpg?_=1797109740",
     "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
+    "id": "avengers-24428",
+    "titulo": "Avengers: Los Vengadores",
+    "tituloOriginal": "The Avengers",
+    "tipo": "Película",
+    "anio": 2012,
+    "fechaEstreno": "2012-04-25",
+    "generos": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura",
+      "Superhéroes"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/24428?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/24428?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/cezWGskPY5x7GaglTTRN4Fugfb8.jpg",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   }
 ]
