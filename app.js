@@ -76,7 +76,7 @@ function renderCatalog(){
     return typeOk && genreOk && textOk;
   });
   document.getElementById("resultCount").textContent=`${filtered.length} de ${MAX_CATALOG_ITEMS} espacios disponibles`;
-  movieGrid.innerHTML=filtered.map(item=>`<article class="movie-card" data-id="${escapeHtml(item.id)}">${posterMarkup(item)}<div class="card-info"><h3>${escapeHtml(item.titulo)}</h3><div class="card-meta">${escapeHtml((item.generos||[]).slice(0,2).join(" · ")||"Sin género")}${item.anio?" · "+escapeHtml(item.anio):""}</div></div></article>`).join("");
+  movieGrid.innerHTML=filtered.map(item=>`<article class="movie-card" data-id="${escapeHtml(item.id)}">${posterMarkup(item)}<div class="card-info"><h3>${escapeHtml(item.titulo)}</h3><div class="card-meta">${(item.generos||[]).map(g=>`<span class="genre-tag">${escapeHtml(g)}</span>`).join("")||`<span class="genre-tag genre-tag-missing">Sin género</span>`}${item.anio?`<span class="movie-year">${escapeHtml(item.anio)}</span>`:""}</div></div></article>`).join("");
   emptyState.hidden=filtered.length!==0;
 }
 function normalizeVideoUrl(url){
