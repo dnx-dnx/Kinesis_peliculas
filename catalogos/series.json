@@ -325,5 +325,63 @@
         ]
       }
     ]
+  },
+  {
+    "id": "marvel-inhumans-68716",
+    "tmdbId": 68716,
+    "titulo": "Marvel's Inhumans",
+    "tituloOriginal": "Marvel's Inhumans",
+    "tipo": "Serie",
+    "anio": 2017,
+    "fechaEstreno": "2017-09-29",
+    "generos": [
+      "Drama",
+      "Ciencia ficción",
+      "Acción",
+      "Aventura",
+      "Superhéroes"
+    ],
+    "descripcion": "Tras un golpe militar que divide a la Familia Real de los Inhumanos, sus miembros escapan a Hawái y deben reunirse para regresar a Attilan.",
+    "poster": "https://image.tmdb.org/t/p/w500/8qBylBsQf4llkGrWR3qAsOtOU8O.jpg",
+    "proveedor": "CineFlix",
+    "temporadas": [
+      {
+        "numero": 1,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "Behold... The Inhumans"
+          },
+          {
+            "numero": 2,
+            "titulo": "Those Who Would Destroy Us"
+          },
+          {
+            "numero": 3,
+            "titulo": "Divide and Conquer"
+          },
+          {
+            "numero": 4,
+            "titulo": "Make Way for... Medusa"
+          },
+          {
+            "numero": 5,
+            "titulo": "Something Inhuman This Way Comes"
+          },
+          {
+            "numero": 6,
+            "titulo": "The Gentleman's Name Is Gorgon"
+          },
+          {
+            "numero": 7,
+            "titulo": "Havoc in the Hidden Land"
+          },
+          {
+            "numero": 8,
+            "titulo": "...And Finally: Black Bolt"
+          }
+        ]
+      }
+    ]
   }
 ]
