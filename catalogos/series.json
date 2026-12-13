@@ -1011,5 +1011,1192 @@
         ]
       }
     ]
+  },
+  {
+    "id": "hora-de-aventura-15260",
+    "tmdbId": 15260,
+    "titulo": "Hora de Aventura",
+    "tituloOriginal": "Adventure Time",
+    "tipo": "Anime",
+    "anio": 2010,
+    "fechaEstreno": "2010-04-05",
+    "generos": [
+      "Anime",
+      "Animación",
+      "Aventura",
+      "Comedia",
+      "Fantasía"
+    ],
+    "descripcion": "Finn y su mejor amigo Jake recorren la Tierra de Ooo y viven aventuras extraordinarias entre criaturas mágicas, reinos y personajes singulares.",
+    "poster": "https://image.tmdb.org/t/p/w500/rk9hP9oWxdz70HjH2khCl3wSYu8.jpg",
+    "proveedor": "CineFlix",
+    "temporadas": [
+      {
+        "numero": 1,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "Episodio 1"
+          },
+          {
+            "numero": 2,
+            "titulo": "Episodio 2"
+          },
+          {
+            "numero": 3,
+            "titulo": "Episodio 3"
+          },
+          {
+            "numero": 4,
+            "titulo": "Episodio 4"
+          },
+          {
+            "numero": 5,
+            "titulo": "Episodio 5"
+          },
+          {
+            "numero": 6,
+            "titulo": "Episodio 6"
+          },
+          {
+            "numero": 7,
+            "titulo": "Episodio 7"
+          },
+          {
+            "numero": 8,
+            "titulo": "Episodio 8"
+          },
+          {
+            "numero": 9,
+            "titulo": "Episodio 9"
+          },
+          {
+            "numero": 10,
+            "titulo": "Episodio 10"
+          },
+          {
+            "numero": 11,
+            "titulo": "Episodio 11"
+          },
+          {
+            "numero": 12,
+            "titulo": "Episodio 12"
+          },
+          {
+            "numero": 13,
+            "titulo": "Episodio 13"
+          },
+          {
+            "numero": 14,
+            "titulo": "Episodio 14"
+          },
+          {
+            "numero": 15,
+            "titulo": "Episodio 15"
+          },
+          {
+            "numero": 16,
+            "titulo": "Episodio 16"
+          },
+          {
+            "numero": 17,
+            "titulo": "Episodio 17"
+          },
+          {
+            "numero": 18,
+            "titulo": "Episodio 18"
+          },
+          {
+            "numero": 19,
+            "titulo": "Episodio 19"
+          },
+          {
+            "numero": 20,
+            "titulo": "Episodio 20"
+          },
+          {
+            "numero": 21,
+            "titulo": "Episodio 21"
+          },
+          {
+            "numero": 22,
+            "titulo": "Episodio 22"
+          },
+          {
+            "numero": 23,
+            "titulo": "Episodio 23"
+          },
+          {
+            "numero": 24,
+            "titulo": "Episodio 24"
+          },
+          {
+            "numero": 25,
+            "titulo": "Episodio 25"
+          },
+          {
+            "numero": 26,
+            "titulo": "Episodio 26"
+          }
+        ]
+      },
+      {
+        "numero": 2,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "Episodio 1"
+          },
+          {
+            "numero": 2,
+            "titulo": "Episodio 2"
+          },
+          {
+            "numero": 3,
+            "titulo": "Episodio 3"
+          },
+          {
+            "numero": 4,
+            "titulo": "Episodio 4"
+          },
+          {
+            "numero": 5,
+            "titulo": "Episodio 5"
+          },
+          {
+            "numero": 6,
+            "titulo": "Episodio 6"
+          },
+          {
+            "numero": 7,
+            "titulo": "Episodio 7"
+          },
+          {
+            "numero": 8,
+            "titulo": "Episodio 8"
+          },
+          {
+            "numero": 9,
+            "titulo": "Episodio 9"
+          },
+          {
+            "numero": 10,
+            "titulo": "Episodio 10"
+          },
+          {
+            "numero": 11,
+            "titulo": "Episodio 11"
+          },
+          {
+            "numero": 12,
+            "titulo": "Episodio 12"
+          },
+          {
+            "numero": 13,
+            "titulo": "Episodio 13"
+          },
+          {
+            "numero": 14,
+            "titulo": "Episodio 14"
+          },
+          {
+            "numero": 15,
+            "titulo": "Episodio 15"
+          },
+          {
+            "numero": 16,
+            "titulo": "Episodio 16"
+          },
+          {
+            "numero": 17,
+            "titulo": "Episodio 17"
+          },
+          {
+            "numero": 18,
+            "titulo": "Episodio 18"
+          },
+          {
+            "numero": 19,
+            "titulo": "Episodio 19"
+          },
+          {
+            "numero": 20,
+            "titulo": "Episodio 20"
+          },
+          {
+            "numero": 21,
+            "titulo": "Episodio 21"
+          },
+          {
+            "numero": 22,
+            "titulo": "Episodio 22"
+          },
+          {
+            "numero": 23,
+            "titulo": "Episodio 23"
+          },
+          {
+            "numero": 24,
+            "titulo": "Episodio 24"
+          },
+          {
+            "numero": 25,
+            "titulo": "Episodio 25"
+          },
+          {
+            "numero": 26,
+            "titulo": "Episodio 26"
+          }
+        ]
+      },
+      {
+        "numero": 3,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "Episodio 1"
+          },
+          {
+            "numero": 2,
+            "titulo": "Episodio 2"
+          },
+          {
+            "numero": 3,
+            "titulo": "Episodio 3"
+          },
+          {
+            "numero": 4,
+            "titulo": "Episodio 4"
+          },
+          {
+            "numero": 5,
+            "titulo": "Episodio 5"
+          },
+          {
+            "numero": 6,
+            "titulo": "Episodio 6"
+          },
+          {
+            "numero": 7,
+            "titulo": "Episodio 7"
+          },
+          {
+            "numero": 8,
+            "titulo": "Episodio 8"
+          },
+          {
+            "numero": 9,
+            "titulo": "Episodio 9"
+          },
+          {
+            "numero": 10,
+            "titulo": "Episodio 10"
+          },
+          {
+            "numero": 11,
+            "titulo": "Episodio 11"
+          },
+          {
+            "numero": 12,
+            "titulo": "Episodio 12"
+          },
+          {
+            "numero": 13,
+            "titulo": "Episodio 13"
+          },
+          {
+            "numero": 14,
+            "titulo": "Episodio 14"
+          },
+          {
+            "numero": 15,
+            "titulo": "Episodio 15"
+          },
+          {
+            "numero": 16,
+            "titulo": "Episodio 16"
+          },
+          {
+            "numero": 17,
+            "titulo": "Episodio 17"
+          },
+          {
+            "numero": 18,
+            "titulo": "Episodio 18"
+          },
+          {
+            "numero": 19,
+            "titulo": "Episodio 19"
+          },
+          {
+            "numero": 20,
+            "titulo": "Episodio 20"
+          },
+          {
+            "numero": 21,
+            "titulo": "Episodio 21"
+          },
+          {
+            "numero": 22,
+            "titulo": "Episodio 22"
+          },
+          {
+            "numero": 23,
+            "titulo": "Episodio 23"
+          },
+          {
+            "numero": 24,
+            "titulo": "Episodio 24"
+          },
+          {
+            "numero": 25,
+            "titulo": "Episodio 25"
+          },
+          {
+            "numero": 26,
+            "titulo": "Episodio 26"
+          }
+        ]
+      },
+      {
+        "numero": 4,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "Episodio 1"
+          },
+          {
+            "numero": 2,
+            "titulo": "Episodio 2"
+          },
+          {
+            "numero": 3,
+            "titulo": "Episodio 3"
+          },
+          {
+            "numero": 4,
+            "titulo": "Episodio 4"
+          },
+          {
+            "numero": 5,
+            "titulo": "Episodio 5"
+          },
+          {
+            "numero": 6,
+            "titulo": "Episodio 6"
+          },
+          {
+            "numero": 7,
+            "titulo": "Episodio 7"
+          },
+          {
+            "numero": 8,
+            "titulo": "Episodio 8"
+          },
+          {
+            "numero": 9,
+            "titulo": "Episodio 9"
+          },
+          {
+            "numero": 10,
+            "titulo": "Episodio 10"
+          },
+          {
+            "numero": 11,
+            "titulo": "Episodio 11"
+          },
+          {
+            "numero": 12,
+            "titulo": "Episodio 12"
+          },
+          {
+            "numero": 13,
+            "titulo": "Episodio 13"
+          },
+          {
+            "numero": 14,
+            "titulo": "Episodio 14"
+          },
+          {
+            "numero": 15,
+            "titulo": "Episodio 15"
+          },
+          {
+            "numero": 16,
+            "titulo": "Episodio 16"
+          },
+          {
+            "numero": 17,
+            "titulo": "Episodio 17"
+          },
+          {
+            "numero": 18,
+            "titulo": "Episodio 18"
+          },
+          {
+            "numero": 19,
+            "titulo": "Episodio 19"
+          },
+          {
+            "numero": 20,
+            "titulo": "Episodio 20"
+          },
+          {
+            "numero": 21,
+            "titulo": "Episodio 21"
+          },
+          {
+            "numero": 22,
+            "titulo": "Episodio 22"
+          },
+          {
+            "numero": 23,
+            "titulo": "Episodio 23"
+          },
+          {
+            "numero": 24,
+            "titulo": "Episodio 24"
+          },
+          {
+            "numero": 25,
+            "titulo": "Episodio 25"
+          },
+          {
+            "numero": 26,
+            "titulo": "Episodio 26"
+          }
+        ]
+      },
+      {
+        "numero": 5,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "Episodio 1"
+          },
+          {
+            "numero": 2,
+            "titulo": "Episodio 2"
+          },
+          {
+            "numero": 3,
+            "titulo": "Episodio 3"
+          },
+          {
+            "numero": 4,
+            "titulo": "Episodio 4"
+          },
+          {
+            "numero": 5,
+            "titulo": "Episodio 5"
+          },
+          {
+            "numero": 6,
+            "titulo": "Episodio 6"
+          },
+          {
+            "numero": 7,
+            "titulo": "Episodio 7"
+          },
+          {
+            "numero": 8,
+            "titulo": "Episodio 8"
+          },
+          {
+            "numero": 9,
+            "titulo": "Episodio 9"
+          },
+          {
+            "numero": 10,
+            "titulo": "Episodio 10"
+          },
+          {
+            "numero": 11,
+            "titulo": "Episodio 11"
+          },
+          {
+            "numero": 12,
+            "titulo": "Episodio 12"
+          },
+          {
+            "numero": 13,
+            "titulo": "Episodio 13"
+          },
+          {
+            "numero": 14,
+            "titulo": "Episodio 14"
+          },
+          {
+            "numero": 15,
+            "titulo": "Episodio 15"
+          },
+          {
+            "numero": 16,
+            "titulo": "Episodio 16"
+          },
+          {
+            "numero": 17,
+            "titulo": "Episodio 17"
+          },
+          {
+            "numero": 18,
+            "titulo": "Episodio 18"
+          },
+          {
+            "numero": 19,
+            "titulo": "Episodio 19"
+          },
+          {
+            "numero": 20,
+            "titulo": "Episodio 20"
+          },
+          {
+            "numero": 21,
+            "titulo": "Episodio 21"
+          },
+          {
+            "numero": 22,
+            "titulo": "Episodio 22"
+          },
+          {
+            "numero": 23,
+            "titulo": "Episodio 23"
+          },
+          {
+            "numero": 24,
+            "titulo": "Episodio 24"
+          },
+          {
+            "numero": 25,
+            "titulo": "Episodio 25"
+          },
+          {
+            "numero": 26,
+            "titulo": "Episodio 26"
+          },
+          {
+            "numero": 27,
+            "titulo": "Episodio 27"
+          },
+          {
+            "numero": 28,
+            "titulo": "Episodio 28"
+          },
+          {
+            "numero": 29,
+            "titulo": "Episodio 29"
+          },
+          {
+            "numero": 30,
+            "titulo": "Episodio 30"
+          },
+          {
+            "numero": 31,
+            "titulo": "Episodio 31"
+          },
+          {
+            "numero": 32,
+            "titulo": "Episodio 32"
+          },
+          {
+            "numero": 33,
+            "titulo": "Episodio 33"
+          },
+          {
+            "numero": 34,
+            "titulo": "Episodio 34"
+          },
+          {
+            "numero": 35,
+            "titulo": "Episodio 35"
+          },
+          {
+            "numero": 36,
+            "titulo": "Episodio 36"
+          },
+          {
+            "numero": 37,
+            "titulo": "Episodio 37"
+          },
+          {
+            "numero": 38,
+            "titulo": "Episodio 38"
+          },
+          {
+            "numero": 39,
+            "titulo": "Episodio 39"
+          },
+          {
+            "numero": 40,
+            "titulo": "Episodio 40"
+          },
+          {
+            "numero": 41,
+            "titulo": "Episodio 41"
+          },
+          {
+            "numero": 42,
+            "titulo": "Episodio 42"
+          },
+          {
+            "numero": 43,
+            "titulo": "Episodio 43"
+          },
+          {
+            "numero": 44,
+            "titulo": "Episodio 44"
+          },
+          {
+            "numero": 45,
+            "titulo": "Episodio 45"
+          },
+          {
+            "numero": 46,
+            "titulo": "Episodio 46"
+          },
+          {
+            "numero": 47,
+            "titulo": "Episodio 47"
+          },
+          {
+            "numero": 48,
+            "titulo": "Episodio 48"
+          },
+          {
+            "numero": 49,
+            "titulo": "Episodio 49"
+          },
+          {
+            "numero": 50,
+            "titulo": "Episodio 50"
+          },
+          {
+            "numero": 51,
+            "titulo": "Episodio 51"
+          },
+          {
+            "numero": 52,
+            "titulo": "Episodio 52"
+          }
+        ]
+      },
+      {
+        "numero": 6,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "Episodio 1"
+          },
+          {
+            "numero": 2,
+            "titulo": "Episodio 2"
+          },
+          {
+            "numero": 3,
+            "titulo": "Episodio 3"
+          },
+          {
+            "numero": 4,
+            "titulo": "Episodio 4"
+          },
+          {
+            "numero": 5,
+            "titulo": "Episodio 5"
+          },
+          {
+            "numero": 6,
+            "titulo": "Episodio 6"
+          },
+          {
+            "numero": 7,
+            "titulo": "Episodio 7"
+          },
+          {
+            "numero": 8,
+            "titulo": "Episodio 8"
+          },
+          {
+            "numero": 9,
+            "titulo": "Episodio 9"
+          },
+          {
+            "numero": 10,
+            "titulo": "Episodio 10"
+          },
+          {
+            "numero": 11,
+            "titulo": "Episodio 11"
+          },
+          {
+            "numero": 12,
+            "titulo": "Episodio 12"
+          },
+          {
+            "numero": 13,
+            "titulo": "Episodio 13"
+          },
+          {
+            "numero": 14,
+            "titulo": "Episodio 14"
+          },
+          {
+            "numero": 15,
+            "titulo": "Episodio 15"
+          },
+          {
+            "numero": 16,
+            "titulo": "Episodio 16"
+          },
+          {
+            "numero": 17,
+            "titulo": "Episodio 17"
+          },
+          {
+            "numero": 18,
+            "titulo": "Episodio 18"
+          },
+          {
+            "numero": 19,
+            "titulo": "Episodio 19"
+          },
+          {
+            "numero": 20,
+            "titulo": "Episodio 20"
+          },
+          {
+            "numero": 21,
+            "titulo": "Episodio 21"
+          },
+          {
+            "numero": 22,
+            "titulo": "Episodio 22"
+          },
+          {
+            "numero": 23,
+            "titulo": "Episodio 23"
+          },
+          {
+            "numero": 24,
+            "titulo": "Episodio 24"
+          },
+          {
+            "numero": 25,
+            "titulo": "Episodio 25"
+          },
+          {
+            "numero": 26,
+            "titulo": "Episodio 26"
+          },
+          {
+            "numero": 27,
+            "titulo": "Episodio 27"
+          },
+          {
+            "numero": 28,
+            "titulo": "Episodio 28"
+          },
+          {
+            "numero": 29,
+            "titulo": "Episodio 29"
+          },
+          {
+            "numero": 30,
+            "titulo": "Episodio 30"
+          },
+          {
+            "numero": 31,
+            "titulo": "Episodio 31"
+          },
+          {
+            "numero": 32,
+            "titulo": "Episodio 32"
+          },
+          {
+            "numero": 33,
+            "titulo": "Episodio 33"
+          },
+          {
+            "numero": 34,
+            "titulo": "Episodio 34"
+          },
+          {
+            "numero": 35,
+            "titulo": "Episodio 35"
+          },
+          {
+            "numero": 36,
+            "titulo": "Episodio 36"
+          },
+          {
+            "numero": 37,
+            "titulo": "Episodio 37"
+          },
+          {
+            "numero": 38,
+            "titulo": "Episodio 38"
+          },
+          {
+            "numero": 39,
+            "titulo": "Episodio 39"
+          },
+          {
+            "numero": 40,
+            "titulo": "Episodio 40"
+          },
+          {
+            "numero": 41,
+            "titulo": "Episodio 41"
+          },
+          {
+            "numero": 42,
+            "titulo": "Episodio 42"
+          },
+          {
+            "numero": 43,
+            "titulo": "Episodio 43"
+          }
+        ]
+      },
+      {
+        "numero": 7,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "Episodio 1"
+          },
+          {
+            "numero": 2,
+            "titulo": "Episodio 2"
+          },
+          {
+            "numero": 3,
+            "titulo": "Episodio 3"
+          },
+          {
+            "numero": 4,
+            "titulo": "Episodio 4"
+          },
+          {
+            "numero": 5,
+            "titulo": "Episodio 5"
+          },
+          {
+            "numero": 6,
+            "titulo": "Episodio 6"
+          },
+          {
+            "numero": 7,
+            "titulo": "Episodio 7"
+          },
+          {
+            "numero": 8,
+            "titulo": "Episodio 8"
+          },
+          {
+            "numero": 9,
+            "titulo": "Episodio 9"
+          },
+          {
+            "numero": 10,
+            "titulo": "Episodio 10"
+          },
+          {
+            "numero": 11,
+            "titulo": "Episodio 11"
+          },
+          {
+            "numero": 12,
+            "titulo": "Episodio 12"
+          },
+          {
+            "numero": 13,
+            "titulo": "Episodio 13"
+          },
+          {
+            "numero": 14,
+            "titulo": "Episodio 14"
+          },
+          {
+            "numero": 15,
+            "titulo": "Episodio 15"
+          },
+          {
+            "numero": 16,
+            "titulo": "Episodio 16"
+          },
+          {
+            "numero": 17,
+            "titulo": "Episodio 17"
+          },
+          {
+            "numero": 18,
+            "titulo": "Episodio 18"
+          },
+          {
+            "numero": 19,
+            "titulo": "Episodio 19"
+          },
+          {
+            "numero": 20,
+            "titulo": "Episodio 20"
+          },
+          {
+            "numero": 21,
+            "titulo": "Episodio 21"
+          },
+          {
+            "numero": 22,
+            "titulo": "Episodio 22"
+          },
+          {
+            "numero": 23,
+            "titulo": "Episodio 23"
+          },
+          {
+            "numero": 24,
+            "titulo": "Episodio 24"
+          },
+          {
+            "numero": 25,
+            "titulo": "Episodio 25"
+          },
+          {
+            "numero": 26,
+            "titulo": "Episodio 26"
+          }
+        ]
+      },
+      {
+        "numero": 8,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "Episodio 1"
+          },
+          {
+            "numero": 2,
+            "titulo": "Episodio 2"
+          },
+          {
+            "numero": 3,
+            "titulo": "Episodio 3"
+          },
+          {
+            "numero": 4,
+            "titulo": "Episodio 4"
+          },
+          {
+            "numero": 5,
+            "titulo": "Episodio 5"
+          },
+          {
+            "numero": 6,
+            "titulo": "Episodio 6"
+          },
+          {
+            "numero": 7,
+            "titulo": "Episodio 7"
+          },
+          {
+            "numero": 8,
+            "titulo": "Episodio 8"
+          },
+          {
+            "numero": 9,
+            "titulo": "Episodio 9"
+          },
+          {
+            "numero": 10,
+            "titulo": "Episodio 10"
+          },
+          {
+            "numero": 11,
+            "titulo": "Episodio 11"
+          },
+          {
+            "numero": 12,
+            "titulo": "Episodio 12"
+          },
+          {
+            "numero": 13,
+            "titulo": "Episodio 13"
+          },
+          {
+            "numero": 14,
+            "titulo": "Episodio 14"
+          },
+          {
+            "numero": 15,
+            "titulo": "Episodio 15"
+          },
+          {
+            "numero": 16,
+            "titulo": "Episodio 16"
+          },
+          {
+            "numero": 17,
+            "titulo": "Episodio 17"
+          },
+          {
+            "numero": 18,
+            "titulo": "Episodio 18"
+          },
+          {
+            "numero": 19,
+            "titulo": "Episodio 19"
+          },
+          {
+            "numero": 20,
+            "titulo": "Episodio 20"
+          },
+          {
+            "numero": 21,
+            "titulo": "Episodio 21"
+          },
+          {
+            "numero": 22,
+            "titulo": "Episodio 22"
+          },
+          {
+            "numero": 23,
+            "titulo": "Episodio 23"
+          },
+          {
+            "numero": 24,
+            "titulo": "Episodio 24"
+          },
+          {
+            "numero": 25,
+            "titulo": "Episodio 25"
+          },
+          {
+            "numero": 26,
+            "titulo": "Episodio 26"
+          },
+          {
+            "numero": 27,
+            "titulo": "Episodio 27"
+          }
+        ]
+      },
+      {
+        "numero": 9,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "Episodio 1"
+          },
+          {
+            "numero": 2,
+            "titulo": "Episodio 2"
+          },
+          {
+            "numero": 3,
+            "titulo": "Episodio 3"
+          },
+          {
+            "numero": 4,
+            "titulo": "Episodio 4"
+          },
+          {
+            "numero": 5,
+            "titulo": "Episodio 5"
+          },
+          {
+            "numero": 6,
+            "titulo": "Episodio 6"
+          },
+          {
+            "numero": 7,
+            "titulo": "Episodio 7"
+          },
+          {
+            "numero": 8,
+            "titulo": "Episodio 8"
+          },
+          {
+            "numero": 9,
+            "titulo": "Episodio 9"
+          },
+          {
+            "numero": 10,
+            "titulo": "Episodio 10"
+          },
+          {
+            "numero": 11,
+            "titulo": "Episodio 11"
+          },
+          {
+            "numero": 12,
+            "titulo": "Episodio 12"
+          },
+          {
+            "numero": 13,
+            "titulo": "Episodio 13"
+          },
+          {
+            "numero": 14,
+            "titulo": "Episodio 14"
+          }
+        ]
+      },
+      {
+        "numero": 10,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "Episodio 1"
+          },
+          {
+            "numero": 2,
+            "titulo": "Episodio 2"
+          },
+          {
+            "numero": 3,
+            "titulo": "Episodio 3"
+          },
+          {
+            "numero": 4,
+            "titulo": "Episodio 4"
+          },
+          {
+            "numero": 5,
+            "titulo": "Episodio 5"
+          },
+          {
+            "numero": 6,
+            "titulo": "Episodio 6"
+          },
+          {
+            "numero": 7,
+            "titulo": "Episodio 7"
+          },
+          {
+            "numero": 8,
+            "titulo": "Episodio 8"
+          },
+          {
+            "numero": 9,
+            "titulo": "Episodio 9"
+          },
+          {
+            "numero": 10,
+            "titulo": "Episodio 10"
+          },
+          {
+            "numero": 11,
+            "titulo": "Episodio 11"
+          },
+          {
+            "numero": 12,
+            "titulo": "Episodio 12"
+          },
+          {
+            "numero": 13,
+            "titulo": "Episodio 13"
+          }
+        ]
+      }
+    ]
   }
 ]
