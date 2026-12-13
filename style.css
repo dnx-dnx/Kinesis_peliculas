@@ -409,3 +409,14 @@ body::after{
 .series-watch-screen:fullscreen .series-screen-control small,.series-watch-screen:-webkit-full-screen .series-screen-control small{font-size:14px}
 .series-watch-screen:fullscreen .series-fullscreen-control,.series-watch-screen:-webkit-full-screen .series-fullscreen-control{top:max(16px,env(safe-area-inset-top));right:max(16px,env(safe-area-inset-right))}
 @media(max-width:680px){.series-screen-controls{bottom:10px;padding:0 9px}.series-screen-control{min-height:42px;padding:8px 11px;gap:6px}.series-screen-control small{font-size:11px}.series-fullscreen-control{top:9px;right:9px;width:38px;height:38px}}
+
+/* Acceso destacado a estrenos del año vigente */
+.premieres-filter{position:relative;flex:0 0 100%;width:100%;min-height:76px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;overflow:hidden;padding:12px 52px 12px 17px;border:1px solid #f2bd68;border-radius:11px;background:linear-gradient(105deg,#75451f 0%,#392316 46%,#1b120e 100%);color:#fff0d0;text-align:left;cursor:pointer;box-shadow:0 0 0 2px #f0b45a24,0 8px 25px #0007,inset 0 1px 0 #fff3;transition:transform .2s,border-color .2s,box-shadow .2s}
+.premieres-filter:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#ffd99420 50%,transparent 65%);transform:translateX(-100%);transition:transform .6s}
+.premieres-filter:hover:before,.premieres-filter.selected:before{transform:translateX(100%)}
+.premieres-filter:hover,.premieres-filter.selected{border-color:#ffe0a0;transform:translateY(-2px);box-shadow:0 0 0 3px #f0b45a35,0 12px 30px #0009}
+.premieres-kicker{font:700 9px Orbitron,Inter,sans-serif;letter-spacing:1.7px;color:#f6c77f}
+.premieres-main{font:700 17px Orbitron,Inter,sans-serif;letter-spacing:.3px}
+.premieres-main strong{color:#ffdb96}
+.premieres-description{font:11px Inter,Arial,sans-serif;color:#e2c9a5}
+.premieres-arrow{position:absolute;right:19px;top:50%;transform:translateY(-50%);font-size:25px;color:#ffdc9d}
