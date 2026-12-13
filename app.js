@@ -16,6 +16,9 @@ const genreGrid = document.getElementById("genreGrid");
 const movieGrid = document.getElementById("movieGrid");
 const emptyState = document.getElementById("emptyState");
 const searchInput = document.getElementById("searchInput");
+const premieresFilter = document.getElementById("premieresFilter");
+const currentYear = new Date().getFullYear();
+if(document.getElementById("premieresYear")) document.getElementById("premieresYear").textContent = currentYear;
 
 function updateFilterUI(){
   document.querySelectorAll(".filter-chip").forEach(btn => {
@@ -28,12 +31,14 @@ function updateFilterUI(){
     btn.classList.toggle("selected", selected);
     btn.setAttribute("aria-pressed", String(selected));
   });
+  if(premieresFilter){premieresFilter.classList.toggle("selected",activeGenre==="Estrenos");premieresFilter.setAttribute("aria-pressed",String(activeGenre==="Estrenos"));}
   const moreSelect = document.getElementById("moreGenresSelect");
   if(moreSelect && moreSelect.value !== activeGenre){
     moreSelect.value = GENRES.some(([name]) => name === activeGenre && !FEATURED_GENRES.includes(name)) ? activeGenre : "Todos";
   }
   const title = document.getElementById("catalogTitle");
-  if(activeGenre !== "Todos") title.textContent = activeGenre === "Romance" ? "Románticas" : activeGenre;
+  if(activeGenre === "Estrenos") title.textContent = "Estrenos " + currentYear;
+  else if(activeGenre !== "Todos") title.textContent = activeGenre === "Romance" ? "Románticas" : activeGenre;
   else title.textContent = activeGenre === "Series" || activeType === "Serie" ? "Series" : activeType === "Todos" ? "50 películas" : activeType === "Película" ? "Películas" : "Anime";
 }
 function renderGenres(){
@@ -61,6 +66,13 @@ function renderGenres(){
     document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});
     renderCatalog();
   });
+  if(premieresFilter) premieresFilter.addEventListener("click",()=>{
+    activeGenre="Estrenos";
+    activeType="Película";
+    updateFilterUI();
+    document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});
+    renderCatalog();
+  });
 }
 function escapeHtml(value=""){return String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function posterMarkup(item){
@@ -71,9 +83,10 @@ function renderCatalog(){
   const q=searchInput.value.trim().toLowerCase();
   const filtered=catalog.slice(0,MAX_CATALOG_ITEMS).filter(item=>{
     const typeOk=activeType==="Todos" || item.tipo===activeType;
-    const genreOk=activeGenre==="Todos" || (activeGenre==="Series" ? item.tipo==="Serie" : (item.generos||[]).includes(activeGenre));
+    const yearOk=activeGenre!=="Estrenos" || (item.tipo==="Película" && Number(item.anio)===currentYear);
+    const genreOk=activeGenre==="Todos" || activeGenre==="Estrenos" || (activeGenre==="Series" ? item.tipo==="Serie" : (item.generos||[]).includes(activeGenre));
     const textOk=!q || `${item.titulo} ${(item.generos||[]).join(" ")} ${item.descripcion||""}`.toLowerCase().includes(q);
-    return typeOk && genreOk && textOk;
+    return typeOk && yearOk && genreOk && textOk;
   });
   document.getElementById("resultCount").textContent=`${filtered.length} de ${MAX_CATALOG_ITEMS} espacios disponibles`;
   movieGrid.innerHTML=filtered.map(item=>`<article class="movie-card" data-id="${escapeHtml(item.id)}">${posterMarkup(item)}<div class="card-info"><h3>${escapeHtml(item.titulo)}</h3><div class="card-meta">${(item.generos||[]).map(g=>`<span class="genre-tag">${escapeHtml(g)}</span>`).join("")||`<span class="genre-tag genre-tag-missing">Sin género</span>`}${item.anio?`<span class="movie-year">${escapeHtml(item.anio)}</span>`:""}</div></div></article>`).join("");
