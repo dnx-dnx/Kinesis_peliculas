@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#100d0c">
   <title>KYNESIS — Tu entretenimiento, tu universo</title>
   <meta name="description" content="KYNESIS: películas, series y anime en un universo de entretenimiento.">
-  <link rel="stylesheet" href="style.css?v=20261212-4">
+  <link rel="stylesheet" href="style.css?v=20261213-motion1">
 
 <style>
 .main-nav{align-items:center}.nav-dropdown{position:relative;color:var(--muted);font-size:13px}.nav-dropdown summary{list-style:none;cursor:pointer;white-space:nowrap;display:flex;align-items:center;gap:7px;padding:10px 0}.nav-dropdown summary::-webkit-details-marker{display:none}.nav-dropdown[open] summary,.nav-dropdown summary:hover{color:var(--cyan)}.nav-dropdown summary span{font-size:17px;transition:transform .2s}.nav-dropdown[open] summary span{transform:rotate(180deg)}.nav-dropdown-menu{position:absolute;top:calc(100% + 10px);left:0;z-index:30;min-width:175px;padding:7px;border:1px solid var(--line);border-radius:11px;background:rgba(18,13,10,.96);backdrop-filter:blur(18px);box-shadow:0 14px 34px #0009;display:grid;gap:3px}.nav-dropdown-menu a{padding:10px 12px;border-radius:7px;color:var(--muted);white-space:nowrap}.nav-dropdown-menu a:hover{background:#ffffff10;color:var(--cyan)}@media(max-width:760px){.main-nav{gap:clamp(12px,3vw,22px);overflow:visible}.nav-dropdown-menu{position:fixed;top:auto;margin-top:2px}}
@@ -172,6 +172,100 @@
     })();
   </script>
   <script src="app.js"></script>
+
+  <script type="module">
+    (async()=>{
+      if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+      try{
+        const {animate,stagger}=await import('https://cdn.jsdelivr.net/npm/animejs@4.5.0/+esm');
+        const $=(selector,root=document)=>Array.from(root.querySelectorAll(selector));
+
+        // Fondo ambiental: desplazamiento lento de la luz detrás del contenido.
+        animate(document.documentElement,{
+          '--ambient-shift':['-7%','7%'],
+          duration:11000,
+          ease:'inOutSine',
+          alternate:true,
+          loop:true
+        });
+
+        // Entrada cinematográfica del encabezado principal.
+        const heroItems=$('.hero-copy .eyebrow, .hero-copy h1, .hero-copy .support-dropdown, .hero-copy .hero-text, .hero-copy .primary-btn, .hero-copy .dragon-ball-btn');
+        animate(heroItems,{
+          opacity:[0,1],
+          y:[24,0],
+          delay:stagger(115,{start:120}),
+          duration:850,
+          ease:'out(3)'
+        });
+        animate('.hero h1 span',{
+          filter:['brightness(.72)','brightness(1.18)','brightness(1)'],
+          duration:1500,
+          delay:650,
+          ease:'inOutSine'
+        });
+        animate('.hero .orbital-core',{
+          scale:[.82,1],
+          opacity:[.35,1],
+          duration:1200,
+          delay:450,
+          ease:'out(4)'
+        });
+
+        // Encabezados y bloques: se revelan al entrar en pantalla.
+        const revealTargets=$('.section-heading, .genre-explorer, .filter-row, footer');
+        const revealed=new WeakSet();
+        const revealObserver=new IntersectionObserver(entries=>{
+          entries.forEach(entry=>{
+            if(!entry.isIntersecting||revealed.has(entry.target))return;
+            revealed.add(entry.target);
+            animate(entry.target,{
+              opacity:[0,1],
+              y:[26,0],
+              duration:780,
+              ease:'out(3)'
+            });
+            revealObserver.unobserve(entry.target);
+          });
+        },{threshold:.12});
+        revealTargets.forEach(el=>{
+          el.style.opacity='0';
+          revealObserver.observe(el);
+        });
+
+        // Tarjetas escalonadas, también cuando el catálogo se filtra o se actualiza.
+        const animatedCards=new WeakSet();
+        const revealCards=()=>{
+          const fresh=$('.movie-card').filter(el=>!animatedCards.has(el));
+          if(!fresh.length)return;
+          fresh.forEach(el=>{animatedCards.add(el);el.style.opacity='0';});
+          animate(fresh,{
+            opacity:[0,1],
+            y:[22,0],
+            scale:[.975,1],
+            delay:stagger(48,{from:'first'}),
+            duration:620,
+            ease:'out(3)'
+          });
+        };
+        const grid=document.getElementById('movieGrid');
+        if(grid){
+          new MutationObserver(revealCards).observe(grid,{childList:true});
+          revealCards();
+        }
+
+        // Iconos de categorías con una entrada corta.
+        const genreCards=$('.genre-card');
+        if(genreCards.length)animate(genreCards,{
+          opacity:[0,1],y:[16,0],delay:stagger(70),
+          duration:650,ease:'out(3)'
+        });
+      }catch(error){
+        console.warn('KYNESIS Motion: Anime.js no pudo cargarse; se conserva la interfaz.',error);
+      }
+    })();
+  </script>
+
 
   <script>
     (function(){
