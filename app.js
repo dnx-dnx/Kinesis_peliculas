@@ -134,6 +134,15 @@ async function enterVideoFullscreen(){
 document.getElementById("fullscreenBtn").addEventListener("click",enterVideoFullscreen);
 document.getElementById("playerModal").addEventListener("click",e=>{if(e.target.dataset.close)closePlayer();});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closePlayer();});
+const seriesNavLink=document.querySelector("[data-series-filter]");
+if(seriesNavLink)seriesNavLink.addEventListener("click",e=>{
+  e.preventDefault();
+  activeType="Serie";
+  activeGenre="Todos";
+  updateFilterUI();
+  renderCatalog();
+  document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});
+});
 searchInput.addEventListener("input",renderCatalog);
 document.querySelectorAll(".filter-chip").forEach(btn=>btn.addEventListener("click",()=>{
   activeType=btn.dataset.filter;
