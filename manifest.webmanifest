@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "KYNESIS · Cine, TV y Radio",
+  "short_name": "KYNESIS",
+  "description": "Tu universo de entretenimiento: películas, series, televisión en directo y radio online.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#090706",
+  "theme_color": "#100d0c",
+  "categories": ["entertainment", "video", "music"],
+  "icons": [
+    { "src": "./icons/kynesis.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
