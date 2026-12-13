@@ -100,7 +100,8 @@ function normalizeVideoUrl(url){
 }
 function openPlayer(item){
   if(!item)return;
-  window.location.href=`ver.html?id=${encodeURIComponent(item.id)}`;
+  const page=item.tipo==="Serie" ? "serie.html" : "ver.html";
+  window.location.href=`${page}?id=${encodeURIComponent(item.id)}`;
 }
 /* Reproductor modal conservado como respaldo para integraciones internas. */
 function openPlayerModal(item){
@@ -143,4 +144,4 @@ document.querySelectorAll(".filter-chip").forEach(btn=>btn.addEventListener("cli
 document.getElementById("year").textContent=new Date().getFullYear();
 renderGenres();
 updateFilterUI();
-fetch("catalogos/catalogo.json").then(r=>{if(!r.ok)throw new Error("No se pudo cargar el catálogo");return r.json();}).then(data=>{catalog=Array.isArray(data)?data:[];renderCatalog();}).catch(()=>{catalog=[];renderCatalog();});
+Promise.all([fetch("catalogos/catalogo.json",{cache:"no-store"}),fetch("catalogos/series.json",{cache:"no-store"})]).then(async responses=>{if(!responses[0].ok)throw new Error("No se pudo cargar el catálogo");const movies=await responses[0].json();const shows=responses[1].ok?await responses[1].json():[];catalog=[...(Array.isArray(movies)?movies:[]),...(Array.isArray(shows)?shows:[])];renderCatalog();}).catch(error=>{console.error("KYNESIS catalog:",error);catalog=[];renderCatalog();});
