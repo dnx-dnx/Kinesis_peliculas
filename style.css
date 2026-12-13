@@ -447,3 +447,16 @@ body::after{
 .series-episode{position:relative;z-index:1;width:100%;min-height:54px;pointer-events:auto;touch-action:manipulation;-webkit-tap-highlight-color:rgba(100,210,235,.22)}
 .series-season-bar{position:relative;z-index:3}
 .series-season-bar select{position:relative;z-index:4;pointer-events:auto;touch-action:manipulation}
+
+
+/* Estabilizar el área interactiva del reproductor de películas */
+.watch-screen{aspect-ratio:auto;overflow:hidden}
+#kynesis-player{width:100%;height:auto;display:block}
+.kup-stage{width:100%;height:auto;aspect-ratio:16/9;min-height:0;isolation:isolate}
+.kup-stage iframe{position:relative;z-index:1;width:100%;height:100%;min-height:0;display:block;pointer-events:auto;touch-action:auto}
+.kup-player-controls{position:absolute;z-index:8;top:10px;right:10px;display:flex;gap:8px;align-items:center;pointer-events:auto}
+.kup-fullscreen{position:relative;inset:auto;z-index:8;pointer-events:auto;touch-action:manipulation}
+.kup-reload{border-color:#ffffff55;background:rgba(18,13,10,.9);color:#fff}
+.kup-stage:fullscreen,.kup-stage:-webkit-full-screen{height:100vh;aspect-ratio:auto}
+.kup-stage:fullscreen iframe,.kup-stage:-webkit-full-screen iframe{height:100vh;min-height:100vh}
+@media(max-width:600px){.kup-player-controls{top:8px;right:8px;gap:6px}.kup-fullscreen{padding:8px 9px}}
