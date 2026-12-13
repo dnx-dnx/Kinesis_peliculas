@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#100d0c"><title>Serie | KYNESIS</title>
-<link rel="stylesheet" href="style.css?v=20261213-series1">
+<link rel="stylesheet" href="style.css?v=20261213-series2">
 </head>
 <body>
 <header class="topbar"><a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><nav class="main-nav"><a href="./#inicio">Inicio</a><a href="./#catalogo">Catálogo</a><a class="active" href="./#catalogo">Series</a><a href="en-vivo.html">En vivo</a></nav></header>
@@ -16,7 +16,7 @@
 <div class="series-info"><p class="eyebrow">KYNESIS SERIES</p><h1 id="seriesTitle"></h1><div class="series-meta" id="seriesMeta"></div><p class="series-description" id="seriesDescription"></p><div class="series-season-bar"><label for="seasonSelect">Temporada</label><select id="seasonSelect"></select></div><p class="series-meta" id="seasonCount"></p></div>
 </div>
 <section class="series-watch" aria-label="Reproductor de episodios">
-<div class="series-watch-head"><div><p class="eyebrow">KYNESIS PLAYER</p><h2 id="episodeTitle">Selecciona un episodio</h2></div></div>
+<div class="series-watch-head"><div><p class="eyebrow">KYNESIS PLAYER</p><h2 id="episodeTitle">Selecciona un episodio</h2></div><div class="series-player-actions"><button id="previousEpisode" type="button" disabled>Anterior</button><button id="nextEpisode" type="button" disabled>Siguiente</button></div></div>
 <div class="series-watch-screen" id="seriesWatchScreen">
 <iframe id="seriesFrame" src="about:blank" title="Reproductor de episodios KYNESIS" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen webkitallowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 <div id="seriesNavControls" class="series-nav-controls" aria-label="Navegación de episodios">
@@ -49,6 +49,7 @@
   document.getElementById("seasonCount").textContent=seasonEpisodes.length+" episodios registrados";
   list.innerHTML=seasonEpisodes.map((ep,i)=>'<button class="series-episode'+(Number(ep.numero)===currentEpisode?" active":"")+'" data-episode="'+Number(ep.numero)+'"><span class="series-episode-number">'+String(ep.numero).padStart(2,"0")+'</span><span><strong>'+esc(ep.titulo||("Episodio "+ep.numero))+'</strong><small>Temporada '+currentSeason+' · Episodio '+ep.numero+'</small></span></button>').join("");
   if(!seasonEpisodes.length)list.innerHTML='<div class="series-empty">Esta temporada todavía no tiene episodios registrados.</div>';
+  updateEpisodeNavControls();
  }
  function playEpisode(number){
   const ep=seasonEpisodes.find(x=>Number(x.numero)===Number(number));if(!ep)return;
@@ -60,6 +61,13 @@
   renderSeason();
   history.replaceState(null,"",location.pathname+"?id="+encodeURIComponent(show.id)+"&s="+currentSeason+"&e="+currentEpisode);
  }
+ function updateEpisodeNavControls(){
+  const idx=seasonEpisodes.findIndex(x=>Number(x.numero)===currentEpisode);
+  const previous=document.getElementById("previousEpisode");
+  const next=document.getElementById("nextEpisode");
+  if(previous)previous.disabled=idx<=0;
+  if(next)next.disabled=idx<0||idx>=seasonEpisodes.length-1;
+ }
  function move(delta){const idx=seasonEpisodes.findIndex(x=>Number(x.numero)===currentEpisode);const next=seasonEpisodes[idx+delta];if(next)playEpisode(next.numero);}
  const nav=document.getElementById("seriesNavControls");let navHideTimer=null;
  function showNav(){if(!document.fullscreenElement)return;screen.classList.add("show-nav");clearTimeout(navHideTimer);navHideTimer=setTimeout(()=>screen.classList.remove("show-nav"),3200);}
@@ -67,7 +75,9 @@
  document.getElementById("screenNextEpisode").addEventListener("click",e=>{e.stopPropagation();move(1);showNav();});
  screen.addEventListener("click",e=>{if(document.fullscreenElement&&e.target!==frame&&!nav.contains(e.target))showNav();});
  screen.addEventListener("touchstart",e=>{if(document.fullscreenElement&&e.target!==frame&&!nav.contains(e.target))showNav();},{passive:true});
- list.addEventListener("click",e=>{const b=e.target.closest("[data-episode]");if(b)playEpisode(Number(b.dataset.episode));});
+ document.getElementById("previousEpisode").addEventListener("click",()=>move(-1));
+ document.getElementById("nextEpisode").addEventListener("click",()=>move(1));
+ list.addEventListener("click",e=>{const b=e.target.closest("button[data-episode]");if(!b||!list.contains(b))return;playEpisode(Number(b.dataset.episode));});
  select.addEventListener("change",()=>{currentSeason=Number(select.value);currentEpisode=0;renderSeason();if(seasonEpisodes[0])playEpisode(seasonEpisodes[0].numero);});
  document.getElementById("seriesFullscreen").addEventListener("click",async()=>{
   try{
