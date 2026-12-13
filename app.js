@@ -113,7 +113,7 @@ function normalizeVideoUrl(url){
 }
 function openPlayer(item){
   if(!item)return;
-  const page=item.tipo==="Serie" ? "serie.html" : "ver.html";
+  const page=(item.tipo==="Serie" || item.tipo==="Anime") ? "serie.html" : "ver.html";
   window.location.href=`${page}?id=${encodeURIComponent(item.id)}`;
 }
 /* Reproductor modal conservado como respaldo para integraciones internas. */
