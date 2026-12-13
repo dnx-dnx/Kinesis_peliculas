@@ -392,3 +392,20 @@ body::after{
 .series-player-actions{display:flex;gap:8px;flex-wrap:wrap}
 .series-player-actions button{border:1px solid var(--line);border-radius:8px;background:var(--panel2);color:var(--text);padding:8px 12px;cursor:pointer}
 @media(max-width:680px){.series-detail{grid-template-columns:1fr;padding:16px}.series-poster{width:min(58vw,220px);margin:auto}.series-info h1{text-align:center}.series-meta{text-align:center}.series-episodes{grid-template-columns:1fr}.series-main{width:calc(100% - 20px);margin-top:24px}}
+
+
+/* Controles de navegación de episodios sobre el reproductor */
+.series-watch-screen{isolation:isolate}
+.series-screen-controls{position:absolute;z-index:8;left:0;right:0;bottom:16px;display:flex;justify-content:space-between;align-items:end;padding:0 16px;pointer-events:none}
+.series-screen-control,.series-fullscreen-control{pointer-events:auto;display:flex;align-items:center;justify-content:center;gap:9px;border:1px solid rgba(255,255,255,.32);background:rgba(12,10,18,.78);color:#fff;border-radius:999px;backdrop-filter:blur(10px);box-shadow:0 4px 18px #0008;cursor:pointer}
+.series-screen-control{min-width:54px;min-height:48px;padding:9px 15px;font-size:20px}
+.series-screen-control small{font:600 12px Inter,Arial,sans-serif}
+.series-screen-control:disabled{opacity:.35;cursor:not-allowed}
+.series-fullscreen-control{position:absolute;z-index:9;right:14px;top:14px;width:42px;height:42px;font-size:23px}
+.series-watch-screen:fullscreen,.series-watch-screen:-webkit-full-screen{width:100vw;height:100vh;aspect-ratio:auto;border:0;border-radius:0;background:#000}
+.series-watch-screen:fullscreen iframe,.series-watch-screen:-webkit-full-screen iframe{width:100%;height:100%}
+.series-watch-screen:fullscreen .series-screen-controls,.series-watch-screen:-webkit-full-screen .series-screen-controls{bottom:max(22px,env(safe-area-inset-bottom));padding-left:max(22px,env(safe-area-inset-left));padding-right:max(22px,env(safe-area-inset-right))}
+.series-watch-screen:fullscreen .series-screen-control,.series-watch-screen:-webkit-full-screen .series-screen-control{min-width:64px;min-height:56px;padding:12px 18px;font-size:24px;background:rgba(12,10,18,.86);border-color:#ffffff70}
+.series-watch-screen:fullscreen .series-screen-control small,.series-watch-screen:-webkit-full-screen .series-screen-control small{font-size:14px}
+.series-watch-screen:fullscreen .series-fullscreen-control,.series-watch-screen:-webkit-full-screen .series-fullscreen-control{top:max(16px,env(safe-area-inset-top));right:max(16px,env(safe-area-inset-right))}
+@media(max-width:680px){.series-screen-controls{bottom:10px;padding:0 9px}.series-screen-control{min-height:42px;padding:8px 11px;gap:6px}.series-screen-control small{font-size:11px}.series-fullscreen-control{top:9px;right:9px;width:38px;height:38px}}
