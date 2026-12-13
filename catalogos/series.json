@@ -1,1 +1,194 @@
-[]
+[
+  {
+    "id": "marvel-daredevil-61889",
+    "tmdbId": 61889,
+    "titulo": "Marvel's Daredevil",
+    "tituloOriginal": "Marvel's Daredevil",
+    "tipo": "Serie",
+    "anio": 2015,
+    "fechaEstreno": "2015-04-10",
+    "generos": [
+      "Crimen",
+      "Drama",
+      "Acción",
+      "Aventura",
+      "Superhéroes"
+    ],
+    "descripcion": "Matt Murdock, abogado de día y vigilante de noche, combate el crimen en Hell's Kitchen gracias a sus sentidos extraordinarios.",
+    "poster": "https://image.tmdb.org/t/p/w500/QWbPaDxiB6LW2LjASknzYBvjMj.jpg",
+    "proveedor": "CineFlix",
+    "temporadas": [
+      {
+        "numero": 1,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "Into the Ring"
+          },
+          {
+            "numero": 2,
+            "titulo": "Cut Man"
+          },
+          {
+            "numero": 3,
+            "titulo": "Rabbit in a Snowstorm"
+          },
+          {
+            "numero": 4,
+            "titulo": "In the Blood"
+          },
+          {
+            "numero": 5,
+            "titulo": "World on Fire"
+          },
+          {
+            "numero": 6,
+            "titulo": "Condemned"
+          },
+          {
+            "numero": 7,
+            "titulo": "Stick"
+          },
+          {
+            "numero": 8,
+            "titulo": "Shadows in the Glass"
+          },
+          {
+            "numero": 9,
+            "titulo": "Speak of the Devil"
+          },
+          {
+            "numero": 10,
+            "titulo": "Nelson v. Murdock"
+          },
+          {
+            "numero": 11,
+            "titulo": "The Path of the Righteous"
+          },
+          {
+            "numero": 12,
+            "titulo": "The Ones We Leave Behind"
+          },
+          {
+            "numero": 13,
+            "titulo": "Daredevil"
+          }
+        ]
+      },
+      {
+        "numero": 2,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "Bang"
+          },
+          {
+            "numero": 2,
+            "titulo": "Dogs to a Gunfight"
+          },
+          {
+            "numero": 3,
+            "titulo": "New York's Finest"
+          },
+          {
+            "numero": 4,
+            "titulo": "Penny and Dime"
+          },
+          {
+            "numero": 5,
+            "titulo": "Kinbaku"
+          },
+          {
+            "numero": 6,
+            "titulo": "Regrets Only"
+          },
+          {
+            "numero": 7,
+            "titulo": "Semper Fidelis"
+          },
+          {
+            "numero": 8,
+            "titulo": "Guilty as Sin"
+          },
+          {
+            "numero": 9,
+            "titulo": "Seven Minutes in Heaven"
+          },
+          {
+            "numero": 10,
+            "titulo": "The Man in the Box"
+          },
+          {
+            "numero": 11,
+            "titulo": ".380"
+          },
+          {
+            "numero": 12,
+            "titulo": "The Dark at the End of the Tunnel"
+          },
+          {
+            "numero": 13,
+            "titulo": "A Cold Day in Hell's Kitchen"
+          }
+        ]
+      },
+      {
+        "numero": 3,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "Resurrection"
+          },
+          {
+            "numero": 2,
+            "titulo": "Please"
+          },
+          {
+            "numero": 3,
+            "titulo": "No Good Deed"
+          },
+          {
+            "numero": 4,
+            "titulo": "Blindsided"
+          },
+          {
+            "numero": 5,
+            "titulo": "The Perfect Game"
+          },
+          {
+            "numero": 6,
+            "titulo": "The Devil You Know"
+          },
+          {
+            "numero": 7,
+            "titulo": "Aftermath"
+          },
+          {
+            "numero": 8,
+            "titulo": "Upstairs/Downstairs"
+          },
+          {
+            "numero": 9,
+            "titulo": "Revelations"
+          },
+          {
+            "numero": 10,
+            "titulo": "Karen"
+          },
+          {
+            "numero": 11,
+            "titulo": "Reunion"
+          },
+          {
+            "numero": 12,
+            "titulo": "One Last Shot"
+          },
+          {
+            "numero": 13,
+            "titulo": "A New Napkin"
+          }
+        ]
+      }
+    ]
+  }
+]
