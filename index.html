@@ -18,9 +18,9 @@
     <nav class="main-nav" aria-label="Navegación principal">
       <a class="active" href="#inicio">Inicio</a>
       <a href="#generos">Géneros</a>
-      <a href="#catalogo">Catálogo</a><details class="nav-dropdown" id="tvM3uMenu"><summary>TV M3U <span aria-hidden="true">⌄</span></summary><div class="nav-dropdown-menu"><a href="en-vivo.html">TV Mundo</a><a href="listas.html">TV en Latino</a><a href="tv2.html">2 TV Latino</a></div></details><a href="radio.html">Radio</a>
+      <a href="#catalogo">Catálogo</a><a href="#catalogo" data-series-filter>Series</a><details class="nav-dropdown" id="tvM3uMenu"><summary>TV M3U <span aria-hidden="true">⌄</span></summary><div class="nav-dropdown-menu"><a href="en-vivo.html">TV Mundo</a><a href="listas.html">TV en Latino</a><a href="tv2.html">2 TV Latino</a></div></details><a href="radio.html">Radio</a>
     </nav>
-    <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar películas..." autocomplete="off"></label>
+    <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar películas y series..." autocomplete="off"></label>
   </header>
 
   <main>
@@ -116,14 +116,14 @@
     </section>
 
     <section class="section catalog-section" id="catalogo">
-      <div class="section-heading"><div><p class="eyebrow">BIBLIOTECA KYNESIS</p><h2 id="catalogTitle">50 películas</h2></div><span id="resultCount" class="result-count"></span></div>
+      <div class="section-heading"><div><p class="eyebrow">BIBLIOTECA KYNESIS</p><h2 id="catalogTitle">Catálogo audiovisual</h2></div><span id="resultCount" class="result-count"></span></div>
       <div class="filter-row">
         <button class="filter-chip selected" data-filter="Todos">Todos</button>
         <button class="filter-chip" data-filter="Película">Películas</button>
         <button class="filter-chip" data-filter="Serie">Series</button>
         <button class="filter-chip" data-filter="Anime">Anime</button>
       </div>
-      <div id="movieGrid" class="movie-grid"></div>
+      <p class="catalog-hint">Las series incluyen ficha propia, temporadas y episodios cuando están registrados.</p><div id="movieGrid" class="movie-grid"></div>
       <div id="emptyState" class="empty-state">
         <div class="empty-icon">✦</div><h3>PRÓXIMAMENTE</h3>
         <p>Estamos preparando el universo de entretenimiento KYNESIS.</p>
