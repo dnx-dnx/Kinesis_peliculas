@@ -299,3 +299,47 @@ body> #watchSupport.watch-support>.support-content{
 @media(prefers-reduced-motion:reduce){
   .hero-artifacts .artifact{animation:none!important}
 }
+
+
+/* KYNESIS motion system — Anime.js 4.5 */
+:root{--ambient-shift:0%;--motion-glow:.12}
+body::after{
+  background:
+    radial-gradient(ellipse at calc(50% + var(--ambient-shift)) 18%,rgba(225,153,75,var(--motion-glow)),transparent 48%),
+    radial-gradient(ellipse at 82% 78%,rgba(113,63,39,.10),transparent 42%);
+}
+.hero:before{
+  background:
+    radial-gradient(ellipse at calc(76% + var(--ambient-shift)) 48%,rgba(224,151,79,.25),transparent 36%),
+    linear-gradient(115deg,transparent 45%,rgba(255,220,170,.075) 72%,transparent 100%);
+}
+.hero h1,.section-heading h2{text-wrap:balance}
+.hero h1 span{display:inline-block;will-change:transform,filter}
+.eyebrow{position:relative}
+.eyebrow:after{
+  content:"";display:inline-block;width:26px;height:1px;margin:0 0 3px 10px;
+  background:currentColor;box-shadow:0 0 10px currentColor;opacity:.75
+}
+.section-heading{position:relative}
+.section-heading h2{transition:color .3s,text-shadow .3s}
+.section-heading:hover h2{text-shadow:0 0 24px rgba(240,180,90,.22)}
+.movie-card{transform:translateZ(0);backface-visibility:hidden}
+.movie-card .poster{overflow:hidden}
+.movie-card .poster img{transition:transform .7s cubic-bezier(.2,.75,.25,1),filter .5s}
+.movie-card:hover .poster img{transform:scale(1.055);filter:saturate(1.12) contrast(1.04)}
+.genre-card{position:relative;overflow:hidden}
+.genre-card:before{
+  content:"";position:absolute;inset:-1px;background:linear-gradient(115deg,transparent 20%,rgba(255,224,165,.10) 48%,transparent 72%);
+  transform:translateX(-120%);transition:transform .65s ease;pointer-events:none
+}
+.genre-card:hover:before{transform:translateX(120%)}
+.primary-btn,.dragon-ball-btn,.support-dropdown>summary{transition:transform .25s ease,box-shadow .3s ease,filter .3s ease}
+.primary-btn:hover,.dragon-ball-btn:hover{transform:translateY(-3px);filter:brightness(1.12);box-shadow:0 12px 32px rgba(191,119,59,.25)}
+.brand-mark{transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .4s}
+.brand:hover .brand-mark{transform:rotate(135deg);box-shadow:0 0 26px #d88c3e88}
+.movie-card:focus-visible,.genre-card:focus-visible,.primary-btn:focus-visible,.dragon-ball-btn:focus-visible{
+  outline:2px solid var(--cyan);outline-offset:4px
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
