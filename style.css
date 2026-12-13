@@ -436,3 +436,14 @@ body::after{
 .series-nav-button:active{transform:scale(.97)}
 .series-watch-screen.is-fullscreen .series-fullscreen-control{z-index:13}
 @media(max-width:680px){.series-nav-controls{bottom:max(20px,env(safe-area-inset-bottom));padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}.series-nav-button{min-height:48px;padding:10px 15px;font-size:13px;gap:7px}}
+
+
+/* Recuperar controles seleccionables del reproductor de series y anime */
+.series-watch-head{position:relative;z-index:2;flex-wrap:wrap}
+.series-player-actions{position:relative;z-index:3;display:flex;gap:8px;flex-wrap:wrap}
+.series-player-actions button{min-height:42px;padding:9px 15px;border:1px solid var(--line);border-radius:9px;background:var(--panel2);color:var(--text);font-weight:700;cursor:pointer;pointer-events:auto;touch-action:manipulation}
+.series-player-actions button:disabled{opacity:.38;cursor:not-allowed}
+.series-episodes{position:relative;z-index:2;pointer-events:auto}
+.series-episode{position:relative;z-index:1;width:100%;min-height:54px;pointer-events:auto;touch-action:manipulation;-webkit-tap-highlight-color:rgba(100,210,235,.22)}
+.series-season-bar{position:relative;z-index:3}
+.series-season-bar select{position:relative;z-index:4;pointer-events:auto;touch-action:manipulation}
