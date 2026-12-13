@@ -420,3 +420,10 @@ body::after{
 .premieres-main strong{color:#ffdb96}
 .premieres-description{font:11px Inter,Arial,sans-serif;color:#e2c9a5}
 .premieres-arrow{position:absolute;right:19px;top:50%;transform:translateY(-50%);font-size:25px;color:#ffdc9d}
+
+
+/* Mayor contraste para el acceso a Estrenos */
+.premieres-filter{border:2px solid #ffd24a;background:linear-gradient(105deg,#684016 0%,#382311 48%,#211408 100%);box-shadow:0 0 0 2px #ffd24a55,0 0 18px #ffca3a66,0 8px 25px #0008,inset 0 1px 0 #fff5}
+.premieres-filter:hover,.premieres-filter.selected{border-color:#fff0a6;box-shadow:0 0 0 3px #ffd24a88,0 0 26px #ffca3a99,0 12px 30px #0009}
+.premieres-main{color:#fff4d5;text-shadow:0 0 10px #ffd24a55}
+.premieres-main strong,.premieres-arrow{color:#ffe16b;text-shadow:0 0 12px #ffca3a99}
