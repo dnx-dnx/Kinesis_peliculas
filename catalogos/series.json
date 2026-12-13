@@ -190,5 +190,140 @@
         ]
       }
     ]
+  },
+  {
+    "id": "marvel-punisher-67178",
+    "tmdbId": 67178,
+    "titulo": "Marvel's The Punisher",
+    "tituloOriginal": "Marvel's The Punisher",
+    "tipo": "Serie",
+    "anio": 2017,
+    "fechaEstreno": "2017-11-17",
+    "generos": [
+      "Acción",
+      "Crimen",
+      "Drama",
+      "Aventura",
+      "Superhéroes"
+    ],
+    "descripcion": "Frank Castle, un exmarine marcado por la pérdida de su familia, emprende una cruzada contra el crimen y descubre una conspiración que va más allá de Nueva York.",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMThiMTJkNzktZGYyMC00NjI1LTk5MDAtODM2OGQzZmQ0MTE5XkEyXkFqcGc%40._V1_.jpg",
+    "proveedor": "CineFlix",
+    "temporadas": [
+      {
+        "numero": 1,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "3AM"
+          },
+          {
+            "numero": 2,
+            "titulo": "Two Dead Men"
+          },
+          {
+            "numero": 3,
+            "titulo": "Kandahar"
+          },
+          {
+            "numero": 4,
+            "titulo": "Resupply"
+          },
+          {
+            "numero": 5,
+            "titulo": "Gunner"
+          },
+          {
+            "numero": 6,
+            "titulo": "The Judas Goat"
+          },
+          {
+            "numero": 7,
+            "titulo": "Crosshairs"
+          },
+          {
+            "numero": 8,
+            "titulo": "Cold Steel"
+          },
+          {
+            "numero": 9,
+            "titulo": "Front Toward Enemy"
+          },
+          {
+            "numero": 10,
+            "titulo": "Virtue of the Vicious"
+          },
+          {
+            "numero": 11,
+            "titulo": "Danger Close"
+          },
+          {
+            "numero": 12,
+            "titulo": "Home"
+          },
+          {
+            "numero": 13,
+            "titulo": "Memento Mori"
+          }
+        ]
+      },
+      {
+        "numero": 2,
+        "episodios": [
+          {
+            "numero": 1,
+            "titulo": "Roadhouse Blues"
+          },
+          {
+            "numero": 2,
+            "titulo": "Fight or Flight"
+          },
+          {
+            "numero": 3,
+            "titulo": "Trouble the Water"
+          },
+          {
+            "numero": 4,
+            "titulo": "Scar Tissue"
+          },
+          {
+            "numero": 5,
+            "titulo": "One-Eyed Jacks"
+          },
+          {
+            "numero": 6,
+            "titulo": "Nakazat"
+          },
+          {
+            "numero": 7,
+            "titulo": "One Bad Day"
+          },
+          {
+            "numero": 8,
+            "titulo": "My Brother's Keeper"
+          },
+          {
+            "numero": 9,
+            "titulo": "Flustercluck"
+          },
+          {
+            "numero": 10,
+            "titulo": "The Dark Hearts of Men"
+          },
+          {
+            "numero": 11,
+            "titulo": "The Abyss"
+          },
+          {
+            "numero": 12,
+            "titulo": "Collision Course"
+          },
+          {
+            "numero": 13,
+            "titulo": "The Whirlwind"
+          }
+        ]
+      }
+    ]
   }
 ]
