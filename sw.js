@@ -11,8 +11,6 @@ const APP_SHELL = [
   "./app.js",
   "./catalogos/catalogo.json",
   "./catalogos/series.json",
-  "./data-meter.js",
-  "./data-meter.css",
   "./icons/kynesis.svg"
 ];
 
@@ -55,7 +53,7 @@ self.addEventListener("fetch", event => {
   }
 
   event.respondWith((async () => {
-    const cached = await caches.match(request);
+    const cached = await caches.match(request, { ignoreSearch: true });
     if (cached) return cached;
     try {
       const response = await fetch(request);
