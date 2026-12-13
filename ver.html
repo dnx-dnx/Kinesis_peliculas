@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#100d0c">
   <meta name="robots" content="index,follow">
   <title>KYNESIS PLAYER</title>
-  <link rel="stylesheet" href="style.css?v=20261212-2">
+  <link rel="stylesheet" href="style.css?v=20261213-moviefix1">
   <style>
     .watch-main{width:min(1120px,calc(100% - 32px));margin:46px auto 80px}
     .watch-back{display:inline-flex;margin-bottom:22px;color:#d9b78b;text-decoration:none;font-weight:700}
@@ -81,7 +81,7 @@
           </div>
         </details></div><p class="watch-meta" id="movieMeta"></p></div></div>
       <div class="watch-screen" id="watchScreen">
-        <div id="kynesis-player"><div class="kup-stage" id="kupStage"><iframe id="kynesis-frame" src="about:blank" title="Reproductor KYNESIS" allow="autoplay; encrypted-media; picture-in-picture; fullscreen; web-share" allowfullscreen webkitallowfullscreen mozallowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><button type="button" id="kupFullscreen" class="kup-fullscreen" aria-label="Ver reproductor en pantalla completa" title="Pantalla completa">⛶ <span>Pantalla completa</span></button></div><div class="kup-status"><span id="playerStatus">Reproductor integrado</span><span>Motor: <strong id="playerEngine">Embed / Preview</strong></span></div><div id="playerError" class="kup-error" hidden></div></div>
+        <div id="kynesis-player"><div class="kup-stage" id="kupStage"><iframe id="kynesis-frame" src="about:blank" title="Reproductor KYNESIS" allow="autoplay; encrypted-media; picture-in-picture; fullscreen; web-share" allowfullscreen webkitallowfullscreen mozallowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="kup-player-controls"><button type="button" id="kupReload" class="kup-fullscreen kup-reload" aria-label="Recargar reproductor" title="Recargar reproductor">↻ <span>Recargar</span></button><button type="button" id="kupFullscreen" class="kup-fullscreen" aria-label="Ver reproductor en pantalla completa" title="Pantalla completa">⛶ <span>Pantalla completa</span></button></div></div><div class="kup-status"><span id="playerStatus">Reproductor integrado</span><span>Motor: <strong id="playerEngine">Embed / Preview</strong></span></div><div id="playerError" class="kup-error" hidden></div></div>
         <div id="externalSourcePanel" hidden style="position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;color:#f5e8da;background:radial-gradient(circle,#302219,#080605)">
           <strong id="externalSourceTitle">Fuente externa</strong>
           <p id="externalSourceText" style="max-width:560px;color:#c9b9aa">Esta fuente no ofrece un reproductor web directo.</p>
@@ -140,7 +140,10 @@
         return value;
       }
 
+      let activeEmbedUrl='';
       const fullscreenButton=document.getElementById('kupFullscreen');
+      const reloadButton=document.getElementById('kupReload');
+      if(reloadButton){reloadButton.addEventListener('click',()=>{if(!activeEmbedUrl)return;const frame=document.getElementById('kynesis-frame');const status=document.getElementById('playerStatus');frame.src='about:blank';requestAnimationFrame(()=>{frame.src=activeEmbedUrl;if(status)status.textContent='Recargando reproductor…';});});}
       const playerStage=document.getElementById('kupStage');
       if(fullscreenButton&&playerStage){
         fullscreenButton.addEventListener('click',async()=>{
@@ -211,6 +214,7 @@
             const engine=document.getElementById('playerEngine');
             const embedUrl=normalizeEmbedUrl(source);
             if(!embedUrl)throw new Error('El enlace de reproducción no es válido.');
+            activeEmbedUrl=embedUrl;
             frame.src=embedUrl;
             const host=new URL(embedUrl).hostname.toLowerCase();
             if(host.includes('youtube')||host==='youtu.be'){
