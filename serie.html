@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d0c"><title>Serie | KYNESIS</title>
+<link rel="stylesheet" href="style.css?v=20261213-series1">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><nav class="main-nav"><a href="./#inicio">Inicio</a><a href="./#catalogo">Catálogo</a><a class="active" href="./#catalogo">Series</a><a href="en-vivo.html">En vivo</a></nav></header>
+<main class="series-main">
+<a class="series-back" href="./#catalogo">← Volver al catálogo</a>
+<section id="seriesLoading" class="series-empty">Cargando ficha de la serie…</section>
+<section id="seriesContent" hidden>
+<div class="series-detail">
+<img id="seriesPoster" class="series-poster" alt="Póster de la serie">
+<div class="series-info"><p class="eyebrow">KYNESIS SERIES</p><h1 id="seriesTitle"></h1><div class="series-meta" id="seriesMeta"></div><p class="series-description" id="seriesDescription"></p><div class="series-season-bar"><label for="seasonSelect">Temporada</label><select id="seasonSelect"></select></div><p class="series-meta" id="seasonCount"></p></div>
+</div>
+<section class="series-watch" aria-label="Reproductor de episodios">
+<div class="series-watch-head"><div><p class="eyebrow">KYNESIS PLAYER</p><h2 id="episodeTitle">Selecciona un episodio</h2></div><div class="series-player-actions"><button id="previousEpisode" type="button">Anterior</button><button id="nextEpisode" type="button">Siguiente</button></div></div>
+<div class="series-watch-screen"><iframe id="seriesFrame" src="about:blank" title="Reproductor de episodios KYNESIS" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen webkitallowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+</section>
+<h2 style="margin:28px 0 8px">Episodios</h2><p class="series-meta">Selecciona el capítulo que deseas reproducir.</p>
+<div id="episodeList" class="series-episodes"></div>
+</section>
+<section id="seriesError" class="series-empty" hidden>No se encontró esta serie en el catálogo.</section>
+</main>
+<footer><a class="brand footer-brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><p>Tu entretenimiento. Tu universo.</p><small>© <span id="year"></span> KYNESIS.</small></footer>
+<script>
+(()=>{
+ const params=new URLSearchParams(location.search),id=params.get("id");
+ const loading=document.getElementById("seriesLoading"),content=document.getElementById("seriesContent"),error=document.getElementById("seriesError");
+ const select=document.getElementById("seasonSelect"),list=document.getElementById("episodeList"),frame=document.getElementById("seriesFrame");
+ let show=null,currentSeason=0,currentEpisode=0,seasonEpisodes=[];
+ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ function fail(){loading.hidden=true;error.hidden=false;}
+ function seasons(){return Array.isArray(show.temporadas)?show.temporadas:[];}
+ function currentSeasonData(){return seasons().find(s=>Number(s.numero)===currentSeason)||seasons()[0];}
+ function renderSeason(){
+  const season=currentSeasonData();if(!season)return;
+  currentSeason=Number(season.numero);seasonEpisodes=Array.isArray(season.episodios)?season.episodios:[];
+  select.value=String(currentSeason);
+  document.getElementById("seasonCount").textContent=seasonEpisodes.length+" episodios registrados";
+  list.innerHTML=seasonEpisodes.map((ep,i)=>'<button class="series-episode'+(Number(ep.numero)===currentEpisode?" active":"")+'" data-episode="'+Number(ep.numero)+'"><span class="series-episode-number">'+String(ep.numero).padStart(2,"0")+'</span><span><strong>'+esc(ep.titulo||("Episodio "+ep.numero))+'</strong><small>Temporada '+currentSeason+' · Episodio '+ep.numero+'</small></span></button>').join("");
+  if(!seasonEpisodes.length)list.innerHTML='<div class="series-empty">Esta temporada todavía no tiene episodios registrados.</div>';
+ }
+ function playEpisode(number){
+  const ep=seasonEpisodes.find(x=>Number(x.numero)===Number(number));if(!ep)return;
+  currentEpisode=Number(ep.numero);
+  const base="https://cineflix.click/embed/tv/"+encodeURIComponent(show.tmdbId)+"/"+currentSeason+"/"+currentEpisode;
+  const qs=new URLSearchParams({lang:"es",audio:"es-419",episodes:"0",autonext:"0"});
+  frame.src=base+"?"+qs.toString();
+  document.getElementById("episodeTitle").textContent="T"+String(currentSeason).padStart(2,"0")+" · E"+String(currentEpisode).padStart(2,"0")+" — "+(ep.titulo||"Episodio "+currentEpisode);
+  renderSeason();
+  history.replaceState(null,"",location.pathname+"?id="+encodeURIComponent(show.id)+"&s="+currentSeason+"&e="+currentEpisode);
+ }
+ function move(delta){const idx=seasonEpisodes.findIndex(x=>Number(x.numero)===currentEpisode);const next=seasonEpisodes[idx+delta];if(next)playEpisode(next.numero);}
+ list.addEventListener("click",e=>{const b=e.target.closest("[data-episode]");if(b)playEpisode(Number(b.dataset.episode));});
+ select.addEventListener("change",()=>{currentSeason=Number(select.value);currentEpisode=0;renderSeason();if(seasonEpisodes[0])playEpisode(seasonEpisodes[0].numero);});
+ document.getElementById("previousEpisode").addEventListener("click",()=>move(-1));
+ document.getElementById("nextEpisode").addEventListener("click",()=>move(1));
+ window.addEventListener("message",e=>{if(e.origin!=="https://cineflix.click")return;const m=e.data;if(m?.source!=="cineflix-embed"||m.event!=="episodechange")return;const s=Number(m.media?.season),ep=Number(m.media?.episode);if(s&&ep&&s===currentSeason){currentEpisode=ep;renderSeason();}});
+ document.getElementById("year").textContent=new Date().getFullYear();
+ fetch("catalogos/series.json?nocache="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(data=>{
+  show=Array.isArray(data)?data.find(x=>String(x.id)===String(id)):null;if(!show||!show.tmdbId)throw Error("Serie no encontrada");
+  document.title=show.titulo+" | KYNESIS";
+  document.getElementById("seriesTitle").textContent=show.titulo;
+  document.getElementById("seriesMeta").textContent=[show.anio,show.generos?.join(" · "),seasons().length+" temporadas"].filter(Boolean).join(" | ");
+  document.getElementById("seriesDescription").textContent=show.descripcion||"Explora las temporadas y episodios disponibles en KYNESIS.";
+  document.getElementById("seriesPoster").src=show.poster||"";
+  select.innerHTML=seasons().map(s=>'<option value="'+Number(s.numero)+'">Temporada '+Number(s.numero)+'</option>').join("");
+  if(!seasons().length)throw Error("Sin temporadas");
+  currentSeason=Number(new URLSearchParams(location.search).get("s"))||Number(seasons()[0].numero);
+  renderSeason();
+  const requested=Number(new URLSearchParams(location.search).get("e"));
+  const initial=seasonEpisodes.find(x=>Number(x.numero)===requested)||seasonEpisodes[0];
+  loading.hidden=true;content.hidden=false;
+  if(initial)playEpisode(initial.numero);
+ }).catch(err=>{console.warn("KYNESIS series:",err);fail();});
+})();
+</script>
+</body></html>
