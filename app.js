@@ -1,5 +1,5 @@
 const GENRES = [
-  ["Acción","✦"],["Aventura","➤"],["Drama","◈"],["Comedia","☺"],["Romance","♡"],["Suspenso","⌁"],
+  ["Acción","✦"],["Aventura","➤"],["Drama","◈"],["Series","▣"],["Comedia","☺"],["Romance","♡"],["Suspenso","⌁"],
   ["Terror","☠"],["Ciencia ficción","✧"],["Fantasía","♢"],["Misterio","⌕"],["Crimen","▣"],["Thriller","⚡"],
   ["Animación","✿"],["Anime","ア"],["Documental","▤"],["Musical","♫"],["Familiar","⌂"],["Infantil","☆"],
   ["Superhéroes","✪"],["Artes marciales","拳"],["Guerra","⚔"],["Histórico","⌛"],["Western","♜"],["Deportes","◎"],
@@ -10,7 +10,7 @@ let catalog = [];
 let activeType = "Todos";
 let activeGenre = "Todos";
 const MAX_CATALOG_ITEMS = 50;
-const FEATURED_GENRES = ["Romance", "Acción", "Ciencia ficción", "Drama"];
+const FEATURED_GENRES = ["Romance", "Acción", "Ciencia ficción", "Series"];
 
 const genreGrid = document.getElementById("genreGrid");
 const movieGrid = document.getElementById("movieGrid");
@@ -34,7 +34,7 @@ function updateFilterUI(){
   }
   const title = document.getElementById("catalogTitle");
   if(activeGenre !== "Todos") title.textContent = activeGenre === "Romance" ? "Románticas" : activeGenre;
-  else title.textContent = activeType === "Todos" ? "50 películas" : activeType === "Película" ? "Películas" : activeType === "Serie" ? "Series" : "Anime";
+  else title.textContent = activeGenre === "Series" || activeType === "Serie" ? "Series" : activeType === "Todos" ? "50 películas" : activeType === "Película" ? "Películas" : "Anime";
 }
 function renderGenres(){
   const featured = GENRES.filter(([name]) => FEATURED_GENRES.includes(name));
@@ -49,14 +49,14 @@ function renderGenres(){
   genreGrid.addEventListener("click", e => {
     const btn=e.target.closest("[data-genre]"); if(!btn)return;
     activeGenre=btn.dataset.genre;
-    activeType="Todos";
+    activeType=activeGenre==="Series" ? "Serie" : "Todos";
     updateFilterUI();
     document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});
     renderCatalog();
   });
   moreSelect.addEventListener("change", () => {
     activeGenre=moreSelect.value;
-    activeType="Todos";
+    activeType=activeGenre==="Series" ? "Serie" : "Todos";
     updateFilterUI();
     document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});
     renderCatalog();
@@ -71,7 +71,7 @@ function renderCatalog(){
   const q=searchInput.value.trim().toLowerCase();
   const filtered=catalog.slice(0,MAX_CATALOG_ITEMS).filter(item=>{
     const typeOk=activeType==="Todos" || item.tipo===activeType;
-    const genreOk=activeGenre==="Todos" || (item.generos||[]).includes(activeGenre);
+    const genreOk=activeGenre==="Todos" || (activeGenre==="Series" ? item.tipo==="Serie" : (item.generos||[]).includes(activeGenre));
     const textOk=!q || `${item.titulo} ${(item.generos||[]).join(" ")} ${item.descripcion||""}`.toLowerCase().includes(q);
     return typeOk && genreOk && textOk;
   });
