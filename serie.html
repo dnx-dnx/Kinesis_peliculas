@@ -17,7 +17,14 @@
 </div>
 <section class="series-watch" aria-label="Reproductor de episodios">
 <div class="series-watch-head"><div><p class="eyebrow">KYNESIS PLAYER</p><h2 id="episodeTitle">Selecciona un episodio</h2></div><div class="series-player-actions"><button id="previousEpisode" type="button">Anterior</button><button id="nextEpisode" type="button">Siguiente</button></div></div>
-<div class="series-watch-screen"><iframe id="seriesFrame" src="about:blank" title="Reproductor de episodios KYNESIS" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen webkitallowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<div class="series-watch-screen" id="seriesWatchScreen">
+<iframe id="seriesFrame" src="about:blank" title="Reproductor de episodios KYNESIS" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen webkitallowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<div class="series-screen-controls" aria-label="Controles de episodios">
+<button id="screenPreviousEpisode" class="series-screen-control series-screen-previous" type="button" aria-label="Capítulo anterior" title="Capítulo anterior"><span aria-hidden="true">⏮</span><small>Anterior</small></button>
+<button id="screenNextEpisode" class="series-screen-control series-screen-next" type="button" aria-label="Capítulo siguiente" title="Capítulo siguiente"><small>Siguiente</small><span aria-hidden="true">⏭</span></button>
+</div>
+<button id="seriesFullscreen" class="series-fullscreen-control" type="button" aria-label="Pantalla completa" title="Pantalla completa">⛶</button>
+</div>
 </section>
 <h2 style="margin:28px 0 8px">Episodios</h2><p class="series-meta">Selecciona el capítulo que deseas reproducir.</p>
 <div id="episodeList" class="series-episodes"></div>
@@ -29,7 +36,7 @@
 (()=>{
  const params=new URLSearchParams(location.search),id=params.get("id");
  const loading=document.getElementById("seriesLoading"),content=document.getElementById("seriesContent"),error=document.getElementById("seriesError");
- const select=document.getElementById("seasonSelect"),list=document.getElementById("episodeList"),frame=document.getElementById("seriesFrame");
+ const select=document.getElementById("seasonSelect"),list=document.getElementById("episodeList"),frame=document.getElementById("seriesFrame"),screen=document.getElementById("seriesWatchScreen");
  let show=null,currentSeason=0,currentEpisode=0,seasonEpisodes=[];
  const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  function fail(){loading.hidden=true;error.hidden=false;}
@@ -58,6 +65,17 @@
  select.addEventListener("change",()=>{currentSeason=Number(select.value);currentEpisode=0;renderSeason();if(seasonEpisodes[0])playEpisode(seasonEpisodes[0].numero);});
  document.getElementById("previousEpisode").addEventListener("click",()=>move(-1));
  document.getElementById("nextEpisode").addEventListener("click",()=>move(1));
+ document.getElementById("screenPreviousEpisode").addEventListener("click",()=>move(-1));
+ document.getElementById("screenNextEpisode").addEventListener("click",()=>move(1));
+ document.getElementById("seriesFullscreen").addEventListener("click",async()=>{
+  try{
+   if(document.fullscreenElement){await document.exitFullscreen();return;}
+   if(screen.requestFullscreen)await screen.requestFullscreen();
+   else if(screen.webkitRequestFullscreen)screen.webkitRequestFullscreen();
+  }catch(err){console.warn("KYNESIS fullscreen:",err);}
+ });
+ document.addEventListener("fullscreenchange",()=>screen.classList.toggle("is-fullscreen",document.fullscreenElement===screen));
+
  window.addEventListener("message",e=>{if(e.origin!=="https://cineflix.click")return;const m=e.data;if(m?.source!=="cineflix-embed"||m.event!=="episodechange")return;const s=Number(m.media?.season),ep=Number(m.media?.episode);if(s&&ep&&s===currentSeason){currentEpisode=ep;renderSeason();}});
  document.getElementById("year").textContent=new Date().getFullYear();
  fetch("catalogos/series.json?nocache="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(data=>{
