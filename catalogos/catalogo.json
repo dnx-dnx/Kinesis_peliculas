@@ -489,5 +489,24 @@
     "embedUrl": "https://cineflix.click/embed/movie/24428?lang=es&audio=es-419",
     "poster": "https://image.tmdb.org/t/p/w500/cezWGskPY5x7GaglTTRN4Fugfb8.jpg",
     "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
+    "id": "capitana-marvel-299537",
+    "titulo": "Capitana Marvel",
+    "tituloOriginal": "Captain Marvel",
+    "tipo": "Película",
+    "anio": 2019,
+    "fechaEstreno": "2019-03-08",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción",
+      "Superhéroes"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/299537?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/299537?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   }
 ]
