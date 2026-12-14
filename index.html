@@ -12,6 +12,9 @@
 .main-nav{align-items:center}.nav-dropdown{position:relative;color:var(--muted);font-size:13px}.nav-dropdown summary{list-style:none;cursor:pointer;white-space:nowrap;display:flex;align-items:center;gap:7px;padding:10px 0}.nav-dropdown summary::-webkit-details-marker{display:none}.nav-dropdown[open] summary,.nav-dropdown summary:hover{color:var(--cyan)}.nav-dropdown summary span{font-size:17px;transition:transform .2s}.nav-dropdown[open] summary span{transform:rotate(180deg)}.nav-dropdown-menu{position:absolute;top:calc(100% + 10px);left:0;z-index:30;min-width:175px;padding:7px;border:1px solid var(--line);border-radius:11px;background:rgba(18,13,10,.96);backdrop-filter:blur(18px);box-shadow:0 14px 34px #0009;display:grid;gap:3px}.nav-dropdown-menu a{padding:10px 12px;border-radius:7px;color:var(--muted);white-space:nowrap}.nav-dropdown-menu a:hover{background:#ffffff10;color:var(--cyan)}@media(max-width:760px){.main-nav{gap:clamp(12px,3vw,22px);overflow:visible}.nav-dropdown-menu{position:fixed;top:auto;margin-top:2px}}
 </style>
 <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/kynesis.svg" type="image/svg+xml"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="KYNESIS">
+<!-- KYNESIS TEMPORARY MOTION FREEZE: toggle/remove this block to restore UI animations -->
+<script>window.__KYNESIS_DISABLE_MOTION__=true;document.documentElement.classList.add("kynesis-motion-paused");</script>
+<style id="kynesis-motion-freeze">html.kynesis-motion-paused *,html.kynesis-motion-paused *::before,html.kynesis-motion-paused *::after{animation-play-state:paused!important;transition-property:none!important;scroll-behavior:auto!important;caret-color:transparent!important}html.kynesis-motion-paused{scroll-behavior:auto!important}</style>
 </head>
 <body>
   <header class="topbar">
@@ -177,7 +180,7 @@
 
   <script type="module">
     (async()=>{
-      if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+      if(window.__KYNESIS_DISABLE_MOTION__||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
       try{
         const {animate,stagger}=await import('https://cdn.jsdelivr.net/npm/animejs@4.5.0/+esm');
         const $=(selector,root=document)=>Array.from(root.querySelectorAll(selector));
@@ -273,7 +276,7 @@
     (function(){
       const hero=document.querySelector('.hero');
       const artifacts=hero&&hero.querySelector('.hero-artifacts');
-      if(!hero||!artifacts||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+      if(!hero||!artifacts||window.__KYNESIS_DISABLE_MOTION__||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
       let frame=0;
       let target={y:0,scale:1,rotate:0,orbital:0,copy:0};
       let current={...target};
