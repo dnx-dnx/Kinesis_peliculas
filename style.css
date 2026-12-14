@@ -460,3 +460,15 @@ body::after{
 .kup-stage:fullscreen,.kup-stage:-webkit-full-screen{height:100vh;aspect-ratio:auto}
 .kup-stage:fullscreen iframe,.kup-stage:-webkit-full-screen iframe{height:100vh;min-height:100vh}
 @media(max-width:600px){.kup-player-controls{top:8px;right:8px;gap:6px}.kup-fullscreen{padding:8px 9px}}
+
+
+/* KYNESIS TEMPORARY MOTION FREEZE — remove this block to restore animations */
+html.kynesis-motion-paused *,
+html.kynesis-motion-paused *::before,
+html.kynesis-motion-paused *::after{
+  animation-play-state:paused!important;
+  transition-property:none!important;
+  scroll-behavior:auto!important;
+  caret-color:transparent!important;
+}
+html.kynesis-motion-paused{scroll-behavior:auto!important}
