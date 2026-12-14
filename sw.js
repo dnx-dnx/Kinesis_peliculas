@@ -1,16 +1,9 @@
-const CACHE_NAME = "kynesis-shell-v2";
+const CACHE_NAME = "kynesis-shell-v3";
 const APP_SHELL = [
-  "./",
-  "./index.html",
-  "./radio.html",
-  "./en-vivo.html",
-  "./listas.html",
-  "./ver.html",
-  "./serie.html",
-  "./style.css",
-  "./app.js",
-  "./catalogos/catalogo.json",
-  "./catalogos/series.json",
+  "./", "./index.html", "./radio.html", "./en-vivo.html",
+  "./listas.html", "./ver.html", "./serie.html",
+  "./style.css", "./app.js",
+  "./catalogos/catalogo.json", "./catalogos/series.json",
   "./icons/kynesis.svg"
 ];
 
@@ -25,7 +18,7 @@ self.addEventListener("install", event => {
 self.addEventListener("activate", event => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key)));
+    await Promise.all(keys.filter(key => key.startsWith("kynesis-shell-") && key !== CACHE_NAME).map(key => caches.delete(key)));
     await self.clients.claim();
   })());
 });
@@ -37,7 +30,10 @@ self.addEventListener("fetch", event => {
   if (url.origin !== self.location.origin) return;
 
   const path = url.pathname;
-  const isLiveData = /\\/(?:app\\.js|catalogos\\/(?:catalogo|series)\\.json)$/.test(path);
+  const isLiveData =
+    path.endsWith("/app.js") ||
+    path.endsWith("/catalogos/catalogo.json") ||
+    path.endsWith("/catalogos/series.json");
 
   if (request.mode === "navigate") {
     event.respondWith((async () => {
@@ -77,7 +73,9 @@ self.addEventListener("fetch", event => {
     if (cached) return cached;
     try {
       const response = await fetch(request);
-      if (response && response.ok && /\\.(css|js|json|svg|png|webp|jpg|jpeg|woff2?)$/i.test(url.pathname)) {
+      const cacheable = [".css",".js",".json",".svg",".png",".webp",".jpg",".jpeg",".woff",".woff2"]
+        .some(ext => url.pathname.toLowerCase().endsWith(ext));
+      if (response && response.ok && cacheable) {
         const cache = await caches.open(CACHE_NAME);
         await cache.put(request, response.clone());
       }
