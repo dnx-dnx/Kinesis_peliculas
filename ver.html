@@ -57,6 +57,9 @@
     @media(max-width:600px){.kup-player-controls{top:8px;right:8px;gap:6px}}
   </style>
 <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/kynesis.svg" type="image/svg+xml"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="KYNESIS">
+<!-- KYNESIS TEMPORARY MOTION FREEZE: toggle/remove this block to restore UI animations -->
+<script>window.__KYNESIS_DISABLE_MOTION__=true;document.documentElement.classList.add("kynesis-motion-paused");</script>
+<style id="kynesis-motion-freeze">html.kynesis-motion-paused *,html.kynesis-motion-paused *::before,html.kynesis-motion-paused *::after{animation-play-state:paused!important;transition-property:none!important;scroll-behavior:auto!important;caret-color:transparent!important}html.kynesis-motion-paused{scroll-behavior:auto!important}</style>
 </head>
 <body>
   <header class="topbar"><a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><nav class="main-nav"><a href="./#inicio">Inicio</a><a href="./#catalogo">Catálogo</a><a href="en-vivo.html">En vivo</a></nav></header>
