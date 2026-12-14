@@ -1,4 +1,4 @@
-const CACHE_NAME = "kynesis-shell-v1";
+const CACHE_NAME = "kynesis-shell-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -36,17 +36,37 @@ self.addEventListener("fetch", event => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
+  const path = url.pathname;
+  const isLiveData = /\\/(?:app\\.js|catalogos\\/(?:catalogo|series)\\.json)$/.test(path);
+
   if (request.mode === "navigate") {
     event.respondWith((async () => {
       try {
-        const response = await fetch(request);
+        const response = await fetch(request, { cache: "no-store" });
         if (response && response.ok) {
           const cache = await caches.open(CACHE_NAME);
-          cache.put(request, response.clone());
+          await cache.put(request, response.clone());
         }
         return response;
       } catch {
-        return (await caches.match(request)) || (await caches.match("./index.html"));
+        return (await caches.match(request, { ignoreSearch: true })) ||
+               (await caches.match("./index.html"));
+      }
+    })());
+    return;
+  }
+
+  if (isLiveData) {
+    event.respondWith((async () => {
+      try {
+        const response = await fetch(request, { cache: "no-store" });
+        if (response && response.ok) {
+          const cache = await caches.open(CACHE_NAME);
+          await cache.put(request, response.clone());
+        }
+        return response;
+      } catch {
+        return (await caches.match(request, { ignoreSearch: true })) || Response.error();
       }
     })());
     return;
@@ -57,13 +77,13 @@ self.addEventListener("fetch", event => {
     if (cached) return cached;
     try {
       const response = await fetch(request);
-      if (response && response.ok && url.pathname.match(/\.(css|js|json|svg|png|webp|jpg|jpeg|woff2?)$/i)) {
+      if (response && response.ok && /\\.(css|js|json|svg|png|webp|jpg|jpeg|woff2?)$/i.test(url.pathname)) {
         const cache = await caches.open(CACHE_NAME);
-        cache.put(request, response.clone());
+        await cache.put(request, response.clone());
       }
       return response;
     } catch {
-      return cached || Response.error();
+      return Response.error();
     }
   })());
 });
