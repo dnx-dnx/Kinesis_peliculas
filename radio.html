@@ -122,6 +122,33 @@
  const recordButton=document.getElementById('recordRadio'),recordStatus=document.getElementById('recordStatus');
  let recorder=null,recordedChunks=[],recordingStartedAt=0,recordingTimer=null;
  let stations=[],current=-1,activeSource='';
+ let reconnectTimer=null,watchdogTimer=null,retryCount=0,lastObservedTime=0,lastProgressAt=Date.now(),userPaused=false,playbackToken=0;
+ const MAX_RETRIES=5, STALL_LIMIT=28000;
+ function setRadioStatus(message,state='info'){status.textContent=message;status.dataset.state=state;}
+ function clearReconnect(){if(reconnectTimer){clearTimeout(reconnectTimer);reconnectTimer=null;}}
+ function markLive(){lastObservedTime=audio.currentTime||0;lastProgressAt=Date.now();setRadioStatus('AL AIRE · '+(stations[current]?.group||'Radio online'),'live');syncControls();}
+ function scheduleReconnect(){
+  if(userPaused||current<0||!stations[current]||audio.paused||reconnectTimer)return;
+  if(retryCount>=MAX_RETRIES){setRadioStatus('Se perdió la señal. No fue posible recuperarla después de '+MAX_RETRIES+' intentos. Pulsa Reproducir para volver a intentar.','error');return;}
+  const attempt=++retryCount,delay=Math.min(12000,1800*Math.pow(1.7,attempt-1));
+  setRadioStatus('Señal interrumpida. Reconectando ('+attempt+'/'+MAX_RETRIES+')…','reconnecting');
+  reconnectTimer=setTimeout(async()=>{
+   reconnectTimer=null;if(userPaused||current<0||!stations[current])return;
+   const token=playbackToken,station=stations[current];
+   try{audio.pause();audio.src=station.url;audio.load();await audio.play();if(token===playbackToken)setRadioStatus('Conexión restablecida; verificando audio…','connecting');}
+   catch(error){if(token===playbackToken&&!userPaused)scheduleReconnect();}
+  },delay);
+ }
+ function startPlaybackWatchdog(){
+  if(watchdogTimer)clearInterval(watchdogTimer);
+  lastObservedTime=audio.currentTime||0;lastProgressAt=Date.now();
+  watchdogTimer=setInterval(()=>{
+   if(userPaused||audio.paused||current<0)return;
+   const now=audio.currentTime||0;
+   if(Math.abs(now-lastObservedTime)>0.08){lastObservedTime=now;lastProgressAt=Date.now();return;}
+   if(audio.readyState<2||Date.now()-lastProgressAt>STALL_LIMIT)scheduleReconnect();
+  },10000);
+ }
  function recordingLabel(){
   const seconds=Math.max(0,Math.floor((Date.now()-recordingStartedAt)/1000));
   return 'Grabando · '+String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0');
@@ -197,23 +224,32 @@
   catch(error){status.textContent='No se pudo leer la lista desde el navegador (posible bloqueo CORS o fuente temporalmente inaccesible). Abre la lista original para comprobarla.';list.replaceChildren();const link=document.createElement('a');link.href=source.url;link.target='_blank';link.rel='noopener';link.textContent='Abrir lista M3U original';link.style.color='#e4b978';list.append(link);document.getElementById('stationCount').textContent='Lista no disponible';}
  }
  async function playStation(index){
-  const station=stations[index];if(!station)return;current=index;audio.pause();audio.src=station.url;nowTitle.textContent=station.name||'Emisora';nowSubtitle.textContent=SOURCES[activeSource]?.name||'KYNESIS Radio';renderStations();syncControls();status.textContent='Conectando con la emisora…';
-  try{await audio.play();playPause.textContent='Ⅱ Pausar';status.textContent='Reproduciendo · '+(station.group||'Radio online');}
-  catch(error){status.textContent='No se pudo iniciar la señal. Comprueba la conexión o prueba otra emisora.';playPause.textContent='▶ Reproducir';}
+  const station=stations[index];if(!station)return;
+  playbackToken++;clearReconnect();retryCount=0;userPaused=false;current=index;
+  audio.pause();audio.src=station.url;audio.load();
+  nowTitle.textContent=station.name||'Emisora';nowSubtitle.textContent=SOURCES[activeSource]?.name||'KYNESIS Radio';
+  renderStations();syncControls();setRadioStatus('Conectando con la emisora…','connecting');startPlaybackWatchdog();
+  try{await audio.play();setRadioStatus('Conexión iniciada; esperando confirmación de audio…','connecting');}
+  catch(error){setRadioStatus('No se pudo iniciar la señal. Comprueba la conexión o prueba otra emisora.','error');syncControls();}
  }
  recordButton.addEventListener('click',()=>{if(recorder&&recorder.state==='recording')finishRecording();else startRecording();});
  playPause.addEventListener('click',async()=>{
   if(current<0||!stations[current])return;
-  if(audio.paused){
-   try{await audio.play();status.textContent='Reproduciendo · '+(stations[current].group||'Radio online');}
-   catch(error){status.textContent='No se pudo reanudar la emisora. Comprueba la conexión.';}
-  }else{audio.pause();status.textContent='Reproducción pausada.';}
+  if(audio.paused){userPaused=false;retryCount=0;clearReconnect();try{await audio.play();setRadioStatus('Conectando con la emisora…','connecting');}catch(error){setRadioStatus('No se pudo reanudar la emisora. Comprueba la conexión.','error');}}
+  else{userPaused=true;clearReconnect();audio.pause();setRadioStatus('Reproducción pausada.','paused');}
   syncControls();
  });
- document.getElementById('stopRadio').addEventListener('click',()=>{if(recorder&&recorder.state==='recording'){recordStatus.textContent='Finaliza la grabación antes de detener la emisora para descargarla.';return;}audio.pause();audio.removeAttribute('src');audio.load();current=-1;syncControls();status.textContent='Reproducción detenida.';});
+ document.getElementById('stopRadio').addEventListener('click',()=>{if(recorder&&recorder.state==='recording'){recordStatus.textContent='Finaliza la grabación antes de detener la emisora para descargarla.';return;}userPaused=true;playbackToken++;clearReconnect();if(watchdogTimer){clearInterval(watchdogTimer);watchdogTimer=null;}audio.pause();audio.removeAttribute('src');audio.load();current=-1;retryCount=0;syncControls();setRadioStatus('Reproducción detenida.','paused');});
  nextButton.addEventListener('click',()=>{if(stations.length>1&&current>=0)playStation((current+1)%stations.length);});
  prevButton.addEventListener('click',()=>{if(stations.length>1&&current>=0)playStation((current-1+stations.length)%stations.length);});
- audio.addEventListener('play',syncControls);audio.addEventListener('pause',syncControls);audio.addEventListener('ended',()=>{if(stations.length>1&&current>=0)playStation((current+1)%stations.length);});audio.addEventListener('waiting',()=>status.textContent='Cargando audio…');audio.addEventListener('error',()=>{status.textContent='Error de reproducción: el formato o la señal puede no ser compatible con este navegador.';syncControls();});
+ audio.addEventListener('play',syncControls);
+ audio.addEventListener('playing',()=>{clearReconnect();retryCount=0;markLive();});
+ audio.addEventListener('timeupdate',()=>{const t=audio.currentTime||0;if(Math.abs(t-lastObservedTime)>0.08){lastObservedTime=t;lastProgressAt=Date.now();}});
+ audio.addEventListener('pause',syncControls);
+ audio.addEventListener('waiting',()=>{if(!userPaused&&current>=0){setRadioStatus('Buffering: esperando datos de la emisora…','reconnecting');scheduleReconnect();}syncControls();});
+ audio.addEventListener('stalled',()=>{if(!userPaused&&current>=0)scheduleReconnect();syncControls();});
+ audio.addEventListener('ended',()=>{if(!userPaused&&stations.length>1&&current>=0)playStation((current+1)%stations.length);else if(!userPaused&&current>=0)scheduleReconnect();});
+ audio.addEventListener('error',()=>{if(!userPaused&&current>=0){setRadioStatus('Error de señal. Intentando recuperar la transmisión…','reconnecting');scheduleReconnect();}else setRadioStatus('Error de reproducción: la señal no está disponible.','error');syncControls();});
  const volume=document.getElementById('volume'),volumeValue=document.getElementById('volumeValue');audio.volume=.8;volume.addEventListener('input',()=>{audio.volume=Number(volume.value);volumeValue.textContent=Math.round(audio.volume*100)+'%';});
  document.querySelectorAll('[data-source]').forEach(b=>b.addEventListener('click',()=>loadSource(b.dataset.source)));
  syncControls();loadSource('hits');
@@ -227,11 +263,11 @@
  const state=document.getElementById('visualizerState');
  if(!audio||!player||!state)return;
  const sync=()=>{
-  const playing=!audio.paused&&!audio.ended&&!audio.error;
+  const playing=!audio.paused&&!audio.ended&&!audio.error&&audio.readyState>=3;
   player.classList.toggle('is-playing',playing);
-  state.textContent=playing?'SEÑAL EN VIVO':'EN ESPERA';
+  state.textContent=playing?'SEÑAL EN VIVO':(!audio.paused?'RECONECTANDO':'EN ESPERA');
  };
- ['play','playing','pause','waiting','stalled','ended','emptied','error'].forEach(event=>audio.addEventListener(event,sync));
+ ['play','playing','pause','waiting','stalled','ended','emptied','error','canplay','canplaythrough','timeupdate'].forEach(event=>audio.addEventListener(event,sync));
  sync();
 })();
 </script>
