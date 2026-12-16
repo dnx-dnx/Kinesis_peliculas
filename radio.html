@@ -122,22 +122,32 @@
  const recordButton=document.getElementById('recordRadio'),recordStatus=document.getElementById('recordStatus');
  let recorder=null,recordedChunks=[],recordingStartedAt=0,recordingTimer=null;
  let stations=[],current=-1,activeSource='';
- let reconnectTimer=null,watchdogTimer=null,pauseRecoveryTimer=null,retryCount=0,lastObservedTime=0,lastProgressAt=Date.now(),userPaused=false,playbackToken=0;
- const STALL_LIMIT=35000, MAX_RETRY_DELAY=30000;
+ let reconnectTimer=null,watchdogTimer=null,pauseRecoveryTimer=null,stableTimer=null,retryCount=0,lastObservedTime=0,lastProgressAt=Date.now(),userPaused=false,playbackToken=0,stallReported=false;
+ const STALL_LIMIT=35000, MAX_RETRY_DELAY=30000, WATCHDOG_INTERVAL=5000;
  function setRadioStatus(message,state='info'){status.textContent=message;status.dataset.state=state;}
- function clearReconnect(){if(reconnectTimer){clearTimeout(reconnectTimer);reconnectTimer=null;}if(pauseRecoveryTimer){clearTimeout(pauseRecoveryTimer);pauseRecoveryTimer=null;}}
- function markLive(){lastObservedTime=audio.currentTime||0;lastProgressAt=Date.now();setRadioStatus('AL AIRE · '+(stations[current]?.group||'Radio online'),'live');syncControls();}
+ function clearReconnect(){
+  if(reconnectTimer){clearTimeout(reconnectTimer);reconnectTimer=null;}
+  if(pauseRecoveryTimer){clearTimeout(pauseRecoveryTimer);pauseRecoveryTimer=null;}
+  if(stableTimer){clearTimeout(stableTimer);stableTimer=null;}
+ }
+ function markLive(){
+  lastObservedTime=audio.currentTime||0;lastProgressAt=Date.now();stallReported=false;
+  setRadioStatus('AL AIRE · '+(stations[current]?.group||'Radio online'),'live');syncControls();
+  if(stableTimer)clearTimeout(stableTimer);
+  stableTimer=setTimeout(()=>{if(!userPaused&&!audio.paused&&current>=0)retryCount=0;},15000);
+ }
  function scheduleReconnect(){
   if(userPaused||current<0||!stations[current]||reconnectTimer)return;
   const attempt=++retryCount,delay=Math.min(MAX_RETRY_DELAY,1800*Math.pow(1.65,Math.min(attempt-1,8)));
-  setRadioStatus('Señal inestable. Reconexión automática '+attempt+' · siguiente intento en '+Math.ceil(delay/1000)+' s','reconnecting');
+  stallReported=true;
+  setRadioStatus('SEÑAL INTERRUMPIDA · reconexión '+attempt+' en '+Math.ceil(delay/1000)+' s','reconnecting');
   reconnectTimer=setTimeout(async()=>{
    reconnectTimer=null;if(userPaused||current<0||!stations[current])return;
    const token=playbackToken,station=stations[current];
    try{
     audio.pause();audio.src=station.url;audio.load();
     await audio.play();
-    if(token===playbackToken)setRadioStatus('Reconectando… verificando llegada de audio.','connecting');
+    if(token===playbackToken&&!userPaused)setRadioStatus('Reconectando… esperando audio real.','connecting');
    }catch(error){
     if(token===playbackToken&&!userPaused)scheduleReconnect();
    }
@@ -145,14 +155,20 @@
  }
  function startPlaybackWatchdog(){
   if(watchdogTimer)clearInterval(watchdogTimer);
-  lastObservedTime=audio.currentTime||0;lastProgressAt=Date.now();
+  lastObservedTime=audio.currentTime||0;lastProgressAt=Date.now();stallReported=false;
   watchdogTimer=setInterval(()=>{
    if(userPaused||current<0)return;
    if(audio.paused){scheduleReconnect();return;}
    const now=audio.currentTime||0;
-   if(Math.abs(now-lastObservedTime)>0.08){lastObservedTime=now;lastProgressAt=Date.now();return;}
-   if(audio.readyState<3||Date.now()-lastProgressAt>STALL_LIMIT)scheduleReconnect();
-  },10000);
+   if(Math.abs(now-lastObservedTime)>0.08){
+    lastObservedTime=now;lastProgressAt=Date.now();stallReported=false;return;
+   }
+   const stalledFor=Date.now()-lastProgressAt;
+   if(stalledFor>=STALL_LIMIT){
+    if(!stallReported)setRadioStatus('SEÑAL INTERRUMPIDA · no llegan datos de audio.','error');
+    scheduleReconnect();
+   }
+  },WATCHDOG_INTERVAL);
  }
  function recordingLabel(){
   const seconds=Math.max(0,Math.floor((Date.now()-recordingStartedAt)/1000));
@@ -235,7 +251,7 @@
   nowTitle.textContent=station.name||'Emisora';nowSubtitle.textContent=SOURCES[activeSource]?.name||'KYNESIS Radio';
   renderStations();syncControls();setRadioStatus('Conectando con la emisora…','connecting');startPlaybackWatchdog();
   try{await audio.play();setRadioStatus('Conexión iniciada; esperando confirmación de audio…','connecting');}
-  catch(error){setRadioStatus('No se pudo iniciar la señal. Comprueba la conexión o prueba otra emisora.','error');syncControls();}
+  catch(error){setRadioStatus('No se pudo iniciar la señal. Se reintentará automáticamente.','reconnecting');scheduleReconnect();syncControls();}
  }
  recordButton.addEventListener('click',()=>{if(recorder&&recorder.state==='recording')finishRecording();else startRecording();});
  playPause.addEventListener('click',async()=>{
@@ -249,7 +265,7 @@
  prevButton.addEventListener('click',()=>{if(stations.length>1&&current>=0)playStation((current-1+stations.length)%stations.length);});
  audio.addEventListener('play',syncControls);
  audio.addEventListener('playing',()=>{clearReconnect();retryCount=0;markLive();});
- audio.addEventListener('timeupdate',()=>{const t=audio.currentTime||0;if(Math.abs(t-lastObservedTime)>0.08){lastObservedTime=t;lastProgressAt=Date.now();}});
+ audio.addEventListener('timeupdate',()=>{const t=audio.currentTime||0;if(Math.abs(t-lastObservedTime)>0.08){lastObservedTime=t;lastProgressAt=Date.now();stallReported=false;}});
  audio.addEventListener('pause',()=>{
   syncControls();
   if(!userPaused&&current>=0){
@@ -257,8 +273,8 @@
    pauseRecoveryTimer=setTimeout(()=>{pauseRecoveryTimer=null;if(!userPaused&&audio.paused&&current>=0)scheduleReconnect();},2500);
   }
  });
- audio.addEventListener('waiting',()=>{if(!userPaused&&current>=0){setRadioStatus('Buffering: esperando datos de la emisora…','reconnecting');if(!reconnectTimer){reconnectTimer=setTimeout(()=>{reconnectTimer=null;scheduleReconnect();},8000);}}syncControls();});
- audio.addEventListener('stalled',()=>{if(!userPaused&&current>=0)scheduleReconnect();syncControls();});
+ audio.addEventListener('waiting',()=>{if(!userPaused&&current>=0)setRadioStatus('Buffering · esperando datos de la emisora…','reconnecting');syncControls();});
+ audio.addEventListener('stalled',()=>{if(!userPaused&&current>=0)setRadioStatus('La emisora dejó de enviar datos; comprobando la señal…','reconnecting');syncControls();});
  audio.addEventListener('ended',()=>{if(!userPaused&&stations.length>1&&current>=0)playStation((current+1)%stations.length);else if(!userPaused&&current>=0)scheduleReconnect();});
  audio.addEventListener('error',()=>{if(!userPaused&&current>=0){setRadioStatus('Error de señal. Intentando recuperar la transmisión…','reconnecting');scheduleReconnect();}else setRadioStatus('Error de reproducción: la señal no está disponible.','error');syncControls();});
  const volume=document.getElementById('volume'),volumeValue=document.getElementById('volumeValue');audio.volume=.8;volume.addEventListener('input',()=>{audio.volume=Number(volume.value);volumeValue.textContent=Math.round(audio.volume*100)+'%';});
