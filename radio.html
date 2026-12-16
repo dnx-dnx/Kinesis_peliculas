@@ -91,7 +91,7 @@
   <div class="visualizer-baseline"></div>
  </div>
 </div>
-<audio id="radioAudio" preload="none" playsinline></audio>
+<audio id="radioAudio" preload="auto" playsinline></audio>
 <div class="radio-actions"><button id="prevStation" type="button" disabled>⏮ Anterior</button><button class="primary" id="playPause" type="button" disabled>▶ Reproducir</button><button id="stopRadio" type="button">■ Detener</button><button id="nextStation" type="button" disabled>⏭ Siguiente</button><button id="recordRadio" type="button" disabled>● REC</button></div><div id="recordStatus" class="radio-status" role="status" aria-live="polite">La grabación se guardará temporalmente durante la captura y se descargará al finalizar.</div>
 <label class="volume-row">Volumen <input id="volume" type="range" min="0" max="1" step=".01" value=".8"><output id="volumeValue">80%</output></label>
 <div class="radio-status" id="radioStatus" role="status" aria-live="polite">Elige una lista para cargar sus emisoras.</div>
@@ -122,31 +122,36 @@
  const recordButton=document.getElementById('recordRadio'),recordStatus=document.getElementById('recordStatus');
  let recorder=null,recordedChunks=[],recordingStartedAt=0,recordingTimer=null;
  let stations=[],current=-1,activeSource='';
- let reconnectTimer=null,watchdogTimer=null,retryCount=0,lastObservedTime=0,lastProgressAt=Date.now(),userPaused=false,playbackToken=0;
- const MAX_RETRIES=5, STALL_LIMIT=28000;
+ let reconnectTimer=null,watchdogTimer=null,pauseRecoveryTimer=null,retryCount=0,lastObservedTime=0,lastProgressAt=Date.now(),userPaused=false,playbackToken=0;
+ const STALL_LIMIT=35000, MAX_RETRY_DELAY=30000;
  function setRadioStatus(message,state='info'){status.textContent=message;status.dataset.state=state;}
- function clearReconnect(){if(reconnectTimer){clearTimeout(reconnectTimer);reconnectTimer=null;}}
+ function clearReconnect(){if(reconnectTimer){clearTimeout(reconnectTimer);reconnectTimer=null;}if(pauseRecoveryTimer){clearTimeout(pauseRecoveryTimer);pauseRecoveryTimer=null;}}
  function markLive(){lastObservedTime=audio.currentTime||0;lastProgressAt=Date.now();setRadioStatus('AL AIRE · '+(stations[current]?.group||'Radio online'),'live');syncControls();}
  function scheduleReconnect(){
-  if(userPaused||current<0||!stations[current]||audio.paused||reconnectTimer)return;
-  if(retryCount>=MAX_RETRIES){setRadioStatus('Se perdió la señal. No fue posible recuperarla después de '+MAX_RETRIES+' intentos. Pulsa Reproducir para volver a intentar.','error');return;}
-  const attempt=++retryCount,delay=Math.min(12000,1800*Math.pow(1.7,attempt-1));
-  setRadioStatus('Señal interrumpida. Reconectando ('+attempt+'/'+MAX_RETRIES+')…','reconnecting');
+  if(userPaused||current<0||!stations[current]||reconnectTimer)return;
+  const attempt=++retryCount,delay=Math.min(MAX_RETRY_DELAY,1800*Math.pow(1.65,Math.min(attempt-1,8)));
+  setRadioStatus('Señal inestable. Reconexión automática '+attempt+' · siguiente intento en '+Math.ceil(delay/1000)+' s','reconnecting');
   reconnectTimer=setTimeout(async()=>{
    reconnectTimer=null;if(userPaused||current<0||!stations[current])return;
    const token=playbackToken,station=stations[current];
-   try{audio.pause();audio.src=station.url;audio.load();await audio.play();if(token===playbackToken)setRadioStatus('Conexión restablecida; verificando audio…','connecting');}
-   catch(error){if(token===playbackToken&&!userPaused)scheduleReconnect();}
+   try{
+    audio.pause();audio.src=station.url;audio.load();
+    await audio.play();
+    if(token===playbackToken)setRadioStatus('Reconectando… verificando llegada de audio.','connecting');
+   }catch(error){
+    if(token===playbackToken&&!userPaused)scheduleReconnect();
+   }
   },delay);
  }
  function startPlaybackWatchdog(){
   if(watchdogTimer)clearInterval(watchdogTimer);
   lastObservedTime=audio.currentTime||0;lastProgressAt=Date.now();
   watchdogTimer=setInterval(()=>{
-   if(userPaused||audio.paused||current<0)return;
+   if(userPaused||current<0)return;
+   if(audio.paused){scheduleReconnect();return;}
    const now=audio.currentTime||0;
    if(Math.abs(now-lastObservedTime)>0.08){lastObservedTime=now;lastProgressAt=Date.now();return;}
-   if(audio.readyState<2||Date.now()-lastProgressAt>STALL_LIMIT)scheduleReconnect();
+   if(audio.readyState<3||Date.now()-lastProgressAt>STALL_LIMIT)scheduleReconnect();
   },10000);
  }
  function recordingLabel(){
@@ -245,13 +250,19 @@
  audio.addEventListener('play',syncControls);
  audio.addEventListener('playing',()=>{clearReconnect();retryCount=0;markLive();});
  audio.addEventListener('timeupdate',()=>{const t=audio.currentTime||0;if(Math.abs(t-lastObservedTime)>0.08){lastObservedTime=t;lastProgressAt=Date.now();}});
- audio.addEventListener('pause',syncControls);
- audio.addEventListener('waiting',()=>{if(!userPaused&&current>=0){setRadioStatus('Buffering: esperando datos de la emisora…','reconnecting');scheduleReconnect();}syncControls();});
+ audio.addEventListener('pause',()=>{
+  syncControls();
+  if(!userPaused&&current>=0){
+   if(pauseRecoveryTimer)clearTimeout(pauseRecoveryTimer);
+   pauseRecoveryTimer=setTimeout(()=>{pauseRecoveryTimer=null;if(!userPaused&&audio.paused&&current>=0)scheduleReconnect();},2500);
+  }
+ });
+ audio.addEventListener('waiting',()=>{if(!userPaused&&current>=0){setRadioStatus('Buffering: esperando datos de la emisora…','reconnecting');if(!reconnectTimer){reconnectTimer=setTimeout(()=>{reconnectTimer=null;scheduleReconnect();},8000);}}syncControls();});
  audio.addEventListener('stalled',()=>{if(!userPaused&&current>=0)scheduleReconnect();syncControls();});
  audio.addEventListener('ended',()=>{if(!userPaused&&stations.length>1&&current>=0)playStation((current+1)%stations.length);else if(!userPaused&&current>=0)scheduleReconnect();});
  audio.addEventListener('error',()=>{if(!userPaused&&current>=0){setRadioStatus('Error de señal. Intentando recuperar la transmisión…','reconnecting');scheduleReconnect();}else setRadioStatus('Error de reproducción: la señal no está disponible.','error');syncControls();});
  const volume=document.getElementById('volume'),volumeValue=document.getElementById('volumeValue');audio.volume=.8;volume.addEventListener('input',()=>{audio.volume=Number(volume.value);volumeValue.textContent=Math.round(audio.volume*100)+'%';});
- document.querySelectorAll('[data-source]').forEach(b=>b.addEventListener('click',()=>loadSource(b.dataset.source)));
+ document.querySelectorAll('[data-source]').forEach(b=>b.addEventListener('click',()=>{userPaused=true;playbackToken++;clearReconnect();if(watchdogTimer){clearInterval(watchdogTimer);watchdogTimer=null;}loadSource(b.dataset.source);}));
  syncControls();loadSource('hits');
 })();
 </script>
