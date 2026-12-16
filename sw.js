@@ -31,7 +31,8 @@ self.addEventListener("fetch", event => {
 
   const path = url.pathname;
   const isLiveData =
-    path.endsWith("/app.js") ||\n    path.endsWith("/data-meter.js") ||
+    path.endsWith("/app.js") ||
+    path.endsWith("/data-meter.js") ||
     path.endsWith("/catalogos/catalogo.json") ||
     path.endsWith("/catalogos/series.json");
 
