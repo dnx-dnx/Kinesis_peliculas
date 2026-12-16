@@ -1,8 +1,8 @@
-const CACHE_NAME = "kynesis-shell-v4";
+const CACHE_NAME = "kynesis-shell-v5";
 const APP_SHELL = [
   "./", "./index.html", "./radio.html", "./en-vivo.html",
   "./listas.html", "./ver.html", "./serie.html",
-  "./style.css", "./app.js", "./data-meter.js",
+  "./style.css", "./app.js",
   "./catalogos/catalogo.json", "./catalogos/series.json",
   "./icons/kynesis.svg"
 ];
@@ -32,7 +32,6 @@ self.addEventListener("fetch", event => {
   const path = url.pathname;
   const isLiveData =
     path.endsWith("/app.js") ||
-    path.endsWith("/data-meter.js") ||
     path.endsWith("/catalogos/catalogo.json") ||
     path.endsWith("/catalogos/series.json");
 
