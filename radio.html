@@ -12,9 +12,6 @@
  .radio-now{gap:10px;margin-bottom:12px}
  .radio-art{width:58px;height:58px;font-size:25px}
  .radio-now h2{font-size:15px}
- .radio-visualizer{min-height:112px;gap:10px;padding:10px;margin-bottom:14px}
- .visualizer-speaker{width:78px;height:78px}
- .equalizer-bars{height:58px}
  .radio-actions{gap:7px}
  .radio-actions button{padding:9px 10px;font-size:11px}
  .volume-row{gap:8px;margin-top:13px}
@@ -32,37 +29,6 @@
 }
 @media(max-width:760px){.radio-layout{grid-template-columns:1fr}.radio-player{padding:17px}.radio-library{padding:15px}.radio-hero{border-radius:14px}.station-list{grid-template-columns:1fr}}
 .radio-actions button.recording{background:#8d241f;border-color:#f06c60;color:#fff;animation:radioRecPulse 1.4s infinite}@keyframes radioRecPulse{50%{box-shadow:0 0 0 4px #f06c6033}}
-/* Visualizador KYNESIS Radio: bocina vibrante y ecualizador animado */
-.radio-visualizer{display:flex;align-items:center;gap:18px;min-height:142px;margin:0 0 20px;padding:16px 18px;border:1px solid #d7a66b2b;border-radius:14px;overflow:hidden;background:radial-gradient(ellipse at 14% 50%,rgba(0,150,255,.14),transparent 42%),linear-gradient(110deg,rgba(3,16,27,.94),rgba(12,22,29,.86));position:relative;isolation:isolate}
-.radio-visualizer:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,transparent 20%,rgba(37,163,255,.08),transparent 80%);opacity:.35}
-.visualizer-speaker{width:112px;height:112px;flex:none;filter:drop-shadow(0 0 15px rgba(0,155,255,.18));transform-origin:50% 50%}
-.visualizer-speaker svg{display:block;width:100%;height:100%;overflow:visible}
-.speaker-ring{fill:#071b2b;stroke:#44baff;stroke-width:3}
-.speaker-rim{fill:#142d3d;stroke:#b8e7ff;stroke-width:4}
-.speaker-cone{fill:url(#speakerGradient);stroke:#5aaedb;stroke-width:2}
-.speaker-dust{fill:#102c40;stroke:#8bdcff;stroke-width:2}
-.speaker-wave{fill:none;stroke:#41c3ff;stroke-width:3;stroke-linecap:round;opacity:.12;transform-origin:80px 60px}
-.visualizer-display{flex:1;min-width:0;position:relative;padding:10px 2px}
-.visualizer-label{display:flex;align-items:center;gap:8px;color:#a8dfff;font:700 9px Orbitron,sans-serif;letter-spacing:1.2px}
-.visualizer-label small{margin-left:auto;color:#6e91a6;font:600 8px Inter,Arial,sans-serif;letter-spacing:1px;white-space:nowrap}
-.visualizer-dot{width:7px;height:7px;border-radius:50%;background:#647786;box-shadow:0 0 0 4px #64778620}
-.equalizer-bars{height:75px;display:flex;align-items:center;justify-content:space-between;gap:3px;padding:8px 0 3px}
-.equalizer-bars i{display:block;flex:1;max-width:7px;height:calc(8px + var(--bar)*3px);border-radius:5px;background:linear-gradient(0deg,#0878b8,#39c6ff 65%,#b6edff);opacity:.32;transform:scaleY(.18);transform-origin:center;box-shadow:0 0 8px #0aa9ff22}
-.visualizer-baseline{height:1px;background:linear-gradient(90deg,transparent,#268fc5aa,transparent)}
-.radio-player.is-playing .radio-visualizer{border-color:#269cdb66;box-shadow:inset 0 0 28px #087fc41c,0 0 22px #078bd21a}
-.radio-player.is-playing .visualizer-dot{background:#43d7ff;box-shadow:0 0 0 4px #43d7ff22,0 0 12px #43d7ff;animation:visualizerLiveDot 1.2s ease-in-out infinite}
-.radio-player.is-playing .equalizer-bars i{opacity:1;animation:equalizerBounce calc(.42s + var(--bar)*.055s) ease-in-out var(--delay) infinite alternate}
-.radio-player.is-playing .visualizer-speaker{animation:speakerVibrate .13s linear infinite}
-.radio-player.is-playing .speaker-cone{animation:speakerConePulse .22s ease-in-out infinite alternate;transform-origin:60px 60px}
-.radio-player.is-playing .speaker-wave{opacity:.9;animation:speakerWave .9s ease-out infinite}
-.radio-player.is-playing .wave-two{animation-delay:.35s}
-@keyframes equalizerBounce{0%{transform:scaleY(.16)}100%{transform:scaleY(calc(.32 + var(--bar)*.055))}}
-@keyframes speakerVibrate{0%{transform:translate(0,0) rotate(0)}25%{transform:translate(.6px,-.4px) rotate(-.25deg)}50%{transform:translate(-.4px,.5px) rotate(.2deg)}75%{transform:translate(.3px,.2px) rotate(-.15deg)}100%{transform:translate(0,0) rotate(0)}}
-@keyframes speakerConePulse{from{transform:scale(.985)}to{transform:scale(1.045)}}
-@keyframes speakerWave{0%{opacity:.9;transform:scale(.75)}100%{opacity:0;transform:scale(1.35)}}
-@keyframes visualizerLiveDot{50%{opacity:.45}}
-@media(max-width:520px){.radio-visualizer{gap:10px;padding:12px;min-height:120px}.visualizer-speaker{width:82px;height:82px}.equalizer-bars{height:64px;gap:2px}.visualizer-label small{display:none}.visualizer-label{font-size:8px}}
-@media(prefers-reduced-motion:reduce){.radio-player.is-playing .visualizer-speaker,.radio-player.is-playing .speaker-cone,.radio-player.is-playing .speaker-wave,.radio-player.is-playing .equalizer-bars i,.radio-player.is-playing .visualizer-dot{animation:none!important}.radio-player.is-playing .equalizer-bars i{transform:scaleY(.55);opacity:.9}}
 </style><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/kynesis.svg" type="image/svg+xml"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="KYNESIS">
 
 </head>
@@ -74,23 +40,6 @@
 <div class="radio-layout">
 <section class="radio-player">
 <div class="radio-now"><div class="radio-art">♫</div><div><small>REPRODUCIENDO AHORA</small><h2 id="nowTitle">Selecciona una emisora</h2><p id="nowSubtitle">KYNESIS Radio Player</p></div></div>
-<div class="radio-visualizer" id="radioVisualizer" aria-label="Visualizador de audio. Se anima cuando una emisora está reproduciéndose.">
- <div class="visualizer-speaker" aria-hidden="true">
-  <svg viewBox="0 0 120 120" role="presentation">
-   <circle class="speaker-ring" cx="60" cy="60" r="53"/>
-   <circle class="speaker-rim" cx="60" cy="60" r="43"/>
-   <circle class="speaker-cone" cx="60" cy="60" r="33"/>
-   <circle class="speaker-dust" cx="60" cy="60" r="12"/>
-   <path class="speaker-wave wave-one" d="M91 42 Q108 60 91 78"/>
-   <path class="speaker-wave wave-two" d="M99 31 Q123 60 99 89"/>
-  </svg>
- </div>
- <div class="visualizer-display">
-  <div class="visualizer-label"><span class="visualizer-dot"></span><span id="visualizerState">EN ESPERA</span><small>KYNESIS AUDIO VISUALIZER</small></div>
-  <div class="equalizer-bars" aria-hidden="true"><i style="--bar:1;--delay:0s"></i><i style="--bar:8;--delay:-0.13s"></i><i style="--bar:2;--delay:-0.26s"></i><i style="--bar:9;--delay:-0.39s"></i><i style="--bar:3;--delay:-0.52s"></i><i style="--bar:10;--delay:-0.65s"></i><i style="--bar:4;--delay:-0.78s"></i><i style="--bar:11;--delay:-0.91s"></i><i style="--bar:5;--delay:-1.04s"></i><i style="--bar:12;--delay:0s"></i><i style="--bar:6;--delay:-0.13s"></i><i style="--bar:13;--delay:-0.26s"></i><i style="--bar:7;--delay:-0.39s"></i><i style="--bar:1;--delay:-0.52s"></i><i style="--bar:8;--delay:-0.65s"></i><i style="--bar:2;--delay:-0.78s"></i><i style="--bar:9;--delay:-0.91s"></i><i style="--bar:3;--delay:-1.04s"></i><i style="--bar:10;--delay:0s"></i><i style="--bar:4;--delay:-0.13s"></i><i style="--bar:11;--delay:-0.26s"></i><i style="--bar:5;--delay:-0.39s"></i><i style="--bar:12;--delay:-0.52s"></i><i style="--bar:6;--delay:-0.65s"></i><i style="--bar:13;--delay:-0.78s"></i><i style="--bar:7;--delay:-0.91s"></i><i style="--bar:1;--delay:-1.04s"></i><i style="--bar:8;--delay:0s"></i><i style="--bar:2;--delay:-0.13s"></i><i style="--bar:9;--delay:-0.26s"></i><i style="--bar:3;--delay:-0.39s"></i><i style="--bar:10;--delay:-0.52s"></i></div>
-  <div class="visualizer-baseline"></div>
- </div>
-</div>
 <audio id="radioAudio" preload="auto" playsinline></audio>
 <div class="radio-actions"><button id="prevStation" type="button" disabled>⏮ Anterior</button><button class="primary" id="playPause" type="button" disabled>▶ Reproducir</button><button id="stopRadio" type="button">■ Detener</button><button id="nextStation" type="button" disabled>⏭ Siguiente</button><button id="recordRadio" type="button" disabled>● REC</button></div><div id="recordStatus" class="radio-status" role="status" aria-live="polite">La grabación se guardará temporalmente durante la captura y se descargará al finalizar.</div>
 <label class="volume-row">Volumen <input id="volume" type="range" min="0" max="1" step=".01" value=".8"><output id="volumeValue">80%</output></label>
@@ -283,23 +232,9 @@
 })();
 </script>
 
-<script>
-(()=>{
- const audio=document.getElementById('radioAudio');
- const player=document.querySelector('.radio-player');
- const state=document.getElementById('visualizerState');
- if(!audio||!player||!state)return;
- const sync=()=>{
-  const playing=!audio.paused&&!audio.ended&&!audio.error&&audio.readyState>=3;
-  player.classList.toggle('is-playing',playing);
-  state.textContent=playing?'SEÑAL EN VIVO':(!audio.paused?'RECONECTANDO':'EN ESPERA');
- };
- ['play','playing','pause','waiting','stalled','ended','emptied','error','canplay','canplaythrough','timeupdate'].forEach(event=>audio.addEventListener(event,sync));
- sync();
-})();
-</script>
 
-<script src="data-meter.js"></script>
+
+
 <script>
 (()=> {
   if ("serviceWorker" in navigator) {
