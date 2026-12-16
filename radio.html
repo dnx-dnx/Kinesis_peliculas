@@ -94,7 +94,7 @@
    reconnectTimer=null;if(userPaused||current<0||!stations[current])return;
    const token=playbackToken,station=stations[current];
    try{
-    audio.pause();audio.src=station.url;audio.load();
+    hasRealAudioProgress=false;audio.pause();audio.src=station.url;audio.load();
     await audio.play();
     if(token===playbackToken&&!userPaused)setRadioStatus('Reconectando… esperando audio real.','connecting');
    }catch(error){
