@@ -71,7 +71,7 @@
  const recordButton=document.getElementById('recordRadio'),recordStatus=document.getElementById('recordStatus');
  let recorder=null,recordedChunks=[],recordingStartedAt=0,recordingTimer=null;
  let stations=[],current=-1,activeSource='';
- let reconnectTimer=null,watchdogTimer=null,pauseRecoveryTimer=null,stableTimer=null,retryCount=0,lastObservedTime=0,lastProgressAt=Date.now(),userPaused=false,playbackToken=0,stallReported=false;
+ let reconnectTimer=null,watchdogTimer=null,pauseRecoveryTimer=null,stableTimer=null,retryCount=0,lastObservedTime=0,lastProgressAt=Date.now(),userPaused=false,playbackToken=0,stallReported=false,hasRealAudioProgress=false;
  const STALL_LIMIT=35000, MAX_RETRY_DELAY=30000, WATCHDOG_INTERVAL=5000;
  function setRadioStatus(message,state='info'){status.textContent=message;status.dataset.state=state;}
  function clearReconnect(){
@@ -83,7 +83,7 @@
   lastObservedTime=audio.currentTime||0;lastProgressAt=Date.now();stallReported=false;
   setRadioStatus('AL AIRE · '+(stations[current]?.group||'Radio online'),'live');syncControls();
   if(stableTimer)clearTimeout(stableTimer);
-  stableTimer=setTimeout(()=>{if(!userPaused&&!audio.paused&&current>=0)retryCount=0;},15000);
+  stableTimer=setTimeout(()=>{if(!userPaused&&!audio.paused&&current>=0&&Date.now()-lastProgressAt<5000)retryCount=0;},15000);
  }
  function scheduleReconnect(){
   if(userPaused||current<0||!stations[current]||reconnectTimer)return;
@@ -195,7 +195,7 @@
  }
  async function playStation(index){
   const station=stations[index];if(!station)return;
-  playbackToken++;clearReconnect();retryCount=0;userPaused=false;current=index;
+  playbackToken++;clearReconnect();retryCount=0;userPaused=false;hasRealAudioProgress=false;current=index;
   audio.pause();audio.src=station.url;audio.load();
   nowTitle.textContent=station.name||'Emisora';nowSubtitle.textContent=SOURCES[activeSource]?.name||'KYNESIS Radio';
   renderStations();syncControls();setRadioStatus('Conectando con la emisora…','connecting');startPlaybackWatchdog();
@@ -213,8 +213,8 @@
  nextButton.addEventListener('click',()=>{if(stations.length>1&&current>=0)playStation((current+1)%stations.length);});
  prevButton.addEventListener('click',()=>{if(stations.length>1&&current>=0)playStation((current-1+stations.length)%stations.length);});
  audio.addEventListener('play',syncControls);
- audio.addEventListener('playing',()=>{clearReconnect();retryCount=0;markLive();});
- audio.addEventListener('timeupdate',()=>{const t=audio.currentTime||0;if(Math.abs(t-lastObservedTime)>0.08){lastObservedTime=t;lastProgressAt=Date.now();stallReported=false;}});
+ audio.addEventListener('playing',()=>{clearReconnect();setRadioStatus('Conexión establecida; verificando llegada de audio…','connecting');syncControls();});
+ audio.addEventListener('timeupdate',()=>{const t=audio.currentTime||0;if(Math.abs(t-lastObservedTime)>0.08){lastObservedTime=t;lastProgressAt=Date.now();stallReported=false;if(!hasRealAudioProgress){hasRealAudioProgress=true;markLive();}}});
  audio.addEventListener('pause',()=>{
   syncControls();
   if(!userPaused&&current>=0){
