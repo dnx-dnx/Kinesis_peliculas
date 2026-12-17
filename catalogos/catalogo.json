@@ -508,5 +508,24 @@
     "embedUrl": "https://cineflix.click/embed/movie/299537?lang=es&audio=es-419",
     "poster": "https://image.tmdb.org/t/p/w500/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
     "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
+    "id": "avengers-doomsday-1003596",
+    "titulo": "Avengers: Doomsday",
+    "tituloOriginal": "Avengers: Doomsday",
+    "tipo": "Película",
+    "anio": 2026,
+    "fechaEstreno": "2026-12-16",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción",
+      "Superhéroes"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1003596?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1003596?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/cWXtJhrlruF8CeYuaBGE8vdj3Q9.jpg",
+    "nota": "Reproducción integrada mediante CineFlix. La página de información del proveedor todavía indica que la fuente puede no estar disponible; la reproducción debe comprobarse en el sitio publicado."
   }
 ]
