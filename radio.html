@@ -182,6 +182,36 @@
   playPause.textContent=audio.paused?'▶ Reproducir':'Ⅱ Pausar';
   recordButton.disabled=!hasStation||!window.MediaRecorder||!(audio.captureStream||audio.mozCaptureStream);
  }
+ function updateMediaSession(){
+  if(!('mediaSession' in navigator))return;
+  const station=stations[current];
+  try{
+   if(station&&'MediaMetadata' in window){
+    navigator.mediaSession.metadata=new MediaMetadata({
+     title:station.name||'Radio online',
+     artist:station.group||SOURCES[activeSource]?.name||'KYNESIS Radio',
+     album:'KYNESIS · Radio en directo'
+    });
+    navigator.mediaSession.playbackState=audio.paused?'paused':'playing';
+   }else if(!station){
+    navigator.mediaSession.metadata=null;
+    navigator.mediaSession.playbackState='none';
+   }
+  }catch(error){console.warn('KYNESIS Media Session:',error);}
+ }
+ function setupMediaSession(){
+  if(!('mediaSession' in navigator))return;
+  const actions={
+   play:async()=>{if(current>=0&&stations[current]){userPaused=false;clearReconnect();try{await audio.play();}catch(error){scheduleReconnect();}}},
+   pause:()=>{userPaused=true;clearReconnect();audio.pause();},
+   nexttrack:()=>{if(stations.length>1&&current>=0)playStation((current+1)%stations.length);},
+   previoustrack:()=>{if(stations.length>1&&current>=0)playStation((current-1+stations.length)%stations.length);}
+  };
+  for(const [action,handler] of Object.entries(actions)){
+   try{navigator.mediaSession.setActionHandler(action,handler);}catch(error){/* Acción no admitida por el navegador. */}
+  }
+  updateMediaSession();
+ }
  const safeUrl=value=>{try{const u=new URL(value);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}};
  function parseM3U(raw){
   const lines=raw.replace(/^\uFEFF/,'').split(/\r?\n/);const result=[],seen=new Set();let meta={name:'Emisora'};
@@ -200,7 +230,7 @@
  }
  async function loadSource(key){
   const source=SOURCES[key];if(!source)return;
-  activeSource=key;current=-1;audio.pause();audio.removeAttribute('src');audio.load();stations=[];renderStations();syncControls();
+  activeSource=key;current=-1;audio.pause();audio.removeAttribute('src');audio.load();stations=[];renderStations();syncControls();updateMediaSession();
   document.querySelectorAll('[data-source]').forEach(b=>b.classList.toggle('active',b.dataset.source===key));
   status.textContent='Cargando lista M3U…';
   try{const response=await fetch(source.url,{cache:'no-store'});if(!response.ok)throw new Error('HTTP '+response.status);const raw=await response.text();stations=parseM3U(raw);renderStations();status.textContent=stations.length?source.name+' · '+stations.length+' emisoras cargadas.':'La lista se descargó, pero no contiene emisoras compatibles.';}
@@ -211,7 +241,7 @@
   playbackToken++;clearReconnect();retryCount=0;userPaused=false;hasRealAudioProgress=false;current=index;
   audio.pause();audio.src=station.url;audio.load();
   nowTitle.textContent=station.name||'Emisora';nowSubtitle.textContent=SOURCES[activeSource]?.name||'KYNESIS Radio';
-  renderStations();syncControls();setRadioStatus('Conectando con la emisora…','connecting');startPlaybackWatchdog();
+  renderStations();syncControls();updateMediaSession();setRadioStatus('Conectando con la emisora…','connecting');startPlaybackWatchdog();
   try{await audio.play();setRadioStatus('Conexión iniciada; esperando confirmación de audio…','connecting');}
   catch(error){setRadioStatus('No se pudo iniciar la señal. Se reintentará automáticamente.','reconnecting');scheduleReconnect();syncControls();}
  }
@@ -222,7 +252,7 @@
   else{userPaused=true;clearReconnect();audio.pause();setRadioStatus('Reproducción pausada.','paused');}
   syncControls();
  });
- document.getElementById('stopRadio').addEventListener('click',()=>{if(recorder&&recorder.state==='recording'){recordStatus.textContent='Finaliza la grabación antes de detener la emisora para descargarla.';return;}userPaused=true;playbackToken++;clearReconnect();if(watchdogTimer){clearInterval(watchdogTimer);watchdogTimer=null;}audio.pause();audio.removeAttribute('src');audio.load();current=-1;retryCount=0;syncControls();setRadioStatus('Reproducción detenida.','paused');});
+ document.getElementById('stopRadio').addEventListener('click',()=>{if(recorder&&recorder.state==='recording'){recordStatus.textContent='Finaliza la grabación antes de detener la emisora para descargarla.';return;}userPaused=true;playbackToken++;clearReconnect();if(watchdogTimer){clearInterval(watchdogTimer);watchdogTimer=null;}audio.pause();audio.removeAttribute('src');audio.load();current=-1;retryCount=0;syncControls();updateMediaSession();setRadioStatus('Reproducción detenida.','paused');});
  nextButton.addEventListener('click',()=>{if(stations.length>1&&current>=0)playStation((current+1)%stations.length);});
  prevButton.addEventListener('click',()=>{if(stations.length>1&&current>=0)playStation((current-1+stations.length)%stations.length);});
  audio.addEventListener('play',syncControls);
