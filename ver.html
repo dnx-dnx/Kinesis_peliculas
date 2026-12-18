@@ -7,6 +7,13 @@
   <meta name="robots" content="index,follow">
   <title>KYNESIS PLAYER</title>
   <link rel="stylesheet" href="style.css?v=20261216-tvplayerfix1">
+  <script>
+    (() => {
+      const ua = navigator.userAgent || "";
+      const isTV = /SmartTV|SMART-TV|Tizen|Web0S|webOS|NetCast|BRAVIA|AFT[A-Z0-9]*|AppleTV|Apple TV|GoogleTV|Google TV|Android TV|HbbTV|Roku|Viera|TV Safari/i.test(ua) && !/Mobile|Android.*Mobile|iPhone|iPad/i.test(ua);
+      document.documentElement.classList.toggle("is-tv", isTV);
+    })();
+  </script>
   <style>
     .watch-main{width:min(1120px,calc(100% - 32px));margin:46px auto 80px}
     .watch-back{display:inline-flex;margin-bottom:22px;color:#d9b78b;text-decoration:none;font-weight:700}
@@ -58,8 +65,9 @@
     .kup-stage:fullscreen,.kup-stage:-webkit-full-screen{height:100vh;aspect-ratio:auto;min-height:100vh}
     .kup-stage:fullscreen iframe,.kup-stage:-webkit-full-screen iframe{height:100vh;min-height:100vh}
     @media(max-width:600px){.kup-player-controls{top:8px;right:8px;gap:6px}}
-  /* Vista previa reducida un 40% en pantallas grandes; pantalla completa conserva 100%. */
-    @media(min-width:1200px){.watch-main{width:min(1500px,calc(100% - 64px))}.kup-stage{width:100%;margin-inline:auto}}\n    @media(min-width:601px) and (max-width:1199px){.kup-stage{width:100%;margin-inline:auto}}
+  /* PC y móvil conservan el reproductor al 100%; solo televisores reducen la vista previa. */
+    .kup-stage{width:100%;margin-inline:auto}
+    .is-tv .kup-stage{width:60%;margin-inline:auto}
     .kup-stage iframe{outline:none}
     .kup-stage iframe:focus{outline:2px solid #e6b96d;outline-offset:-2px}
     .kup-stage:fullscreen,.kup-stage:-webkit-full-screen{width:100%;margin:0}
