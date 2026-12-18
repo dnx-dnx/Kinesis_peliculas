@@ -273,8 +273,14 @@
             const frame=document.getElementById('kynesis-frame');
             const status=document.getElementById('playerStatus');
             const engine=document.getElementById('playerEngine');
-            const embedUrl=normalizeEmbedUrl(source);
+            let embedUrl=normalizeEmbedUrl(source);
             if(!embedUrl)throw new Error('El enlace de reproducción no es válido.');
+            /* CineFlix: iniciar la resolución de fuentes al cargar el iframe para que el primer toque encuentre el reproductor listo. */
+            const providerUrl=new URL(embedUrl);
+            if(providerUrl.hostname==='cineflix.click'||providerUrl.hostname.endsWith('.cineflix.click')){
+              providerUrl.searchParams.set('autoplay','1');
+              embedUrl=providerUrl.href;
+            }
             activeEmbedUrl=embedUrl;
             const directLink=document.getElementById('directPlayerLink');
             if(directLink){directLink.href=embedUrl;directLink.target='_self';directLink.setAttribute('aria-label','Abrir el reproductor del proveedor directamente, recomendado para televisores');}
