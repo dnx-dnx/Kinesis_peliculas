@@ -1,8 +1,8 @@
-const CACHE_NAME = "kynesis-shell-v10";
+const CACHE_NAME = "kynesis-shell-v11";
 const APP_SHELL = [
   "./", "./index.html", "./radio.html", "./en-vivo.html",
   "./listas.html", "./listas2.html", "./tv2.html", "./ver.html", "./serie.html",
-  "./style.css", "./app.js", "./analytics.js?v=2",
+  "./style.css", "./app.js", "./analytics.js?v=5",
   "./catalogos/catalogo.json", "./catalogos/series.json",
   "./icons/kynesis.svg"
 ];
@@ -30,6 +30,7 @@ self.addEventListener("fetch", event => {
   if (url.origin !== self.location.origin) return;
 
   const path = url.pathname;
+  const isAnalytics = path.endsWith("/analytics.js");
   const isLiveData =
     path.endsWith("/app.js") ||
     path.endsWith("/catalogos/catalogo.json") ||
@@ -47,6 +48,23 @@ self.addEventListener("fetch", event => {
       } catch {
         return (await caches.match(request, { ignoreSearch: true })) ||
                (await caches.match("./index.html"));
+      }
+    })());
+    return;
+  }
+
+  if (isAnalytics) {
+    event.respondWith((async () => {
+      // El contador siempre se obtiene de la red; nunca servir una copia vieja del caché.
+      try {
+        const response = await fetch(request, { cache: "no-store" });
+        if (response && response.ok) return response;
+        throw new Error("Analytics fetch failed");
+      } catch {
+        // No ejecutar un script obsoleto si la red no está disponible.
+        return new Response("/* KYNESIS analytics temporarily unavailable */", {
+          headers: { "Content-Type": "application/javascript; charset=utf-8" }
+        });
       }
     })());
     return;
