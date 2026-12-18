@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18"><title>KYNESIS ANALYTICS</title>
+<style>
+:root{color-scheme:dark;--bg:#080d18;--panel:#111b2b;--line:#25364d;--cyan:#43d9ef;--blue:#648bff;--muted:#9eb0c7}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0,#172c46 0,transparent 48%),var(--bg);color:#edf5ff;font:15px/1.5 system-ui, sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px clamp(18px,5vw,64px);border-bottom:1px solid var(--line);background:#080d18d9;position:sticky;top:0;z-index:5;backdrop-filter:blur(16px)}
+.brand{font-weight:800;letter-spacing:3px}.brand b{color:var(--cyan)}a,button{color:inherit}header a{color:var(--muted);text-decoration:none}
+main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebrow{font-size:11px;letter-spacing:2.5px;color:var(--cyan);font-weight:700}h1{font-size:clamp(28px,5vw,44px);margin:5px 0}h2{font-size:18px;margin:0 0 18px}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:26px 0}.card{background:linear-gradient(145deg,#152238,#0f1827);border:1px solid var(--line);border-radius:17px;padding:20px;min-width:0}.metric{font-size:clamp(27px,4vw,38px);font-weight:800;letter-spacing:-1px;margin-top:8px}.metric-label{font-size:12px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.bars{display:grid;gap:12px}.bar-row{display:grid;grid-template-columns:minmax(90px,150px) 1fr 42px;align-items:center;gap:10px;font-size:12px}.bar-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#d9e7f7}.track{height:9px;background:#26354b;border-radius:99px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,var(--cyan),var(--blue));border-radius:99px}.count{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:11px 9px;border-bottom:1px solid #26354b;white-space:nowrap}th{color:var(--muted);font-weight:600}
+.status{padding:14px;border:1px solid var(--line);border-radius:12px;color:var(--muted);margin-top:20px}.error{color:#ffaaa7}.refresh{border:1px solid #31516b;background:#13283a;padding:10px 15px;border-radius:10px;cursor:pointer}.recent{display:grid;gap:10px}.recent-item{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid #26354b}.recent-item small{display:block;color:var(--muted)}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}
+@media(max-width:430px){header{padding:17px}.grid{gap:9px}.card{padding:15px}.bar-row{grid-template-columns:90px 1fr 30px;gap:7px}}
+</style></head>
+<body>
+<header><div class="brand"><b>◈</b> KYNESIS <span style="color:var(--muted);font-weight:500">/ ANALYTICS</span></div><a href="./">← Volver a KYNESIS</a></header>
+<main>
+<p class="eyebrow">CENTRO PRIVADO DE DATOS</p><h1>Estadísticas geográficas</h1>
+<p class="muted">Actividad registrada por el contador de KYNESIS · últimos 30 días.</p>
+<div class="grid">
+<section class="card"><div class="metric-label">Visitantes distintos estimados</div><div class="metric" id="unique">—</div></section>
+<section class="card"><div class="metric-label">Registros de visitante/día</div><div class="metric" id="days">—</div></section>
+<section class="card"><div class="metric-label">Países detectados</div><div class="metric" id="countriesCount">—</div></section>
+<section class="card"><div class="metric-label">Ciudades detectadas</div><div class="metric" id="citiesCount">—</div></section>
+</div>
+<div class="two">
+<section class="card"><h2>Países con más actividad</h2><div class="bars" id="countryBars"></div></section>
+<section class="card"><h2>Ciudades con más actividad</h2><div class="bars" id="cityBars"></div></section>
+</div>
+<section class="card" style="margin-top:16px"><h2>Actividad diaria</h2><div class="bars" id="dailyBars"></div></section>
+<section class="card" style="margin-top:16px"><h2>Actividad reciente por ubicación</h2><div class="table-wrap"><table><thead><tr><th>Ciudad</th><th>Región</th><th>País</th><th>Fecha</th></tr></thead><tbody id="recentRows"></tbody></table></div></section>
+<div class="status" id="status" role="status">Conectando con Supabase…</div>
+<div style="display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:14px"><small class="muted" id="updated"></small><button class="refresh" id="refresh">Actualizar datos</button></div>
+</main>
+<script>
+(()=>{
+ const ENDPOINT="https://qwjkwynnmsdpaqokrzal.supabase.co/functions/v1/kinesis-visitor-counter";
+ const token=sessionStorage.getItem("kynesis_analytics_token");
+ const $=id=>document.getElementById(id);
+ if(!token){$("status").textContent="Sesión no disponible. Regresa a KYNESIS y entra con tu clave."; $("status").classList.add("error");return;}
+ const fmt=n=>Number(n||0).toLocaleString("es-GT");
+ function bars(id,items,labelFn){
+   const root=$(id);root.replaceChildren();
+   if(!items.length){root.textContent="Aún no hay datos geográficos registrados.";return;}
+   const max=Math.max(...items.map(x=>x.count),1);
+   items.slice(0,10).forEach(item=>{
+    const row=document.createElement("div");row.className="bar-row";
+    const name=document.createElement("span");name.className="bar-name";name.textContent=labelFn(item);
+    const track=document.createElement("div");track.className="track";
+    const fill=document.createElement("div");fill.className="fill";fill.style.width=(item.count/max*100)+"%";track.append(fill);
+    const count=document.createElement("span");count.className="count";count.textContent=fmt(item.count);
+    row.append(name,track,count);root.append(row);
+   });
+ }
+ async function load(){
+  $("status").textContent="Actualizando…";$("status").classList.remove("error");
+  try{
+   const res=await fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+token},body:JSON.stringify({action:"analytics"}),cache:"no-store"});
+   const data=await res.json();if(!res.ok)throw new Error(data.error||"No fue posible consultar las estadísticas.");
+   $("unique").textContent=fmt(data.uniqueVisitors);$("days").textContent=fmt(data.visitorDays);
+   $("countriesCount").textContent=fmt(data.countries.length);$("citiesCount").textContent=fmt(data.cities.length);
+   bars("countryBars",data.countries,x=>x.name);bars("cityBars",data.cities,x=>x.name);
+   bars("dailyBars",data.daily.slice(-14),x=>x.date);
+   const tbody=$("recentRows");tbody.replaceChildren();
+   data.recent.forEach(item=>{const tr=document.createElement("tr");[item.city,item.region||"—",item.country,item.date].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});tbody.append(tr)});
+   $("status").textContent="Datos cargados correctamente. Las ubicaciones son aproximadas por red y pueden variar con VPN o redes móviles.";
+   $("updated").textContent="Última actualización: "+new Date(data.updatedAt).toLocaleString("es-GT");
+  }catch(err){$("status").textContent=err.message;$("status").classList.add("error");if(/sesión|autorizado|vencida/i.test(err.message)){sessionStorage.removeItem("kynesis_analytics_token");}}
+ }
+ $("refresh").addEventListener("click",load);load();
+})();
+</script></body></html>
