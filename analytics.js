@@ -26,15 +26,16 @@
   }
 
   function mountCounter() {
-    const footer = document.querySelector("footer");
-    if (!footer || document.getElementById("kynesisVisitorCounter")) return;
+    if (document.getElementById("kynesisVisitorCounter")) return;
 
     const counter = document.createElement("div");
     counter.id = "kynesisVisitorCounter";
+    counter.setAttribute("role", "status");
+    counter.setAttribute("aria-label", "Estadísticas de visitas");
     counter.setAttribute("aria-live", "polite");
-    counter.style.cssText = "margin:14px auto 0;text-align:center;color:#9ba8b8;font:12px/1.6 system-ui,sans-serif;display:flex;justify-content:center;gap:18px;flex-wrap:wrap";
-    counter.innerHTML = '<span>Visitantes: <strong data-total>—</strong></span><span>Hoy: <strong data-today>—</strong></span>';
-    footer.appendChild(counter);
+    counter.style.cssText = "position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:2147483000;display:flex;align-items:center;gap:10px;padding:9px 13px;border:1px solid rgba(110,190,255,.32);border-radius:999px;background:rgba(8,18,34,.92);box-shadow:0 4px 18px rgba(0,0,0,.35);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#eaf5ff;font:600 12px/1.2 system-ui,sans-serif;letter-spacing:.2px;white-space:nowrap;pointer-events:none";
+    counter.innerHTML = '<span>V <strong data-total>—</strong></span><span aria-hidden="true" style="width:1px;height:15px;background:rgba(180,210,240,.35)"></span><span>H <strong data-today>—</strong></span>';
+    document.body.appendChild(counter);
   }
 
   async function registerVisit() {
