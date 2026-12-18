@@ -63,14 +63,24 @@
   renderSeason();
   history.replaceState(null,"",location.pathname+"?id="+encodeURIComponent(show.id)+"&s="+currentSeason+"&e="+currentEpisode);
  }
+ function episodePosition(){
+  const all=seasons().flatMap(season=>(Array.isArray(season.episodios)?season.episodios:[]).map(ep=>({season:Number(season.numero),episode:Number(ep.numero)})));
+  return {all,index:all.findIndex(item=>item.season===currentSeason&&item.episode===currentEpisode)};
+ }
  function updateEpisodeNavControls(){
-  const idx=seasonEpisodes.findIndex(x=>Number(x.numero)===currentEpisode);
+  const {all,index}=episodePosition();
   const previous=document.getElementById("previousEpisode");
   const next=document.getElementById("nextEpisode");
-  if(previous)previous.disabled=idx<=0;
-  if(next)next.disabled=idx<0||idx>=seasonEpisodes.length-1;
+  if(previous)previous.disabled=index<=0;
+  if(next)next.disabled=index<0||index>=all.length-1;
  }
- function move(delta){const idx=seasonEpisodes.findIndex(x=>Number(x.numero)===currentEpisode);const next=seasonEpisodes[idx+delta];if(next)playEpisode(next.numero);}
+ function move(delta){
+  const {all,index}=episodePosition();
+  const target=all[index+delta];
+  if(!target)return;
+  if(target.season!==currentSeason){currentSeason=target.season;renderSeason();}
+  playEpisode(target.episode);
+ }
  const nav=document.getElementById("seriesNavControls");let navHideTimer=null;
  function showNav(){if(!document.fullscreenElement)return;screen.classList.add("show-nav");clearTimeout(navHideTimer);navHideTimer=setTimeout(()=>screen.classList.remove("show-nav"),3200);}
  document.getElementById("screenPreviousEpisode").addEventListener("click",e=>{e.stopPropagation();move(-1);showNav();});
