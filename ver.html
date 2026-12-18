@@ -205,23 +205,49 @@
         });
       }
       if(fullscreenButton&&playerStage){
+        const lockLandscape=async()=>{
+          try{
+            if(screen.orientation&&typeof screen.orientation.lock==='function'){
+              await screen.orientation.lock('landscape');
+            }
+          }catch(error){
+            /* Algunos navegadores no permiten bloquear orientación aunque sí admitan pantalla completa. */
+          }
+        };
+        const unlockOrientation=()=>{
+          try{
+            if(screen.orientation&&typeof screen.orientation.unlock==='function'){
+              screen.orientation.unlock();
+            }
+          }catch(error){}
+        };
         fullscreenButton.addEventListener('click',async()=>{
           try{
             if(document.fullscreenElement||document.webkitFullscreenElement){
               if(document.exitFullscreen)await document.exitFullscreen();
               else if(document.webkitExitFullscreen)document.webkitExitFullscreen();
+              unlockOrientation();
             }else if(playerStage.requestFullscreen){
               await playerStage.requestFullscreen();
+              await lockLandscape();
             }else if(playerStage.webkitRequestFullscreen){
               playerStage.webkitRequestFullscreen();
+              await lockLandscape();
             }else{
               const status=document.getElementById('playerStatus');
               if(status)status.textContent='Pantalla completa no disponible en este navegador. Usa Abrir fuente original.';
             }
           }catch(error){
+            unlockOrientation();
             const status=document.getElementById('playerStatus');
             if(status)status.textContent='El navegador bloqueó la pantalla completa. Prueba Abrir fuente original.';
           }
+        });
+        document.addEventListener('fullscreenchange',()=>{
+          if(!document.fullscreenElement)unlockOrientation();
+        });
+        document.addEventListener('webkitfullscreenchange',()=>{
+          if(!document.webkitFullscreenElement)unlockOrientation();
         });
       }
 
