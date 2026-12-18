@@ -125,38 +125,51 @@
  }
  function startRecording(){
   const capture=audio.captureStream||audio.mozCaptureStream;
-  if(!capture||!window.MediaRecorder){recordStatus.textContent='Este navegador no permite grabar el audio de esta emisora.';return;}
+  if(!capture||!window.MediaRecorder){recordStatus.textContent='Este navegador no permite grabar audio desde el reproductor.';return;}
   if(audio.paused){recordStatus.textContent='Primero inicia la reproducción y después pulsa REC.';return;}
   try{
+   // No se altera crossOrigin ni se recarga la emisora: eso podría romper estaciones que sí reproducen.
    const stream=capture.call(audio);
    const audioTracks=stream.getAudioTracks();
-   if(!audioTracks.length)throw new Error('No hay pista de audio disponible para grabar.');
+   if(!audioTracks.length)throw new Error('El navegador no entregó una pista de audio capturable.');
    const mimeCandidates=['audio/webm;codecs=opus','audio/webm','audio/ogg;codecs=opus'];
    const mimeType=mimeCandidates.find(type=>MediaRecorder.isTypeSupported(type));
-   recorder=new MediaRecorder(stream,mimeType?{mimeType}:undefined);
+   if(!mimeType)throw new Error('Este navegador no ofrece un formato de grabación compatible.');
+   recorder=new MediaRecorder(stream,{mimeType});
    recordedChunks=[];recordingStartedAt=Date.now();
    recorder.ondataavailable=event=>{if(event.data&&event.data.size)recordedChunks.push(event.data);};
-   recorder.onerror=()=>{recordStatus.textContent='Ocurrió un error durante la grabación.';recordButton.textContent='● REC';recordButton.classList.remove('recording');};
+   recorder.onerror=event=>{
+    const detail=event.error?.message||'error del navegador';
+    recordStatus.textContent='El navegador bloqueó la captura de esta emisora ('+detail+'). La reproducción continúa normalmente.';
+    recordButton.textContent='● REC';recordButton.classList.remove('recording');recorder=null;syncControls();
+   };
    recorder.onstop=()=>{
     if(recordingTimer){clearInterval(recordingTimer);recordingTimer=null;}
-    const type=recorder.mimeType||'audio/webm';
+    const type=recorder?.mimeType||mimeType;
     const blob=new Blob(recordedChunks,{type});
     recordedChunks=[];
-    if(!blob.size){recordStatus.textContent='La grabación quedó vacía. Es posible que la emisora impida capturar su audio.';return;}
+    if(!blob.size){recordStatus.textContent='No se recibieron datos grabables. Esta emisora puede bloquear la captura por CORS.';recordButton.textContent='● REC';recordButton.classList.remove('recording');recorder=null;syncControls();return;}
     const extension=type.includes('ogg')?'ogg':'webm';
     const safeName=(nowTitle.textContent||'radio').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^a-zA-Z0-9_-]+/g,'_').slice(0,48)||'radio';
     const url=URL.createObjectURL(blob);
     const link=document.createElement('a');link.href=url;link.download='KYNESIS_'+safeName+'_'+new Date().toISOString().replace(/[:.]/g,'-')+'.'+extension;
     document.body.appendChild(link);link.click();link.remove();
     setTimeout(()=>URL.revokeObjectURL(url),60000);
-    recordStatus.textContent='Grabación finalizada. Se preparó la descarga ('+(blob.size/1048576).toFixed(2)+' MB). Revisa Descargas.';
+    recordStatus.textContent='Grabación finalizada. Descarga preparada ('+(blob.size/1048576).toFixed(2)+' MB).';
     recordButton.textContent='● REC';recordButton.classList.remove('recording');recorder=null;syncControls();
    };
    recorder.start(1000);
    recordButton.textContent='■ Finalizar y descargar';recordButton.classList.add('recording');
    recordStatus.textContent=recordingLabel();
    recordingTimer=setInterval(()=>{if(recorder&&recorder.state==='recording')recordStatus.textContent=recordingLabel();},1000);
-  }catch(error){recordStatus.textContent='No se pudo iniciar la grabación: '+error.message;}
+  }catch(error){
+   const message=String(error?.message||error);
+   const corsBlocked=/cross-origin|security|taint|capture/i.test(message);
+   recordStatus.textContent=corsBlocked
+    ?'Grabación no permitida por esta emisora: el navegador bloquea la captura por seguridad CORS. Puedes seguir escuchándola normalmente.'
+    :'No se pudo iniciar la grabación: '+message+'. La reproducción no se ha modificado.';
+   recordButton.textContent='● REC';recordButton.classList.remove('recording');recorder=null;syncControls();
+  }
  }
  function finishRecording(){
   if(recorder&&recorder.state!=='inactive'){recordButton.disabled=true;recordStatus.textContent='Preparando archivo para descargar…';recorder.stop();}
