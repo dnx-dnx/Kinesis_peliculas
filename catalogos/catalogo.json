@@ -527,5 +527,23 @@
     "embedUrl": "https://cineflix.click/embed/movie/1003596?lang=es&audio=es-419",
     "poster": "https://image.tmdb.org/t/p/w500/cWXtJhrlruF8CeYuaBGE8vdj3Q9.jpg",
     "nota": "Reproducción integrada mediante CineFlix. La página de información del proveedor todavía indica que la fuente puede no estar disponible; la reproducción debe comprobarse en el sitio publicado."
+  },
+  {
+    "id": "backrooms-sin-salida-1083381",
+    "titulo": "Backrooms: Sin salida",
+    "tituloOriginal": "Backrooms",
+    "tipo": "Película",
+    "anio": 2026,
+    "fechaEstreno": "2026-05-29",
+    "generos": [
+      "Ciencia ficción",
+      "Terror",
+      "Misterio"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1083381?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1083381?lang=es&audio=es-419",
+    "poster": "https://images.justwatch.com/poster/345697631/s718/backrooms.jpg",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
   }
 ]
