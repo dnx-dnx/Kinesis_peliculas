@@ -242,7 +242,7 @@
         document.getElementById('movieMeta').textContent=[movie.anio,(movie.generos||[]).join(' · ')].filter(Boolean).join('  |  ');
         document.getElementById('movieNote').textContent=movie.nota||'La reproducción depende de la disponibilidad y los permisos del proveedor.';
         const sourceLink=document.getElementById('openSource');
-        sourceLink.href=source;
+        sourceLink.href=movie.url||source;
 
         loading.hidden=true;
         watchCard.hidden=false;
