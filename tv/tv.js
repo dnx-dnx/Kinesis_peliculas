@@ -31,6 +31,6 @@ document.addEventListener("keydown",e=>{
  }
  if(key==="Enter"&&active.classList.contains("card")){e.preventDefault();play(Number(active.dataset.index))}
 });
-fetch(CATALOG_URL,{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(data=>{items=Array.isArray(data)?data:[];status.hidden=true;render();}).catch(err=>{status.textContent="No se pudo cargar el catálogo. Comprueba la conexión e inténtalo de nuevo.";status.className="status error";console.error(err)});
+fetch(CATALOG_URL,{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(data=>{const raw=Array.isArray(data)?data:[],seen=new Set();items=raw.filter(item=>{const key=String(item.id||item.titulo||"").trim().toLocaleLowerCase("es");if(!key||seen.has(key))return false;seen.add(key);return true;});status.hidden=true;render();}).catch(err=>{status.textContent="No se pudo cargar el catálogo. Comprueba la conexión e inténtalo de nuevo.";status.className="status error";console.error(err)});
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
 })();
