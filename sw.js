@@ -1,8 +1,8 @@
-const CACHE_NAME = "kynesis-shell-v7";
+const CACHE_NAME = "kynesis-shell-v8";
 const APP_SHELL = [
   "./", "./index.html", "./radio.html", "./en-vivo.html",
   "./listas.html", "./listas2.html", "./tv2.html", "./ver.html", "./serie.html",
-  "./style.css", "./app.js",
+  "./style.css", "./app.js", "./analytics.js",
   "./catalogos/catalogo.json", "./catalogos/series.json",
   "./icons/kynesis.svg"
 ];
