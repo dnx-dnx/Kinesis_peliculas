@@ -59,7 +59,7 @@
     .kup-stage:fullscreen iframe,.kup-stage:-webkit-full-screen iframe{height:100vh;min-height:100vh}
     @media(max-width:600px){.kup-player-controls{top:8px;right:8px;gap:6px}}
   /* Vista previa reducida un 40% en pantallas grandes; pantalla completa conserva 100%. */
-    @media(min-width:601px){.kup-stage{width:60%;margin-inline:auto}}
+    @media(min-width:1200px){.watch-main{width:min(1500px,calc(100% - 64px))}.kup-stage{width:100%;margin-inline:auto}}\n    @media(min-width:601px) and (max-width:1199px){.kup-stage{width:100%;margin-inline:auto}}
     .kup-stage iframe{outline:none}
     .kup-stage iframe:focus{outline:2px solid #e6b96d;outline-offset:-2px}
     .kup-stage:fullscreen,.kup-stage:-webkit-full-screen{width:100%;margin:0}
