@@ -271,6 +271,10 @@
  audio.addEventListener('error',()=>{if(!userPaused&&current>=0){setRadioStatus('Error de señal. Intentando recuperar la transmisión…','reconnecting');scheduleReconnect();}else setRadioStatus('Error de reproducción: la señal no está disponible.','error');syncControls();});
  const volume=document.getElementById('volume'),volumeValue=document.getElementById('volumeValue');audio.volume=.8;volume.addEventListener('input',()=>{audio.volume=Number(volume.value);volumeValue.textContent=Math.round(audio.volume*100)+'%';});
  document.querySelectorAll('[data-source]').forEach(b=>b.addEventListener('click',()=>{userPaused=true;playbackToken++;clearReconnect();if(watchdogTimer){clearInterval(watchdogTimer);watchdogTimer=null;}loadSource(b.dataset.source);}));
+ setupMediaSession();
+ audio.addEventListener('play',updateMediaSession);
+ audio.addEventListener('pause',updateMediaSession);
+ audio.addEventListener('playing',updateMediaSession);
  syncControls();loadSource('hits');
 })();
 </script>
