@@ -13,6 +13,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
 .two{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.bars{display:grid;gap:12px}.bar-row{display:grid;grid-template-columns:minmax(90px,150px) 1fr 42px;align-items:center;gap:10px;font-size:12px}.bar-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#d9e7f7}.track{height:9px;background:#26354b;border-radius:99px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,var(--cyan),var(--blue));border-radius:99px}.count{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
 .table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:11px 9px;border-bottom:1px solid #26354b;white-space:nowrap}th{color:var(--muted);font-weight:600}
 .status{padding:14px;border:1px solid var(--line);border-radius:12px;color:var(--muted);margin-top:20px}.error{color:#ffaaa7}.refresh{border:1px solid #31516b;background:#13283a;padding:10px 15px;border-radius:10px;cursor:pointer}.recent{display:grid;gap:10px}.recent-item{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid #26354b}.recent-item small{display:block;color:var(--muted)}
+.period-tools{display:flex;align-items:center;gap:12px;margin:18px 0;color:var(--muted);font-size:13px}.period-tools select{background:#13283a;color:#edf5ff;border:1px solid #31516b;border-radius:9px;padding:10px 12px;font:inherit}.card .metric-label+ .metric{margin-bottom:3px}#coverage{color:var(--cyan)}
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}
 @media(max-width:430px){header{padding:17px}.grid{gap:9px}.card{padding:15px}.bar-row{grid-template-columns:90px 1fr 30px;gap:7px}}
 </style></head>
@@ -20,7 +21,8 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
 <header><div class="brand"><b>◈</b> KYNESIS <span style="color:var(--muted);font-weight:500">/ ANALYTICS</span></div><a href="./">← Volver a KYNESIS</a></header>
 <main>
 <p class="eyebrow">CENTRO PRIVADO DE DATOS</p><h1>Estadísticas geográficas</h1>
-<p class="muted">Actividad registrada por el contador de KYNESIS · últimos 30 días.</p>
+<p class="muted">Actividad registrada por KYNESIS. La ubicación es aproximada y puede variar según la red o el uso de VPN.</p>
+<div class="period-tools"><label for="periodSelect">Período de análisis</label><select id="periodSelect"><option value="7">Últimos 7 días</option><option value="30" selected>Últimos 30 días</option><option value="90">Últimos 90 días</option><option value="365">Últimos 12 meses</option></select></div>
 <div class="grid">
 <section class="card"><div class="metric-label">Visitantes distintos estimados</div><div class="metric" id="unique">—</div></section>
 <section class="card"><div class="metric-label">Registros de visitante/día</div><div class="metric" id="days">—</div></section>
@@ -60,7 +62,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
  async function load(){
   $("status").textContent="Actualizando…";$("status").classList.remove("error");
   try{
-   const res=await fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+token},body:JSON.stringify({action:"analytics"}),cache:"no-store"});
+   const res=await fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+token},body:JSON.stringify({action:"analytics",periodDays:Number($("periodSelect").value)}),cache:"no-store"});
    const data=await res.json();if(!res.ok)throw new Error(data.error||"No fue posible consultar las estadísticas.");
    $("unique").textContent=fmt(data.uniqueVisitors);$("days").textContent=fmt(data.visitorDays);
    $("countriesCount").textContent=fmt(data.countries.length);$("citiesCount").textContent=fmt(data.cities.length);$("coverage").textContent=fmt(data.geoCoverage)+"%";$("unlocated").textContent="Sin ubicación: "+fmt(data.unlocated);
@@ -68,10 +70,10 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
    bars("dailyBars",data.daily.slice(-14),x=>x.date);
    const tbody=$("recentRows");tbody.replaceChildren();
    data.recent.forEach(item=>{const tr=document.createElement("tr");[item.city,item.region||"—",item.country,item.date].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});tbody.append(tr)});
-   $("status").textContent="Datos cargados correctamente. Las ubicaciones son aproximadas por red y pueden variar con VPN o redes móviles.";
+   $("status").textContent="Datos cargados correctamente para los últimos "+data.periodDays+" días. Las ubicaciones son aproximadas por red y pueden variar con VPN o redes móviles.";
    $("updated").textContent="Última actualización: "+new Date(data.updatedAt).toLocaleString("es-GT");
   }catch(err){$("status").textContent=err.message;$("status").classList.add("error");if(/sesión|autorizado|vencida/i.test(err.message)){sessionStorage.removeItem("kynesis_analytics_token");}}
  }
- $("refresh").addEventListener("click",load);load();
+ $("refresh").addEventListener("click",load);$("periodSelect").addEventListener("change",load);load();
 })();
 </script></body></html>
