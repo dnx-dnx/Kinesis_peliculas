@@ -26,6 +26,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
 <section class="card"><div class="metric-label">Registros de visitante/día</div><div class="metric" id="days">—</div></section>
 <section class="card"><div class="metric-label">Países detectados</div><div class="metric" id="countriesCount">—</div></section>
 <section class="card"><div class="metric-label">Ciudades detectadas</div><div class="metric" id="citiesCount">—</div></section>
+<section class="card"><div class="metric-label">Cobertura geográfica</div><div class="metric" id="coverage">—</div><div class="metric-label" id="unlocated">Sin ubicación: —</div></section>
 </div>
 <div class="two">
 <section class="card"><h2>Países con más actividad</h2><div class="bars" id="countryBars"></div></section>
@@ -62,7 +63,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
    const res=await fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+token},body:JSON.stringify({action:"analytics"}),cache:"no-store"});
    const data=await res.json();if(!res.ok)throw new Error(data.error||"No fue posible consultar las estadísticas.");
    $("unique").textContent=fmt(data.uniqueVisitors);$("days").textContent=fmt(data.visitorDays);
-   $("countriesCount").textContent=fmt(data.countries.length);$("citiesCount").textContent=fmt(data.cities.length);
+   $("countriesCount").textContent=fmt(data.countries.length);$("citiesCount").textContent=fmt(data.cities.length);$("coverage").textContent=fmt(data.geoCoverage)+"%";$("unlocated").textContent="Sin ubicación: "+fmt(data.unlocated);
    bars("countryBars",data.countries,x=>x.name);bars("cityBars",data.cities,x=>x.name);
    bars("dailyBars",data.daily.slice(-14),x=>x.date);
    const tbody=$("recentRows");tbody.replaceChildren();
