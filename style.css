@@ -462,3 +462,7 @@ body::after{
 .kup-stage:fullscreen iframe,.kup-stage:-webkit-full-screen iframe{height:100vh;min-height:100vh}
 @media(max-width:600px){.kup-player-controls{top:8px;right:8px;gap:6px}.kup-fullscreen{padding:8px 9px}}
 
+
+
+/* Separar el acceso Analytics del campo de búsqueda en móviles */
+@media(max-width:600px){html body #kynesisAnalyticsAccess{top:max(88px,calc(env(safe-area-inset-top) + 88px))!important;right:8px!important}}
