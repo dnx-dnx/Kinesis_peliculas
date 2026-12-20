@@ -323,11 +323,6 @@
                cuando autoplay no está configurado. Así evitamos iniciar el flujo
                de anuncios/reproducción automáticamente al cargar el iframe. */
             const host=new URL(embedUrl).hostname.toLowerCase();
-            if(host==='cineflix.click'||host.endsWith('.cineflix.click')){
-              const preferredUrl=new URL(embedUrl);
-              if(!preferredUrl.searchParams.has('server'))preferredUrl.searchParams.set('server','14');
-              embedUrl=preferredUrl.href;
-            }
             activeEmbedUrl=embedUrl;
             const directLink=document.getElementById('directPlayerLink');
             if(directLink){directLink.href=embedUrl;directLink.target='_self';directLink.setAttribute('aria-label','Abrir el reproductor del proveedor directamente, recomendado para televisores');}
