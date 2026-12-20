@@ -12,6 +12,7 @@
 .kynesis-paypal-float span{font-size:20px;line-height:1}
 @media(max-width:480px){.kynesis-paypal-float{right:10px;bottom:12px;padding:11px 14px;font-size:12px}}
 @media(hover:hover){.kynesis-paypal-float:hover{filter:brightness(1.15);transform:translateY(-1px)}}
+.series-oneclick-play{position:absolute;z-index:7;left:50%;top:50%;transform:translate(-50%,-50%);padding:13px 22px;border:1px solid #e6bd72;border-radius:999px;background:linear-gradient(110deg,#382315,#17100d);color:#ffe3ae;font:700 14px Inter,Arial,sans-serif;box-shadow:0 8px 28px #0009;cursor:pointer}.series-oneclick-play[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -29,6 +30,7 @@
 <div class="series-watch-screen" id="seriesWatchScreen">
 <iframe id="seriesFrame" src="about:blank" title="Reproductor de episodios KYNESIS" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen webkitallowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 <span class="series-player-watermark" aria-hidden="true">kinesis_dnx</span>
+ <button id="seriesOneClickPlay" class="series-oneclick-play" type="button" hidden>▶ Reproducir episodio</button>
 <div id="seriesNavControls" class="series-nav-controls" aria-label="Navegación de episodios">
 <button id="screenPreviousEpisode" class="series-nav-button series-nav-previous" type="button" aria-label="Episodio anterior">⏮ <span>Anterior</span></button>
 <button id="screenNextEpisode" class="series-nav-button series-nav-next" type="button" aria-label="Episodio siguiente"><span>Siguiente</span> ⏭</button>
@@ -47,7 +49,7 @@
  const params=new URLSearchParams(location.search),id=params.get("id");
  const loading=document.getElementById("seriesLoading"),content=document.getElementById("seriesContent"),error=document.getElementById("seriesError");
  const select=document.getElementById("seasonSelect"),list=document.getElementById("episodeList"),frame=document.getElementById("seriesFrame"),screen=document.getElementById("seriesWatchScreen");
- let show=null,currentSeason=0,currentEpisode=0,seasonEpisodes=[];
+ let show=null,currentSeason=0,currentEpisode=0,seasonEpisodes=[],cineflixReady=false;const oneClickPlay=document.getElementById("seriesOneClickPlay");
  const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  function fail(){loading.hidden=true;error.hidden=false;}
  function seasons(){return Array.isArray(show.temporadas)?show.temporadas:[];}
@@ -65,8 +67,8 @@
   const ep=seasonEpisodes.find(x=>Number(x.numero)===Number(number));if(!ep)return;
   currentEpisode=Number(ep.numero);
   const base="https://cineflix.click/embed/tv/"+encodeURIComponent(show.tmdbId)+"/"+currentSeason+"/"+currentEpisode;
-  const qs=new URLSearchParams({lang:"es",audio:"es-419",episodes:"0",autonext:"0"});
-  frame.src=base+"?"+qs.toString();
+  const qs=new URLSearchParams({lang:"es",audio:"es-419",episodes:"0",autonext:"0",autoplay:"0"});
+  cineflixReady=false;oneClickPlay.hidden=true;frame.src=base+"?"+qs.toString();
   document.getElementById("episodeTitle").textContent="T"+String(currentSeason).padStart(2,"0")+" · E"+String(currentEpisode).padStart(2,"0")+" — "+(ep.titulo||"Episodio "+currentEpisode);
   renderSeason();
   history.replaceState(null,"",location.pathname+"?id="+encodeURIComponent(show.id)+"&s="+currentSeason+"&e="+currentEpisode);
@@ -108,7 +110,8 @@
  });
  document.addEventListener("fullscreenchange",()=>{const active=document.fullscreenElement===screen;screen.classList.toggle("is-fullscreen",active);if(active)showNav();else{clearTimeout(navHideTimer);screen.classList.remove("show-nav");}});
 
- window.addEventListener("message",e=>{if(e.origin!=="https://cineflix.click")return;const m=e.data;if(m?.source!=="cineflix-embed"||m.event!=="episodechange")return;const s=Number(m.media?.season),ep=Number(m.media?.episode);if(s&&ep&&s===currentSeason){currentEpisode=ep;renderSeason();}});
+ oneClickPlay.addEventListener("click",()=>{if(!cineflixReady||!frame.contentWindow)return;frame.contentWindow.postMessage({source:"cineflix-embed",version:1,command:"play"},"https://cineflix.click");oneClickPlay.hidden=true;});
+  window.addEventListener("message",e=>{if(e.origin!=="https://cineflix.click"||e.source!==frame.contentWindow)return;const m=e.data;if(m?.source!=="cineflix-embed")return;if(m.event==="ready"){cineflixReady=true;oneClickPlay.hidden=false;oneClickPlay.textContent="▶ Reproducir episodio";}else if(m.event==="playing"){oneClickPlay.hidden=true;}else if(m.event==="error"){oneClickPlay.hidden=false;oneClickPlay.textContent="↻ Intentar reproducir";}else if(m.event==="episodechange"){const s=Number(m.media?.season),ep=Number(m.media?.episode);if(s&&ep&&s===currentSeason){currentEpisode=ep;renderSeason();}}});
  document.getElementById("year").textContent=new Date().getFullYear();
  fetch("catalogos/series.json?nocache="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(data=>{
   show=Array.isArray(data)?data.find(x=>String(x.id)===String(id)):null;if(!show||!show.tmdbId)throw Error("Serie no encontrada");
