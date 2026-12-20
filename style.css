@@ -464,5 +464,5 @@ body::after{
 
 
 
-/* Separar el acceso Analytics del campo de búsqueda en móviles */
-@media(max-width:760px){html body #kynesisAnalyticsAccess{top:max(92px,calc(env(safe-area-inset-top) + 92px))!important;right:8px!important}}
+/* Mantener Analytics debajo de la cabecera y separado de la búsqueda en móviles */
+@media(max-width:760px){html body #kynesisAnalyticsAccess{top:max(148px,calc(env(safe-area-inset-top) + 148px))!important;right:8px!important;left:auto!important}}
