@@ -12,10 +12,11 @@
 
 
 <style>
-.kynesis-paypal-float{position:fixed;right:16px;bottom:18px;z-index:99990;display:inline-flex;align-items:center;justify-content:center;gap:9px;max-width:calc(100vw - 32px);padding:12px 17px;border:1px solid #e6bd72;border-radius:999px;background:linear-gradient(110deg,#382315,#17100d);box-shadow:0 4px 22px #0009;color:#ffe3ae;text-decoration:none;font:700 13px/1.2 Inter,Arial,sans-serif;letter-spacing:.1px;touch-action:manipulation}
-.kynesis-paypal-float span{font-size:20px;line-height:1}
-@media(max-width:480px){.kynesis-paypal-float{right:10px;bottom:12px;padding:11px 14px;font-size:12px}}
-@media(hover:hover){.kynesis-paypal-float:hover{filter:brightness(1.15);transform:translateY(-1px)}}
+.kynesis-paypal-float{position:fixed;right:14px;top:calc(14px + env(safe-area-inset-top));z-index:6;display:inline-flex;align-items:center;justify-content:center;gap:8px;max-width:calc(100vw - 28px);padding:9px 13px;border:1px solid #e6bd72;border-radius:999px;background:linear-gradient(110deg,#382315,#17100d);box-shadow:0 4px 22px #0009;color:#ffe3ae;text-decoration:none;font:700 11px/1.2 Inter,Arial,sans-serif;letter-spacing:.1px;touch-action:manipulation}
+.kynesis-paypal-float span{font-size:17px;line-height:1}
+@media(max-width:600px){.kynesis-paypal-float{right:10px;top:calc(58px + env(safe-area-inset-top));padding:8px 10px;font-size:10px}}
+body:has(.stage:fullscreen) .kynesis-paypal-float,body:has(.stage:-webkit-full-screen) .kynesis-paypal-float{display:none}
+@media(orientation:landscape) and (max-height:500px){.kynesis-paypal-float{top:8px;right:8px;padding:6px 9px;font-size:9px}}
 </style>
 </head>
 <body>
@@ -97,8 +98,12 @@
  const sharp=document.getElementById('sharpness'),contrast=document.getElementById('contrast'),saturation=document.getElementById('saturation'),hue=document.getElementById('hue');
  function setImage(){const s=Number(sharp.value),c=Number(contrast.value),sat=Number(saturation.value),h=Number(hue.value),k=s/125;document.getElementById('sharpKernel').setAttribute('kernelMatrix',`0 ${-k} 0 ${-k} ${1+4*k} ${-k} 0 ${-k} 0`);stage.style.setProperty('--contrast',c/100);stage.style.setProperty('--saturation',sat/100);stage.style.setProperty('--hue',h+'deg');video.style.filter=`url(#sharpnessFilter) brightness(1) contrast(var(--contrast,1)) saturate(var(--saturation,1)) hue-rotate(var(--hue,0deg))`;document.getElementById('sharpnessValue').value=s;document.getElementById('contrastValue').value=c+'%';document.getElementById('saturationValue').value=sat+'%';document.getElementById('hueValue').value=h+'°';}
  [sharp,contrast,saturation,hue].forEach(el=>el.addEventListener('input',()=>{setImage();clearTimeout(settingsTimer);settingsTimer=setTimeout(()=>{settingsOverlay.hidden=true;resetHide()},6500)}));
- document.getElementById('fullscreenBtn').onclick=async()=>{try{if(!document.fullscreenElement){await stage.requestFullscreen();}else await document.exitFullscreen()}catch(e){if(video.webkitEnterFullscreen)video.webkitEnterFullscreen()}resetHide()};
- stage.addEventListener('click',e=>{if(e.target.closest('button,.drawer,.settings'))return;if(!uiVisible){resetHide();return;}if(!channelOverlay.hidden||!settingsOverlay.hidden)return;hideUI()});stage.addEventListener('touchend',e=>{if(e.target.closest('button,.drawer,.settings'))return;const now=Date.now();if(now-lastTap<350){resetHide()}lastTap=now},{passive:true});
+ async function toggleStageFullscreen(){try{if(!document.fullscreenElement){if(stage.requestFullscreen)await stage.requestFullscreen();else if(video.webkitEnterFullscreen)video.webkitEnterFullscreen()}else await document.exitFullscreen()}catch(e){if(video.webkitEnterFullscreen)video.webkitEnterFullscreen()}resetHide()}
+ document.getElementById('fullscreenBtn').onclick=toggleStageFullscreen;
+ let touchStartX=0,touchStartY=0,lastVideoTap=0,suppressStageClick=false;
+ stage.addEventListener('touchstart',e=>{if(e.touches.length!==1||e.target.closest('button,.drawer,.settings,.kynesis-paypal-float'))return;touchStartX=e.touches[0].clientX;touchStartY=e.touches[0].clientY},{passive:true});
+ stage.addEventListener('touchend',e=>{if(e.changedTouches.length!==1||e.target.closest('button,.drawer,.settings,.kynesis-paypal-float'))return;const dx=e.changedTouches[0].clientX-touchStartX,dy=e.changedTouches[0].clientY-touchStartY;if(Math.abs(dy)>55&&Math.abs(dy)>Math.abs(dx)*1.2){suppressStageClick=true;lastVideoTap=0;if(dy<0)playChannel(current+1);else playChannel(current-1);return}if(Math.abs(dx)<24&&Math.abs(dy)<24){const now=Date.now();if(now-lastVideoTap<320){suppressStageClick=true;lastVideoTap=0;toggleStageFullscreen()}else lastVideoTap=now}},{passive:true});
+ stage.addEventListener('click',e=>{if(e.target.closest('button,.drawer,.settings,.kynesis-paypal-float'))return;if(suppressStageClick){suppressStageClick=false;return}if(!uiVisible){resetHide();return;}if(!channelOverlay.hidden||!settingsOverlay.hidden)return;hideUI()});
  document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')playChannel(current+1);if(e.key==='ArrowLeft')playChannel(current-1);if(e.key==='ArrowUp'){video.volume=Math.min(1,video.volume+.05);resetHide()}if(e.key==='ArrowDown'){video.volume=Math.max(0,video.volume-.05);resetHide()}if(e.key==='Escape')closePanels();if(e.key===' '){e.preventDefault();if(video.paused){userPaused=false;video.play().catch(()=>{})}else{userPaused=true;clearTimeout(recoveryTimer);recoveryTimer=null;video.pause()}resetHide()}});
  document.addEventListener('fullscreenchange',()=>{document.getElementById('fullscreenBtn').innerHTML=document.fullscreenElement?'<i class="fa-solid fa-compress"></i>':'<i class="fa-solid fa-expand"></i>';resetHide()});
  fetch(PLAYLIST,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(text=>{channels=parseM3U(text);if(!channels.length)throw new Error('La lista no contiene canales reproducibles.');renderChannels();playChannel(0)}).catch(err=>{showStatus('No se pudo cargar la lista M3U. Verifica tu conexión o intenta más tarde.');console.error('KYNESIS IPTV:',err)});
