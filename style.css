@@ -465,4 +465,4 @@ body::after{
 
 
 /* Mantener Analytics debajo de la cabecera y separado de la búsqueda en móviles */
-@media(max-width:760px){html body #kynesisAnalyticsAccess{top:max(350px,calc(env(safe-area-inset-top) + 350px))!important;right:8px!important;left:auto!important}}
+@media(max-width:760px){html body #kynesisAnalyticsAccess{top:max(100px,calc(env(safe-area-inset-top) + 100px))!important;right:8px!important;left:auto!important}}
