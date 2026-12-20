@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#100d0c">
   <meta name="robots" content="index,follow">
   <title>KYNESIS PLAYER</title>
-  <link rel="stylesheet" href="style.css?v=20261219-cineflix-startfix1">
+  <link rel="stylesheet" href="style.css?v=20261219-cineflix-oneclick1">
   <script>
     (() => {
       const ua = navigator.userAgent || "";
@@ -70,6 +70,9 @@
     .is-tv .kup-stage{width:60%;margin-inline:auto}
     .kup-watermark{position:absolute;left:12px;bottom:12px;z-index:7;padding:5px 8px;border-radius:5px;background:rgba(0,0,0,.38);color:rgba(255,255,255,.72);font:600 11px/1.2 Inter,Arial,sans-serif;letter-spacing:.5px;text-shadow:0 1px 3px #000;pointer-events:none;user-select:none}\n    .kup-stage:fullscreen .kup-watermark,.kup-stage:-webkit-full-screen .kup-watermark{left:max(16px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom))}\n    .kup-stage iframe{outline:none}
     .kup-stage iframe:focus{outline:2px solid #e6b96d;outline-offset:-2px}
+    .kup-oneclick-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:6;border:1px solid #f0c477;border-radius:999px;padding:14px 24px;background:rgba(18,13,10,.94);color:#ffe0a0;font:700 15px Inter,Arial,sans-serif;box-shadow:0 5px 24px #000b;cursor:pointer;touch-action:manipulation}
+    .kup-oneclick-play[hidden]{display:none!important}
+    .kup-oneclick-play:active{transform:translate(-50%,-50%) scale(.97)}
     .kup-stage:fullscreen,.kup-stage:-webkit-full-screen{width:100%;margin:0}
     @media(max-width:600px){.kup-stage{width:100%}}
   </style>
@@ -307,8 +310,40 @@
             activeEmbedUrl=embedUrl;
             const directLink=document.getElementById('directPlayerLink');
             if(directLink){directLink.href=embedUrl;directLink.target='_self';directLink.setAttribute('aria-label','Abrir el reproductor del proveedor directamente, recomendado para televisores');}
-            frame.src=embedUrl;
             const host=new URL(embedUrl).hostname.toLowerCase();
+            if(host==='cineflix.click'||host.endsWith('.cineflix.click')){
+              const oneClickButton=document.createElement('button');
+              oneClickButton.type='button';
+              oneClickButton.className='kup-oneclick-play';
+              oneClickButton.textContent='▶  Reproducir';
+              oneClickButton.hidden=true;
+              oneClickButton.setAttribute('aria-label','Iniciar reproducción con un clic');
+              playerStage.appendChild(oneClickButton);
+              let cineflixReady=false;
+              const onCineflixMessage=event=>{
+                if(event.origin!=='https://cineflix.click'||event.source!==frame.contentWindow)return;
+                const message=event.data;
+                if(!message||message.source!=='cineflix-embed')return;
+                if(message.event==='ready'){
+                  cineflixReady=true;
+                  oneClickButton.hidden=false;
+                }else if(message.event==='playing'){
+                  oneClickButton.hidden=true;
+                  if(status)status.textContent='Reproduciendo mediante CineFlix';
+                }else if(message.event==='error'){
+                  oneClickButton.hidden=false;
+                  if(status)status.textContent='CineFlix: '+(message.data?.message||'No se pudo iniciar la reproducción');
+                }
+              };
+              window.addEventListener('message',onCineflixMessage);
+              oneClickButton.addEventListener('click',()=>{
+                if(!cineflixReady)return;
+                frame.contentWindow.postMessage({source:'cineflix-embed',version:1,command:'play'},'https://cineflix.click');
+                oneClickButton.hidden=true;
+                if(status)status.textContent='Enviando orden de reproducción…';
+              });
+            }
+            frame.src=embedUrl;
             if(host.includes('youtube')||host==='youtu.be'){
               status.textContent='Reproduciendo mediante YouTube';
               engine.textContent='YouTube Embed';
