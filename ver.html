@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#100d0c">
   <meta name="robots" content="index,follow">
   <title>KYNESIS PLAYER</title>
-  <link rel="stylesheet" href="style.css?v=20261216-tvplayerfix1">
+  <link rel="stylesheet" href="style.css?v=20261219-cineflix-startfix1">
   <script>
     (() => {
       const ua = navigator.userAgent || "";
@@ -301,12 +301,9 @@
             const engine=document.getElementById('playerEngine');
             let embedUrl=normalizeEmbedUrl(source);
             if(!embedUrl)throw new Error('El enlace de reproducción no es válido.');
-            /* CineFlix: iniciar la resolución de fuentes al cargar el iframe para que el primer toque encuentre el reproductor listo. */
-            const providerUrl=new URL(embedUrl);
-            if(providerUrl.hostname==='cineflix.click'||providerUrl.hostname.endsWith('.cineflix.click')){
-              providerUrl.searchParams.set('autoplay','1');
-              embedUrl=providerUrl.href;
-            }
+            /* No forzar autoplay en CineFlix: el proveedor espera el clic del usuario
+               cuando autoplay no está configurado. Así evitamos iniciar el flujo
+               de anuncios/reproducción automáticamente al cargar el iframe. */
             activeEmbedUrl=embedUrl;
             const directLink=document.getElementById('directPlayerLink');
             if(directLink){directLink.href=embedUrl;directLink.target='_self';directLink.setAttribute('aria-label','Abrir el reproductor del proveedor directamente, recomendado para televisores');}
