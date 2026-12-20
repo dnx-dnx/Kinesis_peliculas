@@ -81,8 +81,13 @@
   const {all,index}=episodePosition();
   const previous=document.getElementById("previousEpisode");
   const next=document.getElementById("nextEpisode");
-  if(previous)previous.disabled=index<=0;
-  if(next)next.disabled=index<0||index>=all.length-1;
+  const screenPrevious=document.getElementById("screenPreviousEpisode");
+   const screenNext=document.getElementById("screenNextEpisode");
+   const atStart=index<=0,atEnd=index<0||index>=all.length-1;
+   if(previous)previous.disabled=atStart;
+   if(next)next.disabled=atEnd;
+   if(screenPrevious)screenPrevious.disabled=atStart;
+   if(screenNext)screenNext.disabled=atEnd;
  }
  function move(delta){
   const {all,index}=episodePosition();
@@ -92,10 +97,10 @@
   playEpisode(target.episode);
  }
  const nav=document.getElementById("seriesNavControls");let navHideTimer=null;
- function showNav(){if(!document.fullscreenElement)return;screen.classList.add("show-nav");clearTimeout(navHideTimer);navHideTimer=setTimeout(()=>screen.classList.remove("show-nav"),3200);}
+ function showNav(){screen.classList.add("show-nav");clearTimeout(navHideTimer);navHideTimer=setTimeout(()=>screen.classList.remove("show-nav"),3200);}
  document.getElementById("screenPreviousEpisode").addEventListener("click",e=>{e.stopPropagation();move(-1);showNav();});
  document.getElementById("screenNextEpisode").addEventListener("click",e=>{e.stopPropagation();move(1);showNav();});
- screen.addEventListener("click",e=>{if(document.fullscreenElement&&e.target!==frame&&!nav.contains(e.target))showNav();});
+ screen.addEventListener("click",e=>{if(e.target!==frame&&!nav.contains(e.target))showNav();});
  screen.addEventListener("touchstart",e=>{if(document.fullscreenElement&&e.target!==frame&&!nav.contains(e.target))showNav();},{passive:true});
  document.getElementById("previousEpisode").addEventListener("click",()=>move(-1));
  document.getElementById("nextEpisode").addEventListener("click",()=>move(1));
