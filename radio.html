@@ -31,6 +31,13 @@
 .radio-actions button.recording{background:#8d241f;border-color:#f06c60;color:#fff;animation:radioRecPulse 1.4s infinite}@keyframes radioRecPulse{50%{box-shadow:0 0 0 4px #f06c6033}}
 </style><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/kynesis.svg" type="image/svg+xml"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="KYNESIS">
 
+
+<style>
+.kynesis-paypal-float{position:fixed;right:16px;bottom:18px;z-index:99990;display:inline-flex;align-items:center;justify-content:center;gap:9px;max-width:calc(100vw - 32px);padding:12px 17px;border:1px solid #e6bd72;border-radius:999px;background:linear-gradient(110deg,#382315,#17100d);box-shadow:0 4px 22px #0009;color:#ffe3ae;text-decoration:none;font:700 13px/1.2 Inter,Arial,sans-serif;letter-spacing:.1px;touch-action:manipulation}
+.kynesis-paypal-float span{font-size:20px;line-height:1}
+@media(max-width:480px){.kynesis-paypal-float{right:10px;bottom:12px;padding:11px 14px;font-size:12px}}
+@media(hover:hover){.kynesis-paypal-float:hover{filter:brightness(1.15);transform:translateY(-1px)}}
+</style>
 </head>
 <body>
 <header class="topbar"><a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><nav class="main-nav"><a href="./">Inicio</a><a href="en-vivo.html">TV Mundo</a><a href="listas.html">TV en Latino</a><a class="active" href="radio.html">Radio</a></nav></header>
@@ -38,7 +45,7 @@
 <a class="back-link" href="./">← Volver a KYNESIS</a>
 <section class="radio-hero"><p class="eyebrow">KYNESIS · AUDIO EN DIRECTO</p><h1>Radio online</h1><p>Escucha emisoras en directo desde un reproductor integrado de KYNESIS. Selecciona una colección M3U y después elige la estación que quieras reproducir.</p></section>
 <div class="radio-layout">
-<section class="radio-player">
+<section class="radio-player" style="position:relative"><span class="radio-watermark" aria-hidden="true" style="display:block;margin-top:12px;text-align:left;color:rgba(255,255,255,.48);font:600 11px/1.2 Inter,Arial,sans-serif;letter-spacing:.5px">kinesis_dnx</span>
 <div class="radio-now"><div class="radio-art">♫</div><div><small>REPRODUCIENDO AHORA</small><h2 id="nowTitle">Selecciona una emisora</h2><p id="nowSubtitle">KYNESIS Radio Player</p></div></div>
 <audio id="radioAudio" preload="auto" playsinline></audio>
 <div class="radio-actions"><button id="prevStation" type="button" disabled>⏮ Anterior</button><button class="primary" id="playPause" type="button" disabled>▶ Reproducir</button><button id="stopRadio" type="button">■ Detener</button><button id="nextStation" type="button" disabled>⏭ Siguiente</button><button id="recordRadio" type="button" disabled>● REC</button></div><div id="recordStatus" class="radio-status" role="status" aria-live="polite">La grabación se guardará temporalmente durante la captura y se descargará al finalizar.</div>
@@ -322,4 +329,5 @@
 })();
 </script>
   <script src="analytics.js?v=2" defer></script>
+<a class="kynesis-paypal-float" href="https://www.paypal.com/donate/?business=danny941117%40gmail.com&amp;currency_code=USD&amp;item_name=Apoyo%20a%20KYNESIS" target="_blank" rel="noopener noreferrer" aria-label="Apoyar a KYNESIS con PayPal"><span aria-hidden="true">♡</span> Apoya a KYNESIS · PayPal</a>
 </body></html>
