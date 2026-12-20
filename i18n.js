@@ -21,4 +21,5 @@ let selector=document.getElementById("kynesisLanguage");if(selector)selector.val
 }
 function install(){const header=document.querySelector(".topbar");if(header&&!document.getElementById("kynesisLanguage")){const select=document.createElement("select");select.id="kynesisLanguage";select.setAttribute("aria-label","Language / Idioma");select.style.cssText="margin-left:12px;max-width:118px;padding:7px 8px;border:1px solid #ffffff35;border-radius:8px;background:#17131a;color:#fff;font:600 12px system-ui;";for(const [code,name] of Object.entries(names)){const o=document.createElement("option");o.value=code;o.textContent=name;select.append(o);}select.addEventListener("change",()=>{current=select.value;localStorage.setItem("kynesis-language",current);location.reload();});header.append(select);}apply();}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",install,{once:true});else install();
+new MutationObserver(()=>apply()).observe(document.body,{childList:true,subtree:true});
 })();
