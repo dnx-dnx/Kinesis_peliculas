@@ -67,7 +67,7 @@
   const ep=seasonEpisodes.find(x=>Number(x.numero)===Number(number));if(!ep)return;
   currentEpisode=Number(ep.numero);
   const base="https://cineflix.click/embed/tv/"+encodeURIComponent(show.tmdbId)+"/"+currentSeason+"/"+currentEpisode;
-  const qs=new URLSearchParams({lang:"es",audio:"es-419",episodes:"0",autonext:"0",autoplay:"0"});
+  const qs=new URLSearchParams({lang:"es",audio:"es-419",episodes:"0",autonext:"0",autoplay:"0",server:"14"});
   cineflixReady=false;oneClickPlay.hidden=true;frame.src=base+"?"+qs.toString();
   document.getElementById("episodeTitle").textContent="T"+String(currentSeason).padStart(2,"0")+" · E"+String(currentEpisode).padStart(2,"0")+" — "+(ep.titulo||"Episodio "+currentEpisode);
   renderSeason();
