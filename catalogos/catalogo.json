@@ -1,5 +1,24 @@
 [
   {
+    "id": "iron-man-2008-1726",
+    "titulo": "Iron Man",
+    "tituloOriginal": "Iron Man",
+    "tipo": "Película",
+    "anio": 2008,
+    "fechaEstreno": "2008-05-02",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción",
+      "Superhéroes"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1726?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1726?lang=es&audio=es-419",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
     "id": "los-4-fantasticos-primeros-pasos-2025-617126",
     "titulo": "Los 4 Fantásticos: Primeros pasos",
     "tituloOriginal": "The Fantastic 4: First Steps",
