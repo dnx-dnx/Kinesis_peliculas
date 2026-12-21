@@ -1,5 +1,25 @@
 [
   {
+    "id": "doctor-strange-multiverso-locura-2022",
+    "titulo": "Doctor Strange en el multiverso de la locura",
+    "tituloOriginal": "Doctor Strange in the Multiverse of Madness",
+    "tipo": "Película",
+    "anio": 2022,
+    "fechaEstreno": "2022-05-06",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Fantasía",
+      "Ciencia ficción",
+      "Superhéroes"
+    ],
+    "poster": "https://lumiere-a.akamaihd.net/v1/images/ds2_genavailposter_v1_june22_lg_5f1f48ac.jpeg?region=0%2C0%2C1688%2C2500",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/453395?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/453395?lang=es&audio=es-419",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
     "id": "apolo-11",
     "titulo": "Apolo 11",
     "tipo": "Película",
@@ -30,7 +50,7 @@
     "proveedor": "CineFlix",
     "url": "https://cineflix.click/ver/pelicula/211672",
     "embedUrl": "https://cineflix.click/embed/movie/211672?lang=es&audio=es-419",
-    "poster": "https://www.impawards.com/2015/posters/minions_xxlg.jpg",
+    "poster": "https://s.movieinsider.com/images/p/600/234466_m1435262415.jpg",
     "descripcion": "Desde el principio de los tiempos, los Minions han servido a los villanos más despreciables de la historia. Cuando se quedan sin amo, Kevin, Stuart y Bob emprenden un viaje para encontrar uno nuevo y salvar a su especie.",
     "nota": "Reproducción integrada mediante CineFlix. La disponibilidad depende del proveedor."
   },
