@@ -1,5 +1,24 @@
 [
   {
+    "id": "the-marvels-2023-609681",
+    "titulo": "The Marvels",
+    "tituloOriginal": "The Marvels",
+    "tipo": "Película",
+    "anio": 2023,
+    "fechaEstreno": "2023-11-10",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción",
+      "Superhéroes"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/609681?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/609681?lang=es&audio=es-419",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
     "id": "pantera-negra-2018-284054",
     "titulo": "Pantera Negra",
     "tituloOriginal": "Black Panther",
