@@ -233,7 +233,7 @@
           const animation=track.getAnimations().find(a=>a.animationName==='latestScroll');
           if(animation){
             const cycleWidth=track.scrollWidth/2;
-            if(cycleWidth>0)animation.currentTime=Math.max(0,Number(animation.currentTime||0)-(dx/cycleWidth)*duration);
+            if(cycleWidth>0){const next=Number(animation.currentTime||0)-(dx/cycleWidth)*duration;animation.currentTime=((next%duration)+duration)%duration;}
           }
           lastX=event.clientX;
         }
