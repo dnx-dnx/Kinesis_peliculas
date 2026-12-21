@@ -1,5 +1,24 @@
 [
   {
+    "id": "deadpool-wolverine-2024-533535",
+    "titulo": "Deadpool y Wolverine",
+    "tituloOriginal": "Deadpool & Wolverine",
+    "tipo": "Película",
+    "anio": 2024,
+    "fechaEstreno": "2024-07-26",
+    "generos": [
+      "Acción",
+      "Comedia",
+      "Ciencia ficción",
+      "Superhéroes"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/533535?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/533535?lang=es&audio=es-419",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
     "id": "the-marvels-2023-609681",
     "titulo": "The Marvels",
     "tituloOriginal": "The Marvels",
