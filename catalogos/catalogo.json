@@ -1,5 +1,24 @@
 [
   {
+    "id": "capitan-america-un-nuevo-mundo-2025-822119",
+    "titulo": "Capitán América: Un nuevo mundo",
+    "tituloOriginal": "Captain America: Brave New World",
+    "tipo": "Película",
+    "anio": 2025,
+    "fechaEstreno": "2025-02-14",
+    "generos": [
+      "Acción",
+      "Suspenso",
+      "Ciencia ficción",
+      "Superhéroes"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/pzIddUEMWhWzfvLI3TwxUG2wGoi.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/822119?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/822119?lang=es&audio=es-419",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
     "id": "omega-2026-1796104",
     "titulo": "Omega",
     "tituloOriginal": "Omega",
