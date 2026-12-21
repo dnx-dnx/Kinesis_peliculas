@@ -1,5 +1,24 @@
 [
   {
+    "id": "los-4-fantasticos-primeros-pasos-2025-617126",
+    "titulo": "Los 4 Fantásticos: Primeros pasos",
+    "tituloOriginal": "The Fantastic 4: First Steps",
+    "tipo": "Película",
+    "anio": 2025,
+    "fechaEstreno": "2025-07-23",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción",
+      "Superhéroes"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/617126?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/617126?lang=es&audio=es-419",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
     "id": "deadpool-wolverine-2024-533535",
     "titulo": "Deadpool y Wolverine",
     "tituloOriginal": "Deadpool & Wolverine",
