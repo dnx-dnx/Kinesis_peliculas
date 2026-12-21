@@ -1,5 +1,22 @@
 [
   {
+    "id": "omega-2026-1796104",
+    "titulo": "Omega",
+    "tituloOriginal": "Omega",
+    "tipo": "Película",
+    "anio": 2026,
+    "fechaEstreno": "2026-10-29",
+    "generos": [
+      "Aventura",
+      "Acción"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1796104?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1796104?lang=es&audio=es-419",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
     "id": "iron-man-2008-1726",
     "titulo": "Iron Man",
     "tituloOriginal": "Iron Man",
