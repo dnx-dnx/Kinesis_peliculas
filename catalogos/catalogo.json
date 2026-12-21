@@ -1,5 +1,24 @@
 [
   {
+    "id": "pantera-negra-2018-284054",
+    "titulo": "Pantera Negra",
+    "tituloOriginal": "Black Panther",
+    "tipo": "Película",
+    "anio": 2018,
+    "fechaEstreno": "2018-02-16",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Ciencia ficción",
+      "Superhéroes"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/284054?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/284054?lang=es&audio=es-419",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
     "id": "shang-chi-leyenda-diez-anillos-2021",
     "titulo": "Shang-Chi y la leyenda de los diez anillos",
     "tituloOriginal": "Shang-Chi and the Legend of the Ten Rings",
