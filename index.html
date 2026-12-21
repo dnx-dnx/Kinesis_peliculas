@@ -13,6 +13,16 @@
 </style>
 <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/kynesis.svg" type="image/svg+xml"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="KYNESIS">
 
+
+<style>
+.latest-releases{position:relative;overflow:hidden;margin:0 auto;padding:30px 0 38px;background:radial-gradient(ellipse at 50% 0%,rgba(177,119,25,.13),transparent 65%),linear-gradient(180deg,#100d0b 0%,#090807 100%);border-top:1px solid rgba(222,171,63,.16);border-bottom:1px solid rgba(222,171,63,.16)}
+.latest-heading{width:min(1180px,calc(100% - 48px));margin:0 auto 19px;display:flex;align-items:end;justify-content:space-between;gap:16px}.latest-heading .eyebrow{margin:0 0 7px;color:#d5a43d;letter-spacing:2.5px;font-size:10px}.latest-heading h2{margin:0;color:#fff0c2;font-size:clamp(21px,3vw,30px);letter-spacing:.4px}.latest-heading p:not(.eyebrow){margin:7px 0 0;color:#a99a7c;font-size:12px}.latest-live{display:flex;align-items:center;gap:7px;color:#b9a36b;font-size:9px;letter-spacing:1.2px;white-space:nowrap}.latest-live i{width:7px;height:7px;border-radius:50%;background:#e8bd43;box-shadow:0 0 10px #e8bd43}
+.latest-window{overflow:hidden;position:relative;mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}.latest-track{display:flex;width:max-content;gap:15px;padding:4px 24px;animation:latestScroll 62s linear infinite}.latest-window:hover .latest-track,.latest-window:focus-within .latest-track{animation-play-state:paused}.latest-card{display:block;position:relative;flex:0 0 clamp(112px,15vw,164px);width:clamp(112px,15vw,164px);aspect-ratio:2/3;overflow:hidden;border:1px solid rgba(222,174,67,.4);border-radius:10px;background:linear-gradient(145deg,#21190e,#090807);box-shadow:0 7px 22px #0009;transition:transform .25s,border-color .25s,box-shadow .25s;text-decoration:none}.latest-card:hover,.latest-card:focus-visible{transform:translateY(-5px);border-color:#f6d36a;box-shadow:0 0 0 2px #d9a72e44,0 12px 30px #000b;outline:none}.latest-card img{display:block;width:100%;height:100%;object-fit:cover}.latest-card:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(5,4,3,.94))}.latest-card-title{position:absolute;z-index:1;left:9px;right:9px;bottom:10px;color:#fff2cf;font-size:11px;font-weight:700;line-height:1.35;text-shadow:0 2px 5px #000;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.latest-empty{padding:20px 24px;color:#a99a7c;font-size:13px}.latest-card-placeholder{display:grid;place-items:center;width:100%;height:100%;color:#e2b94e;font:700 42px Orbitron,Arial,sans-serif;background:radial-gradient(circle,#38270d,#0b0907 68%)}
+@keyframes latestScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:600px){.latest-releases{padding:24px 0 28px}.latest-heading{width:calc(100% - 34px);margin-bottom:15px}.latest-live{font-size:8px;letter-spacing:.5px}.latest-track{gap:11px;padding-left:17px;padding-right:17px;animation-duration:48s}.latest-card{flex-basis:116px;width:116px}.latest-card-title{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.latest-track{animation:none}.latest-window{overflow-x:auto;mask-image:none}}
+</style>
+
 </head>
 <body>
   <header class="topbar">
@@ -118,6 +128,12 @@
       <div class="hero-bottom"><span>PELÍCULAS</span><span>SERIES</span><span>ANIME</span><span>UN SOLO UNIVERSO</span></div>
     </section>
 
+    
+    <section class="latest-releases" id="ultimos-estrenos" aria-label="Últimos estrenos">
+      <div class="latest-heading"><div><p class="eyebrow">DESCUBRE LO NUEVO</p><h2>Últimos estrenos</h2><p>Las 10 películas más recientes</p></div><span class="latest-live"><i></i> ACTUALIZADO DEL CATÁLOGO</span></div>
+      <div class="latest-window"><div class="latest-track" id="latestTrack" aria-live="off"></div></div>
+    </section>
+
     <section class="section" id="generos">
       <div class="section-heading"><div><p class="eyebrow">EXPLORA POR CATEGORÍA</p><h2>Géneros y universos</h2></div><p class="muted">Encuentra el tipo de historia que quieres ver.</p></div>
       <div class="genre-explorer">
@@ -184,6 +200,22 @@
     })();
   </script>
   <script src="app.js"></script>
+  <script>
+  (function(){
+    const track=document.getElementById('latestTrack');
+    if(!track)return;
+    const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    fetch('catalogos/catalogo.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('No se pudo cargar el catálogo');return r.json();}).then(items=>{
+      const recent=(Array.isArray(items)?items:[]).filter(x=>x&&x.tipo==='Película'&&x.poster&&x.id&&/^\d{4}-\d{2}-\d{2}$/.test(x.fechaEstreno||'')).sort((a,b)=>b.fechaEstreno.localeCompare(a.fechaEstreno)).slice(0,10);
+      if(!recent.length){track.innerHTML='<p class="latest-empty">Los estrenos aparecerán aquí cuando estén registrados en el catálogo.</p>';return;}
+      const card=x=>'<a class="latest-card" href="ver.html?id='+encodeURIComponent(x.id)+'" aria-label="Ver '+esc(x.titulo)+'"><img src="'+esc(x.poster)+'" alt="Póster de '+esc(x.titulo)+'" loading="lazy" decoding="async"><span class="latest-card-title">'+esc(x.titulo)+'</span></a>';
+      const cards=recent.map(card).join('');
+      track.innerHTML=cards+cards;
+      track.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{const placeholder=document.createElement('span');placeholder.className='latest-card-placeholder';placeholder.textContent='K';img.replaceWith(placeholder);},{once:true}));
+    }).catch(error=>{console.error('KYNESIS últimos estrenos:',error);track.innerHTML='<p class="latest-empty">No se pudieron cargar los estrenos en este momento.</p>';});
+  })();
+  </script>
+
   <script src="analytics.js?v=5" defer></script>
 
   <script type="module">
