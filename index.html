@@ -212,6 +212,43 @@
       const cards=recent.map(card).join('');
       track.innerHTML=cards+cards;
       track.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{const placeholder=document.createElement('span');placeholder.className='latest-card-placeholder';placeholder.textContent='K';img.replaceWith(placeholder);},{once:true}));
+      // Permitir arrastrar el carrusel con dedo o ratón sin activar accidentalmente una película.
+      const viewport=track.parentElement;
+      let pointerId=null,startX=0,lastX=0,dragged=false,suppressClick=false;
+      const duration=window.matchMedia('(max-width:600px)').matches?48000:62000;
+      viewport.style.touchAction='pan-y';
+      viewport.style.cursor='grab';
+      viewport.addEventListener('pointerdown',event=>{
+        if(event.pointerType==='mouse'&&event.button!==0)return;
+        pointerId=event.pointerId;startX=lastX=event.clientX;dragged=false;
+        track.style.animationPlayState='paused';
+        viewport.style.cursor='grabbing';
+        try{viewport.setPointerCapture(pointerId);}catch(_){}
+      });
+      viewport.addEventListener('pointermove',event=>{
+        if(pointerId!==event.pointerId)return;
+        const dx=event.clientX-lastX;
+        if(Math.abs(event.clientX-startX)>5)dragged=true;
+        if(dragged){
+          const animation=track.getAnimations().find(a=>a.animationName==='latestScroll');
+          if(animation){
+            const cycleWidth=track.scrollWidth/2;
+            if(cycleWidth>0)animation.currentTime=Math.max(0,Number(animation.currentTime||0)-(dx/cycleWidth)*duration);
+          }
+          lastX=event.clientX;
+        }
+      });
+      const finishDrag=event=>{
+        if(pointerId!==event.pointerId)return;
+        if(dragged){suppressClick=true;setTimeout(()=>{suppressClick=false;},350);}
+        pointerId=null;viewport.style.cursor='grab';
+        track.style.animationPlayState='running';
+      };
+      viewport.addEventListener('pointerup',finishDrag);
+      viewport.addEventListener('pointercancel',finishDrag);
+      viewport.addEventListener('click',event=>{
+        if(suppressClick){event.preventDefault();event.stopPropagation();suppressClick=false;}
+      },true);
     }).catch(error=>{console.error('KYNESIS últimos estrenos:',error);track.innerHTML='<p class="latest-empty">No se pudieron cargar los estrenos en este momento.</p>';});
   })();
   </script>
