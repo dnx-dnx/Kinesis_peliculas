@@ -1,5 +1,25 @@
 [
   {
+    "id": "shang-chi-leyenda-diez-anillos-2021",
+    "titulo": "Shang-Chi y la leyenda de los diez anillos",
+    "tituloOriginal": "Shang-Chi and the Legend of the Ten Rings",
+    "tipo": "Película",
+    "anio": 2021,
+    "fechaEstreno": "2021-09-03",
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Fantasía",
+      "Ciencia ficción",
+      "Artes marciales"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/1BIoJGKbXjdFDAqUEiA2VHqkK1Z.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/566525?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/566525?lang=es&audio=es-419",
+    "nota": "Reproducción integrada mediante el reproductor iframe de CineFlix. La disponibilidad debe comprobarse en el sitio publicado."
+  },
+  {
     "id": "doctor-strange-multiverso-locura-2022",
     "titulo": "Doctor Strange en el multiverso de la locura",
     "tituloOriginal": "Doctor Strange in the Multiverse of Madness",
