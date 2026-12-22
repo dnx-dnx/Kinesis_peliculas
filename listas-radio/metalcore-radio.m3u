@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 group-title="metalcore",ChroniX Radio Metalcore
+http://usa17.fastcast4u.com:5508/stream
+#EXTINF:-1 group-title="metalcore",Nu Metal Radio
+http://stream.revma.ihrhls.com/zc9483/hls.m3u8
+#EXTINF:-1 group-title="metalcore",CORE Radio!
+http://194.58.97.117:8000/coreradio
+#EXTINF:-1 group-title="metalcore",Radio BOB - Nu Metal (mp3 192)
+https://streams.radiobob.de/numetal/mp3-192/
+#EXTINF:-1 group-title="metalcore",Radio BOB - Nu Metal (aac 64)
+https://streams.radiobob.de/numetal/aac-64/
+#EXTINF:-1 group-title="metalcore",Metalcore
+https://metalcore.stream.laut.fm/metalcore
