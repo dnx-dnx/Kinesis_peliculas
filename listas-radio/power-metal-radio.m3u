@@ -1,2 +1,17 @@
 #EXTM3U
-
+#EXTINF:-1 group-title="power metal",RADIO BOB! BOBs Wacken Nonstop (192kbit)
+http://streams.radiobob.de/bob-wacken/mp3-192/streams.radiobob.de/
+#EXTINF:-1 group-title="power metal",RauteMusik Wacken Radio
+http://wackenradio-high.rautemusik.fm/
+#EXTINF:-1 group-title="power metal",夜愿电台Nightwish Radio
+https://stream.zeno.fm/98wt67yfky8uv
+#EXTINF:-1 group-title="power metal",Radio BOB! Wacken Nonstop
+http://streams.radiobob.de/bob-wacken/mp3-192/radiode/
+#EXTINF:-1 group-title="power metal",RadioBOB Wacken (64 kbps AAC)
+http://streams.radiobob.de/bob-wacken/aac-64/mediaplayer
+#EXTINF:-1 group-title="power metal",METAL ONLY - http://www.metal-only.de,METAL ONLY - http://www.metal-only.de - 24h Black Death Heavy Metal Rock und mehr!
+https://metal-only.sp.radio.fm/stream
+#EXTINF:-1 group-title="power metal",RADIO BOB! Wacken Radio
+http://streams.radiobob.de/bob-wacken/mp3-192/mediaplayer
+#EXTINF:-1 group-title="power metal",METAL ONLY - https://www.metal-only.de,METAL ONLY - http://www.metal-only.de - 24h Black Death Heavy Metal Rock und mehr
+https://metalonly.sp.radio.fm/stream
