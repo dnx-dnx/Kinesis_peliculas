@@ -154,6 +154,21 @@
       const params=new URLSearchParams(location.search);
       const id=params.get('id');
       let finished=false;
+      const CONTENT_ANALYTICS_ENDPOINT='https://qwjkwynnmsdpaqokrzal.supabase.co/functions/v1/kinesis-content-analytics';
+      function analyticsId(key){
+        try{let value=localStorage.getItem(key);if(!value){value=crypto.randomUUID();localStorage.setItem(key,value);}return value;}catch(_){return null;}
+      }
+      const contentVisitorId=analyticsId('kynesis_visitor_id_v1');
+      let contentSessionId=null;
+      try{contentSessionId=sessionStorage.getItem('kynesis_content_session_v1');if(!contentSessionId){contentSessionId=crypto.randomUUID();sessionStorage.setItem('kynesis_content_session_v1',contentSessionId);}}catch(_){}
+      function trackContentEvent(eventType,movie,provider){
+        if(!contentVisitorId||!contentSessionId||!movie)return;
+        fetch(CONTENT_ANALYTICS_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+          action:'track',visitorId:contentVisitorId,sessionId:contentSessionId,eventType,
+          contentId:String(movie.id),title:String(movie.titulo||'Sin título'),
+          contentType:String(movie.tipo||'Otro'),provider:String(provider||movie.proveedor||'unknown')
+        }),cache:'no-store',credentials:'omit',keepalive:true}).catch(()=>{});
+      }
 
       function showFailure(message){
         if(finished)return;
@@ -290,6 +305,7 @@
         const source=movie&&(movie.embedUrl||movie.url);
         if(!movie||!source){showFailure('No encontramos esta película o todavía no tiene un enlace de reproducción.');return;}
 
+        trackContentEvent('detail_view',movie,movie.proveedor||'unknown');
         document.title=(movie.titulo||'KYNESIS Player')+' | KYNESIS';
         document.getElementById('movieTitle').textContent=movie.titulo||'Sin título';
         document.getElementById('movieMeta').textContent=[movie.anio,(movie.generos||[]).join(' · ')].filter(Boolean).join('  |  ');
@@ -324,6 +340,7 @@
                de anuncios/reproducción automáticamente al cargar el iframe. */
             const host=new URL(embedUrl).hostname.toLowerCase();
             activeEmbedUrl=embedUrl;
+            trackContentEvent('player_opened',movie,host);
             const directLink=document.getElementById('directPlayerLink');
             if(directLink){directLink.href=embedUrl;directLink.target='_self';directLink.setAttribute('aria-label','Abrir el reproductor del proveedor directamente, recomendado para televisores');}
             if(host==='cineflix.click'||host.endsWith('.cineflix.click')){
@@ -343,6 +360,7 @@
                   cineflixReady=true;
                   oneClickButton.hidden=false;
                 }else if(message.event==='playing'){
+                  trackContentEvent('playback_started',movie,'CineFlix');
                   oneClickButton.hidden=true;
                   if(status)status.textContent='Reproduciendo mediante CineFlix';
                 }else if(message.event==='error'){
