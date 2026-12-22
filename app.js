@@ -156,7 +156,29 @@ if(seriesNavLink)seriesNavLink.addEventListener("click",e=>{
   renderCatalog();
   document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});
 });
-searchInput.addEventListener("input",renderCatalog);
+let searchAnalyticsTimer=null;
+let lastTrackedSearch="";
+function trackCatalogSearch(rawTerm){
+  const term=String(rawTerm||"").trim().toLocaleLowerCase("es").replace(/\\s+/g," ").slice(0,80);
+  if(term.length<2||term===lastTrackedSearch)return;
+  lastTrackedSearch=term;
+  try{
+    const visitorId=localStorage.getItem("kynesis_visitor_id_v1");
+    if(!visitorId)return;
+    let sessionId=sessionStorage.getItem("kynesis_content_session_v1");
+    if(!sessionId){sessionId=crypto.randomUUID();sessionStorage.setItem("kynesis_content_session_v1",sessionId);}
+    fetch("https://qwjkwynnmsdpaqokrzal.supabase.co/functions/v1/kinesis-content-analytics",{
+      method:"POST",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({action:"track",visitorId,sessionId,eventType:"search_query",contentId:"search",title:term,contentType:"Otro",provider:"catalog-search"}),
+      cache:"no-store",credentials:"omit",keepalive:true
+    }).catch(()=>{});
+  }catch(_){}
+}
+searchInput.addEventListener("input",()=>{
+  renderCatalog();
+  if(searchAnalyticsTimer)clearTimeout(searchAnalyticsTimer);
+  searchAnalyticsTimer=setTimeout(()=>trackCatalogSearch(searchInput.value),900);
+});
 document.querySelectorAll(".filter-chip").forEach(btn=>btn.addEventListener("click",()=>{
   activeType=btn.dataset.filter;
   activeGenre="Todos";
