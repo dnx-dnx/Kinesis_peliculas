@@ -9,12 +9,16 @@ https://streaming.exclusive.radio/er/ironmaiden/icecast.audio
 https://streaming.exclusive.radio/er/blacksabbath/icecast.audio
 #EXTINF:-1 group-title="heavy metal",ROCKANTENNE Heavy Metal (64 kbps AAC)
 http://mp3channels.webradio.rockantenne.de/heavy-metal.aac
+#EXTINF:-1 group-title="heavy metal",Metal Heart
+http://fr.radio-streamhosting.com:8000/metalheartradio64aac
 #EXTINF:-1 group-title="heavy metal",Radio Heavy Metal
 https://manager7.streamradio.fr:1435/stream
+#EXTINF:-1 group-title="heavy metal",Power FM - Rock FM
+http://s39.myradiostream.com:11590/listen/;.mp3
 #EXTINF:-1 group-title="heavy metal",Rock Antenne Heavy Metal
 https://stream.rockantenne.de/heavy-metal/stream/aacp
-#EXTINF:-1 group-title="heavy metal",Exclusively Led Zeppelin - Only Hits
-https://streaming.exclusive.radio/er-app/ledzeppelinhits/icecast.audio
+#EXTINF:-1 group-title="heavy metal",HardRadio [MP3]
+http://144.217.29.205/
 #EXTINF:-1 group-title="heavy metal",Hard Rock Radio FM
 http://67.249.184.45:8015/
 #EXTINF:-1 group-title="heavy metal",Begoodradio.com 80s metal
@@ -23,12 +27,18 @@ https://bigrradio.cdnstream1.com/5212_128
 https://streaming.exclusive.radio/er/deeppurple/icecast.audio
 #EXTINF:-1 group-title="heavy metal",rockfm.ru heavy
 https://jfm1.hostingradio.ru:14536/metal.mp3
+#EXTINF:-1 group-title="heavy metal",ROCK FM Classic Rock
+https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?
 #EXTINF:-1 group-title="heavy metal",RadioBOB Metallica (64 kbps AAC)
 http://streams.radiobob.de/metallica/aac-64/mediaplayer/
+#EXTINF:-1 group-title="heavy metal",Metal Invasion Radio
+https://radio.metal-invasion.fr/radio/8000/stream96
 #EXTINF:-1 group-title="heavy metal",Radio Maximum - Heavy 80s
 https://maximum80.hostingradio.ru/max8096.aacp
 #EXTINF:-1 group-title="heavy metal",Virgin Radio Rockstar: Guns N' Roses
 http://icy.unitedradio.it/um1029.mp3
+#EXTINF:-1 group-title="heavy metal",ROCK FM METAL
+http://stream.regenbogen2.de/metal/mp3-128
 #EXTINF:-1 group-title="heavy metal",- 0 N - Heavy Metal on Radio
 https://0n-heavymetal.radionetz.de/0n-heavymetal.mp3
 #EXTINF:-1 group-title="heavy metal",Rock Antenne Gothic
@@ -43,8 +53,12 @@ http://stream.rockantenne.de/modern-rock/stream/mp3
 http://stream.regenbogen2.de/metallica/mp3-128
 #EXTINF:-1 group-title="heavy metal",Thrash Heavy Metal - Caprice Radio
 http://213.141.131.10:8000/thrashheavy
+#EXTINF:-1 group-title="heavy metal",HardRadio [AAC+]
+http://3634.cloudrad.io/stream/3//hardradio4.aac
 #EXTINF:-1 group-title="heavy metal",Radio RMF Hard and Heavy
 http://31.192.216.10/HARDHEAVY
+#EXTINF:-1 group-title="heavy metal",Rock FM 105.5
+https://securestream.us/radio/8050/radio.mp3
 #EXTINF:-1 group-title="heavy metal",- 0 N - Heavy Metal on Radio
 https://0n-heavymetal.radionetz.de/0n-heavymetal.aac
 #EXTINF:-1 group-title="heavy metal",80s Metal FM - BESTNETRADiO
@@ -77,6 +91,8 @@ https://metalonly.sp.radio.fm/stream
 https://radiometalon.com/radio/8000/radio.mp3
 #EXTINF:-1 group-title="heavy metal",Rock Radio Hard & Heavy SLO
 https://stream.nextmedia.si/proxy/rocks_2?mp=/stream
+#EXTINF:-1 group-title="heavy metal",Best of Rock FM - Metal
+https://bestofrockfm.stream.vip/metal/mp3-256
 #EXTINF:-1 group-title="heavy metal",Metallica
 https://stream.pcradio.app/Metallica-hi
 #EXTINF:-1 group-title="heavy metal",ROCK ANTENNE Young Stars
