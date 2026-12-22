@@ -16,6 +16,13 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
 .period-tools{display:flex;align-items:center;gap:12px;margin:18px 0;color:var(--muted);font-size:13px}.period-tools select{background:#13283a;color:#edf5ff;border:1px solid #31516b;border-radius:9px;padding:10px 12px;font:inherit}.card .metric-label+ .metric{margin-bottom:3px}#coverage{color:var(--cyan)}
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}
 @media(max-width:430px){header{padding:17px}.grid{gap:9px}.card{padding:15px}.bar-row{grid-template-columns:90px 1fr 30px;gap:7px}}
+
+.performance-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+.performance-table{margin-top:14px}.performance-table h3{font-size:14px;margin:0 0 10px;color:#dce9f8}
+.performance-empty{color:var(--muted);padding:12px 0;font-size:13px}
+.performance-kpi{border:1px solid #293b54;border-radius:12px;padding:14px;background:#0d1726}
+.performance-kpi strong{display:block;font-size:25px;margin-top:5px}
+@media(max-width:650px){.performance-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style></head>
 <body>
 <header><div class="brand"><b>◈</b> KYNESIS <span style="color:var(--muted);font-weight:500">/ ANALYTICS</span></div><a href="./">← Volver a KYNESIS</a></header>
@@ -35,6 +42,23 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
 <section class="card"><h2>Ciudades con más actividad</h2><div class="bars" id="cityBars"></div></section>
 </div>
 <section class="card" style="margin-top:16px"><h2>Actividad audiovisual</h2><p class="muted">Eventos medidos desde las fichas y señales verificables de reproducción.</p><div class="grid" style="margin:12px 0"><div><div class="metric-label">Fichas consultadas</div><div class="metric" id="contentViews">—</div></div><div><div class="metric-label">Reproductores abiertos</div><div class="metric" id="playerOpens">—</div></div><div><div class="metric-label">Inicios confirmados</div><div class="metric" id="playbackStarts">—</div></div><div><div class="metric-label">Sesiones audiovisuales</div><div class="metric" id="contentSessions">—</div></div></div><h2>Contenido más reproducido</h2><div class="table-wrap"><table><thead><tr><th>Título</th><th>Fichas</th><th>Aperturas</th><th>Inicios confirmados</th></tr></thead><tbody id="topContentRows"><tr><td colspan="4">Cargando…</td></tr></tbody></table></div><p class="muted" id="contentNote" style="font-size:12px;margin-top:12px"></p></section>
+
+<section class="card" style="margin-top:16px" id="catalogPerformance">
+ <h2>Rendimiento del catálogo</h2>
+ <p class="muted">Comparación de consultas de fichas, aperturas del reproductor, inicios confirmados y búsquedas relacionadas. Solo se consideran eventos registrados durante el período elegido.</p>
+ <div class="performance-grid">
+  <div class="performance-kpi"><div class="metric-label">Títulos en catálogo</div><strong id="catalogTotal">—</strong></div>
+  <div class="performance-kpi"><div class="metric-label">Sin consultas de ficha</div><strong id="catalogUnviewed">—</strong></div>
+  <div class="performance-kpi"><div class="metric-label">Títulos con actividad</div><strong id="catalogActive">—</strong></div>
+ </div>
+ <div class="performance-table"><h3>Mayor número de consultas</h3><div class="table-wrap"><table><thead><tr><th>Título</th><th>Consultas</th><th>Aperturas</th><th>Inicios</th><th>Apertura/consulta</th><th>Inicio/apertura</th></tr></thead><tbody id="catalogTopRows"><tr><td colspan="6">Cargando…</td></tr></tbody></table></div></div>
+ <div class="two" style="margin-top:16px">
+  <div class="performance-table"><h3>Sin consultas de ficha</h3><p class="muted" style="font-size:12px">Títulos del catálogo que no registran visitas a su ficha en el período. Se muestra el interés de búsqueda cuando coincide con el título.</p><div class="table-wrap"><table><thead><tr><th>Título</th><th>Búsquedas relacionadas</th></tr></thead><tbody id="catalogUnviewedRows"><tr><td colspan="2">Cargando…</td></tr></tbody></table></div></div>
+  <div class="performance-table"><h3>Menor actividad entre títulos consultados</h3><p class="muted" style="font-size:12px">Títulos que sí recibieron consultas, ordenados desde la menor actividad registrada.</p><div class="table-wrap"><table><thead><tr><th>Título</th><th>Consultas</th><th>Aperturas</th></tr></thead><tbody id="catalogLowRows"><tr><td colspan="3">Cargando…</td></tr></tbody></table></div></div>
+ </div>
+ <p class="muted" id="catalogPerformanceNote" style="font-size:12px;margin-top:14px"></p>
+</section>
+
 <div class="two" style="margin-top:16px"><section class="card"><h2>Búsquedas más frecuentes</h2><div class="table-wrap"><table><thead><tr><th>Término buscado</th><th>Búsquedas</th></tr></thead><tbody id="topSearchRows"><tr><td colspan="2">Cargando…</td></tr></tbody></table></div></section><section class="card"><h2>Tendencia de actividad audiovisual</h2><div class="bars" id="contentDailyBars"></div></section></div>
 <section class="card" style="margin-top:16px"><h2>Actividad diaria</h2><div class="bars" id="dailyBars"></div></section>
 <section class="card" style="margin-top:16px"><h2>Actividad reciente por ubicación</h2><div class="table-wrap"><table><thead><tr><th>Ciudad</th><th>Región</th><th>País</th><th>Fecha</th></tr></thead><tbody id="recentRows"></tbody></table></div></section>
@@ -61,6 +85,48 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
     row.append(name,track,count);root.append(row);
    });
  }
+
+ function renderRows(id,items,columns,emptyText){
+   const body=$(id);body.replaceChildren();
+   if(!items.length){const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=columns.length;td.textContent=emptyText;tr.append(td);body.append(tr);return;}
+   items.forEach(item=>{const tr=document.createElement("tr");columns.forEach(col=>{const td=document.createElement("td");td.textContent=String(col(item));tr.append(td)});body.append(tr);});
+ }
+ function normalizeTitle(value){return String(value||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("es").replace(/[^a-z0-9]+/g," ").trim();}
+ async function loadCatalogPerformance(contentData){
+   const [moviesRes,seriesRes]=await Promise.all([
+     fetch("./catalogos/catalogo.json",{cache:"no-store"}),
+     fetch("./catalogos/series.json",{cache:"no-store"})
+   ]);
+   if(!moviesRes.ok)throw new Error("No se pudo leer el catálogo de películas.");
+   const movies=await moviesRes.json(), series=seriesRes.ok?await seriesRes.json():[];
+   const catalog=[...(Array.isArray(movies)?movies:[]),...(Array.isArray(series)?series:[])];
+   const events=new Map((contentData.contentPerformance||contentData.topContent||[]).map(x=>[String(x.id),x]));
+   const searches=contentData.topSearches||[];
+   const records=catalog.map(item=>{
+     const event=events.get(String(item.id))||{views:0,playerOpens:0,starts:0};
+     const title=normalizeTitle(item.titulo);
+     const related=searches.reduce((sum,s)=>{
+       const term=normalizeTitle(s.term);
+       return sum+(term.length>=3&&(title.includes(term)||term.includes(title))?Number(s.searches||0):0);
+     },0);
+     return {id:item.id,title:item.titulo||"Sin título",views:Number(event.views||0),opens:Number(event.playerOpens||0),starts:Number(event.starts||0),searches:related};
+   });
+   const active=records.filter(x=>x.views||x.opens||x.starts);
+   const unviewed=records.filter(x=>!x.views).sort((a,b)=>b.searches-a.searches||a.title.localeCompare(b.title,"es"));
+   const top=[...records].filter(x=>x.views||x.opens||x.starts).sort((a,b)=>b.views-a.views||b.opens-a.opens||b.starts-a.starts).slice(0,20);
+   const low=records.filter(x=>x.views||x.opens||x.starts).sort((a,b)=>a.views-b.views||a.opens-b.opens||a.starts-b.starts).slice(0,12);
+   $("catalogTotal").textContent=fmt(records.length);
+   $("catalogUnviewed").textContent=fmt(unviewed.length);
+   $("catalogActive").textContent=fmt(active.length);
+   renderRows("catalogTopRows",top,[
+     x=>x.title,x=>fmt(x.views),x=>fmt(x.opens),x=>fmt(x.starts),
+     x=>x.views?Math.round(x.opens/x.views*100)+"%":"—",
+     x=>x.opens?Math.round(x.starts/x.opens*100)+"%":"—"
+   ],"Aún no hay consultas de catálogo registradas.");
+   renderRows("catalogUnviewedRows",unviewed.slice(0,20),[x=>x.title,x=>fmt(x.searches)],"Todos los títulos tienen al menos una consulta de ficha en este período.");
+   renderRows("catalogLowRows",low,[x=>x.title,x=>fmt(x.views),x=>fmt(x.opens)],"Aún no hay títulos con actividad registrada.");
+   $("catalogPerformanceNote").textContent="Cobertura: "+fmt(active.length)+" de "+fmt(records.length)+" títulos con actividad registrada. Las búsquedas relacionadas se estiman por coincidencia textual con el título; no equivalen a clics ni a visitas. Los títulos sin consultas no se consideran necesariamente desconocidos: los datos empiezan a acumularse desde la activación del seguimiento.";
+ }
  async function load(){
   $("status").textContent="Actualizando…";$("status").classList.remove("error");
   try{
@@ -74,6 +140,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
    data.recent.forEach(item=>{const tr=document.createElement("tr");[item.city,item.region||"—",item.country,item.date].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});tbody.append(tr)});
    const contentRes=await fetch("https://qwjkwynnmsdpaqokrzal.supabase.co/functions/v1/kinesis-content-analytics",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+token},body:JSON.stringify({action:"analytics",periodDays:Number($("periodSelect").value)}),cache:"no-store"});
    const contentData=await contentRes.json();if(!contentRes.ok)throw new Error(contentData.error||"No fue posible consultar la actividad audiovisual.");
+   await loadCatalogPerformance(contentData);
    $("contentViews").textContent=fmt(contentData.detailViews);$("playerOpens").textContent=fmt(contentData.playerOpens);$("playbackStarts").textContent=fmt(contentData.playbackStarts);$("contentSessions").textContent=fmt(contentData.uniqueSessions);
    const topBody=$("topContentRows");topBody.replaceChildren();
    if(!contentData.topContent.length){const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=4;td.textContent="Todavía no hay actividad audiovisual registrada desde la activación.";tr.append(td);topBody.append(tr);}
