@@ -7,3 +7,13 @@ http://trueblackmetalradio.com:666/radio
 http://stream.laut.fm/dark-metal-radio
 #EXTINF:-1 group-title="black metal",Mosh Head Black Metal ID
 https://moshhead-blackmetal.stream.laut.fm/moshhead-blackmetal
+#EXTINF:-1 group-title="black metal",laut.fm Schwarze Szene
+http://stream.laut.fm/schwarzeszene
+#EXTINF:-1 group-title="black metal",Radio DarkFire
+http://37.59.82.8:8344/
+#EXTINF:-1 group-title="black metal",laut.fm - Dark Sound United
+http://stream.laut.fm/dark-sound-united
+#EXTINF:-1 group-title="black metal",METAL ONLY - http://www.metal-only.de,METAL ONLY - http://www.metal-only.de - 24h Black Death Heavy Metal Rock und mehr!
+https://metal-only.sp.radio.fm/stream
+#EXTINF:-1 group-title="black metal",METAL ONLY - https://www.metal-only.de,METAL ONLY - http://www.metal-only.de - 24h Black Death Heavy Metal Rock und mehr
+https://metalonly.sp.radio.fm/stream
