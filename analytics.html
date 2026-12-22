@@ -34,6 +34,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
 <section class="card"><h2>Países con más actividad</h2><div class="bars" id="countryBars"></div></section>
 <section class="card"><h2>Ciudades con más actividad</h2><div class="bars" id="cityBars"></div></section>
 </div>
+<section class="card" style="margin-top:16px"><h2>Actividad audiovisual</h2><p class="muted">Eventos medidos desde las fichas y señales verificables de reproducción.</p><div class="grid" style="margin:12px 0"><div><div class="metric-label">Fichas consultadas</div><div class="metric" id="contentViews">—</div></div><div><div class="metric-label">Reproductores abiertos</div><div class="metric" id="playerOpens">—</div></div><div><div class="metric-label">Inicios confirmados</div><div class="metric" id="playbackStarts">—</div></div><div><div class="metric-label">Sesiones audiovisuales</div><div class="metric" id="contentSessions">—</div></div></div><h2>Contenido más reproducido</h2><div class="table-wrap"><table><thead><tr><th>Título</th><th>Fichas</th><th>Aperturas</th><th>Inicios confirmados</th></tr></thead><tbody id="topContentRows"><tr><td colspan="4">Cargando…</td></tr></tbody></table></div><p class="muted" id="contentNote" style="font-size:12px;margin-top:12px"></p></section>
 <section class="card" style="margin-top:16px"><h2>Actividad diaria</h2><div class="bars" id="dailyBars"></div></section>
 <section class="card" style="margin-top:16px"><h2>Actividad reciente por ubicación</h2><div class="table-wrap"><table><thead><tr><th>Ciudad</th><th>Región</th><th>País</th><th>Fecha</th></tr></thead><tbody id="recentRows"></tbody></table></div></section>
 <div class="status" id="status" role="status">Conectando con Supabase…</div>
@@ -70,6 +71,13 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
    bars("dailyBars",data.daily.slice(-14),x=>x.date);
    const tbody=$("recentRows");tbody.replaceChildren();
    data.recent.forEach(item=>{const tr=document.createElement("tr");[item.city,item.region||"—",item.country,item.date].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});tbody.append(tr)});
+   const contentRes=await fetch("https://qwjkwynnmsdpaqokrzal.supabase.co/functions/v1/kinesis-content-analytics",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+token},body:JSON.stringify({action:"analytics",periodDays:Number($("periodSelect").value)}),cache:"no-store"});
+   const contentData=await contentRes.json();if(!contentRes.ok)throw new Error(contentData.error||"No fue posible consultar la actividad audiovisual.");
+   $("contentViews").textContent=fmt(contentData.detailViews);$("playerOpens").textContent=fmt(contentData.playerOpens);$("playbackStarts").textContent=fmt(contentData.playbackStarts);$("contentSessions").textContent=fmt(contentData.uniqueSessions);
+   const topBody=$("topContentRows");topBody.replaceChildren();
+   if(!contentData.topContent.length){const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=4;td.textContent="Todavía no hay actividad audiovisual registrada desde la activación.";tr.append(td);topBody.append(tr);}
+   contentData.topContent.forEach(item=>{const tr=document.createElement("tr");[item.title,fmt(item.views),fmt(item.playerOpens),fmt(item.starts)].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});topBody.append(tr)});
+   $("contentNote").textContent=contentData.measurementNote;
    $("status").textContent="Datos cargados correctamente para los últimos "+data.periodDays+" días. Las ubicaciones son aproximadas por red y pueden variar con VPN o redes móviles.";
    $("updated").textContent="Última actualización: "+new Date(data.updatedAt).toLocaleString("es-GT");
   }catch(err){$("status").textContent=err.message;$("status").classList.add("error");if(/sesión|autorizado|vencida/i.test(err.message)){sessionStorage.removeItem("kynesis_analytics_token");}}
