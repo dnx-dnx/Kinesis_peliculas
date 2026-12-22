@@ -57,7 +57,14 @@
 <button class="source-card" data-source="dance"><strong>Pop &amp; Dance Internacional</strong><span>Dance-pop, grandes éxitos y energía continua.</span></button>
 <button class="source-card" data-source="urban"><strong>R&amp;B y Urbano Internacional</strong><span>Hip-hop, R&amp;B y sonidos urbanos en inglés.</span></button>
 <button class="source-card" data-source="metalwar"><strong>Metal Music Online · Metalwar</strong><span>Emisora oficial Metalwar, streaming continuo 24/7.</span></button>
-<button class="source-card" data-source="metal"><strong>Metal · Colección global</strong><span>Lista de emisoras metal recopiladas desde Radio Browser.</span></button>
+<button class="source-card" data-source="metal"><strong>Metal · Colección global</strong><span>Catálogo internacional de emisoras metal.</span></button>
+<button class="source-card" data-source="heavy"><strong>Heavy Metal</strong><span>RADIO BOB · Heavy metal clásico y contemporáneo.</span></button>
+<button class="source-card" data-source="black"><strong>Black Metal</strong><span>True Black Metal Radio · escena black metal.</span></button>
+<button class="source-card" data-source="thrash"><strong>Thrash / Crossover Thrash</strong><span>Violent Forces Radio · thrash de distintas épocas.</span></button>
+<button class="source-card" data-source="power"><strong>Power Metal</strong><span>RADIO BOB · melodía, velocidad y metal épico.</span></button>
+<button class="source-card" data-source="symphonic"><strong>Symphonic Metal</strong><span>RADIO BOB · metal con arreglos sinfónicos.</span></button>
+<button class="source-card" data-source="death"><strong>Death Metal</strong><span>RADIO BOB · death metal.</span></button>
+<button class="source-card" data-source="extreme"><strong>Extreme Metal · Death / Black</strong><span>Radio Metal On · selección de metal extremo.</span></button>
 </div><p class="radio-note">Las listas son externas y pueden cambiar. Algunas emisoras pueden estar temporalmente fuera de servicio o bloquear la reproducción desde navegadores.</p><a class="back-link" href="listas.html">Ver también las listas M3U de televisión →</a></aside>
 <section class="station-panel"><div class="station-head"><h2>EMISORAS DISPONIBLES</h2><span id="stationCount">0 emisoras</span></div><div class="station-list" id="stationList"><p class="radio-status">Carga una colección para mostrar las emisoras.</p></div></section>
 </div>
@@ -70,7 +77,14 @@
   dance:{name:'Pop & Dance Internacional',url:'https://raw.githubusercontent.com/dnx-dnx/Kinesis_peliculas/main/listas-radio/pop-dance-internacional.m3u'},
   urban:{name:'R&B y Urbano Internacional',url:'https://raw.githubusercontent.com/dnx-dnx/Kinesis_peliculas/main/listas-radio/rnb-urbano-internacional.m3u'},
   metalwar:{name:'Metal Music Online · Metalwar',url:'https://c2.radioboss.fm/playlist/674/stream.m3u'},
-  metal:{name:'Metal · Colección global',url:'https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/metal.m3u'}
+  metal:{name:'Metal · Colección global',url:'https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/metal.m3u'},
+  heavy:{name:'Heavy Metal · RADIO BOB',url:'https://streams.radiobob.de/bob-metal/mp3-192/streams.radiobob.de/play.m3u'},
+  death:{name:'Death Metal · RADIO BOB',url:'https://streams.radiobob.de/deathmetal/mp3-192/streams.radiobob.de/play.m3u'},
+  power:{name:'Power Metal · RADIO BOB',url:'https://streams.radiobob.de/powermetal/mp3-192/streams.radiobob.de/play.m3u'},
+  symphonic:{name:'Symphonic Metal · RADIO BOB',url:'https://streams.radiobob.de/symphmetal/mp3-192/streams.radiobob.de/play.m3u'},
+  black:{name:'Black Metal · True Black Metal Radio',url:'https://stream.rcast.net/m3u/290077'},
+  thrash:{name:'Thrash / Crossover · Violent Forces Radio',url:'https://stream.rcast.net/m3u/261341'},
+  extreme:{name:'Extreme Metal · Radio Metal On',url:'https://stream.rcast.net/m3u/289569'}
  };
  const audio=document.getElementById('radioAudio'),status=document.getElementById('radioStatus'),list=document.getElementById('stationList');
  const nowTitle=document.getElementById('nowTitle'),nowSubtitle=document.getElementById('nowSubtitle');
