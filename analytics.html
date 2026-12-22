@@ -35,6 +35,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
 <section class="card"><h2>Ciudades con más actividad</h2><div class="bars" id="cityBars"></div></section>
 </div>
 <section class="card" style="margin-top:16px"><h2>Actividad audiovisual</h2><p class="muted">Eventos medidos desde las fichas y señales verificables de reproducción.</p><div class="grid" style="margin:12px 0"><div><div class="metric-label">Fichas consultadas</div><div class="metric" id="contentViews">—</div></div><div><div class="metric-label">Reproductores abiertos</div><div class="metric" id="playerOpens">—</div></div><div><div class="metric-label">Inicios confirmados</div><div class="metric" id="playbackStarts">—</div></div><div><div class="metric-label">Sesiones audiovisuales</div><div class="metric" id="contentSessions">—</div></div></div><h2>Contenido más reproducido</h2><div class="table-wrap"><table><thead><tr><th>Título</th><th>Fichas</th><th>Aperturas</th><th>Inicios confirmados</th></tr></thead><tbody id="topContentRows"><tr><td colspan="4">Cargando…</td></tr></tbody></table></div><p class="muted" id="contentNote" style="font-size:12px;margin-top:12px"></p></section>
+<div class="two" style="margin-top:16px"><section class="card"><h2>Búsquedas más frecuentes</h2><div class="table-wrap"><table><thead><tr><th>Término buscado</th><th>Búsquedas</th></tr></thead><tbody id="topSearchRows"><tr><td colspan="2">Cargando…</td></tr></tbody></table></div></section><section class="card"><h2>Tendencia de actividad audiovisual</h2><div class="bars" id="contentDailyBars"></div></section></div>
 <section class="card" style="margin-top:16px"><h2>Actividad diaria</h2><div class="bars" id="dailyBars"></div></section>
 <section class="card" style="margin-top:16px"><h2>Actividad reciente por ubicación</h2><div class="table-wrap"><table><thead><tr><th>Ciudad</th><th>Región</th><th>País</th><th>Fecha</th></tr></thead><tbody id="recentRows"></tbody></table></div></section>
 <div class="status" id="status" role="status">Conectando con Supabase…</div>
@@ -77,6 +78,10 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
    const topBody=$("topContentRows");topBody.replaceChildren();
    if(!contentData.topContent.length){const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=4;td.textContent="Todavía no hay actividad audiovisual registrada desde la activación.";tr.append(td);topBody.append(tr);}
    contentData.topContent.forEach(item=>{const tr=document.createElement("tr");[item.title,fmt(item.views),fmt(item.playerOpens),fmt(item.starts)].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});topBody.append(tr)});
+   const searchBody=$("topSearchRows");searchBody.replaceChildren();
+   if(!contentData.topSearches.length){const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=2;td.textContent="Aún no hay búsquedas registradas desde la activación.";tr.append(td);searchBody.append(tr);}
+   contentData.topSearches.forEach(item=>{const tr=document.createElement("tr");[item.term,fmt(item.searches)].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});searchBody.append(tr)});
+   bars("contentDailyBars",contentData.daily.slice(-14).map(d=>({name:d.date,count:d.detailViews+d.playerOpens+d.playbackStarts})),x=>x.name);
    $("contentNote").textContent=contentData.measurementNote;
    $("status").textContent="Datos cargados correctamente para los últimos "+data.periodDays+" días. Las ubicaciones son aproximadas por red y pueden variar con VPN o redes móviles.";
    $("updated").textContent="Última actualización: "+new Date(data.updatedAt).toLocaleString("es-GT");
