@@ -60,6 +60,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
 </section>
 
 <div class="two" style="margin-top:16px"><section class="card"><h2>Búsquedas más frecuentes</h2><div class="table-wrap"><table><thead><tr><th>Término buscado</th><th>Búsquedas</th></tr></thead><tbody id="topSearchRows"><tr><td colspan="2">Cargando…</td></tr></tbody></table></div></section><section class="card"><h2>Tendencia de actividad audiovisual</h2><div class="bars" id="contentDailyBars"></div></section></div>
+<div class="two" style="margin-top:16px"><section class="card"><h2>Dispositivos</h2><div class="bars" id="deviceBars"></div><p class="muted" id="deviceNote" style="font-size:12px">Clasificación aproximada por navegador.</p></section><section class="card"><h2>Búsquedas sin resultados</h2><div class="table-wrap"><table><thead><tr><th>Término</th><th>Intentos</th></tr></thead><tbody id="noResultRows"><tr><td colspan="2">Cargando…</td></tr></tbody></table></div></section></div>
 <section class="card" style="margin-top:16px"><h2>Actividad diaria</h2><div class="bars" id="dailyBars"></div></section>
 <section class="card" style="margin-top:16px"><h2>Actividad reciente por ubicación</h2><div class="table-wrap"><table><thead><tr><th>Ciudad</th><th>Región</th><th>País</th><th>Fecha</th></tr></thead><tbody id="recentRows"></tbody></table></div></section>
 <div class="status" id="status" role="status">Conectando con Supabase…</div>
@@ -135,7 +136,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
    const data=await res.json();if(!res.ok)throw new Error(data.error||"No fue posible consultar las estadísticas.");
    $("unique").textContent=fmt(data.uniqueVisitors);$("days").textContent=fmt(data.visitorDays);
    $("countriesCount").textContent=fmt(data.countries.length);$("citiesCount").textContent=fmt(data.cities.length);$("coverage").textContent=fmt(data.geoCoverage)+"%";$("unlocated").textContent="Sin ubicación: "+fmt(data.unlocated);
-   bars("countryBars",data.countries,x=>x.name);bars("cityBars",data.cities,x=>x.name);
+   bars("countryBars",data.countries,x=>x.name);bars("cityBars",data.cities,x=>x.name);\n   const deviceNames={mobile:"Teléfonos",tablet:"Tablets",desktop:"Computadoras",tv:"Televisores",unknown:"No identificado"};\n   bars("deviceBars",(data.devices||[]).map(x=>({name:deviceNames[x.type]||x.type,count:x.count})),x=>x.name);
    bars("dailyBars",data.daily.slice(-14),x=>x.date);
    const tbody=$("recentRows");tbody.replaceChildren();
    data.recent.forEach(item=>{const tr=document.createElement("tr");[item.city,item.region||"—",item.country,item.date].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});tbody.append(tr)});
@@ -148,7 +149,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
    contentData.topContent.forEach(item=>{const tr=document.createElement("tr");[item.title,fmt(item.views),fmt(item.playerOpens),fmt(item.starts),formatDuration(item.activeSeconds),item.sourceUrl||"—"].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});topBody.append(tr)});
    const searchBody=$("topSearchRows");searchBody.replaceChildren();
    if(!contentData.topSearches.length){const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=2;td.textContent="Aún no hay búsquedas registradas desde la activación.";tr.append(td);searchBody.append(tr);}
-   contentData.topSearches.forEach(item=>{const tr=document.createElement("tr");[item.term,fmt(item.searches)].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});searchBody.append(tr)});
+   contentData.topSearches.forEach(item=>{const tr=document.createElement("tr");[item.term,fmt(item.searches)].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});searchBody.append(tr)});\n   renderRows("noResultRows",contentData.searchesWithoutResults||[],[x=>x.term,x=>fmt(x.searches)],"No hay búsquedas sin resultados registradas.");
    bars("contentDailyBars",contentData.daily.slice(-14).map(d=>({name:d.date,count:d.detailViews+d.playerOpens+d.playbackStarts})),x=>x.name);
    $("contentNote").textContent=contentData.measurementNote;
    $("status").textContent="Datos cargados correctamente para los últimos "+data.periodDays+" días. Las ubicaciones son aproximadas por red y pueden variar con VPN o redes móviles.";
