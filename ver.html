@@ -398,6 +398,7 @@
                 if(status)status.textContent='Enviando orden de reproducción…';
               });
             }
+            frame.onload=()=>{if(!host.includes('cineflix.click'))startPlayerActivity(movie,embedUrl);};
             frame.src=embedUrl;
             if(host.includes('youtube')||host==='youtu.be'){
               status.textContent='Reproduciendo mediante YouTube';
