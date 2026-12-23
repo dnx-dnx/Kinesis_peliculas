@@ -41,7 +41,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
 <section class="card"><h2>Países con más actividad</h2><div class="bars" id="countryBars"></div></section>
 <section class="card"><h2>Ciudades con más actividad</h2><div class="bars" id="cityBars"></div></section>
 </div>
-<section class="card" style="margin-top:16px"><h2>Actividad audiovisual</h2><p class="muted">Eventos medidos desde las fichas y señales verificables de reproducción.</p><div class="grid" style="margin:12px 0"><div><div class="metric-label">Fichas consultadas</div><div class="metric" id="contentViews">—</div></div><div><div class="metric-label">Reproductores abiertos</div><div class="metric" id="playerOpens">—</div></div><div><div class="metric-label">Inicios confirmados</div><div class="metric" id="playbackStarts">—</div></div><div><div class="metric-label">Sesiones audiovisuales</div><div class="metric" id="contentSessions">—</div></div></div><h2>Contenido más reproducido</h2><div class="table-wrap"><table><thead><tr><th>Título</th><th>Fichas</th><th>Aperturas</th><th>Inicios confirmados</th></tr></thead><tbody id="topContentRows"><tr><td colspan="4">Cargando…</td></tr></tbody></table></div><p class="muted" id="contentNote" style="font-size:12px;margin-top:12px"></p></section>
+<section class="card" style="margin-top:16px"><h2>Actividad audiovisual</h2><p class="muted">Eventos medidos desde las fichas y señales verificables de reproducción.</p><div class="grid" style="margin:12px 0"><div><div class="metric-label">Fichas consultadas</div><div class="metric" id="contentViews">—</div></div><div><div class="metric-label">Reproductores abiertos</div><div class="metric" id="playerOpens">—</div></div><div><div class="metric-label">Inicios confirmados</div><div class="metric" id="playbackStarts">—</div></div><div><div class="metric-label">Sesiones audiovisuales</div><div class="metric" id="contentSessions">—</div></div><div><div class="metric-label">Tiempo activo acumulado</div><div class="metric" id="activeTime">—</div></div></div><h2>Contenido más reproducido</h2><div class="table-wrap"><table><thead><tr><th>Título</th><th>Fichas</th><th>Aperturas</th><th>Inicios confirmados</th><th>Tiempo activo</th><th>Fuente</th></tr></thead><tbody id="topContentRows"><tr><td colspan="4">Cargando…</td></tr></tbody></table></div><p class="muted" id="contentNote" style="font-size:12px;margin-top:12px"></p></section>
 
 <section class="card" style="margin-top:16px" id="catalogPerformance">
  <h2>Rendimiento del catálogo</h2>
@@ -86,6 +86,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
    });
  }
 
+ function formatDuration(seconds){seconds=Math.max(0,Number(seconds)||0);const h=Math.floor(seconds/3600),m=Math.floor(seconds%3600/60),s=seconds%60;return h?`${h} h ${m} min`:`${m} min ${s} s`;}
  function renderRows(id,items,columns,emptyText){
    const body=$(id);body.replaceChildren();
    if(!items.length){const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=columns.length;td.textContent=emptyText;tr.append(td);body.append(tr);return;}
@@ -141,10 +142,10 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
    const contentRes=await fetch("https://qwjkwynnmsdpaqokrzal.supabase.co/functions/v1/kinesis-content-analytics",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+token},body:JSON.stringify({action:"analytics",periodDays:Number($("periodSelect").value)}),cache:"no-store"});
    const contentData=await contentRes.json();if(!contentRes.ok)throw new Error(contentData.error||"No fue posible consultar la actividad audiovisual.");
    await loadCatalogPerformance(contentData);
-   $("contentViews").textContent=fmt(contentData.detailViews);$("playerOpens").textContent=fmt(contentData.playerOpens);$("playbackStarts").textContent=fmt(contentData.playbackStarts);$("contentSessions").textContent=fmt(contentData.uniqueSessions);
+   $("contentViews").textContent=fmt(contentData.detailViews);$("playerOpens").textContent=fmt(contentData.playerOpens);$("playbackStarts").textContent=fmt(contentData.playbackStarts);$("contentSessions").textContent=fmt(contentData.uniqueSessions);$("activeTime").textContent=formatDuration(contentData.activeSeconds);
    const topBody=$("topContentRows");topBody.replaceChildren();
-   if(!contentData.topContent.length){const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=4;td.textContent="Todavía no hay actividad audiovisual registrada desde la activación.";tr.append(td);topBody.append(tr);}
-   contentData.topContent.forEach(item=>{const tr=document.createElement("tr");[item.title,fmt(item.views),fmt(item.playerOpens),fmt(item.starts)].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});topBody.append(tr)});
+   if(!contentData.topContent.length){const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=6;td.textContent="Todavía no hay actividad audiovisual registrada desde la activación.";tr.append(td);topBody.append(tr);}
+   contentData.topContent.forEach(item=>{const tr=document.createElement("tr");[item.title,fmt(item.views),fmt(item.playerOpens),fmt(item.starts),formatDuration(item.activeSeconds),item.sourceUrl||"—"].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});topBody.append(tr)});
    const searchBody=$("topSearchRows");searchBody.replaceChildren();
    if(!contentData.topSearches.length){const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=2;td.textContent="Aún no hay búsquedas registradas desde la activación.";tr.append(td);searchBody.append(tr);}
    contentData.topSearches.forEach(item=>{const tr=document.createElement("tr");[item.term,fmt(item.searches)].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});searchBody.append(tr)});
