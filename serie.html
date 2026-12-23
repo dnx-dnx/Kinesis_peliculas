@@ -59,6 +59,7 @@
  function flushEpisodeTime(){if(activeSecondsBatch){trackEpisode("player_activity",activeSecondsBatch);activeSecondsBatch=0;}}
  function startEpisodeTime(){activeEpisode=true;if(activeTimer)return;activeTimer=setInterval(()=>{if(activeEpisode&&document.visibilityState==="visible"){activeSecondsBatch+=5;if(activeSecondsBatch>=15)flushEpisodeTime()}},5000)}
  function stopEpisodeTime(){activeEpisode=false;flushEpisodeTime();if(activeTimer){clearInterval(activeTimer);activeTimer=null}}
+ frame.addEventListener("load",()=>{if(currentEpisodeSource)startEpisodeTime()});
  document.addEventListener("visibilitychange",()=>{if(document.visibilityState!=="visible")flushEpisodeTime()});window.addEventListener("pagehide",flushEpisodeTime);
  const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  function fail(){loading.hidden=true;error.hidden=false;}
