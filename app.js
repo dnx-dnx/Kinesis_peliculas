@@ -91,6 +91,7 @@ function renderCatalog(){
   document.getElementById("resultCount").textContent=`${filtered.length} de ${MAX_CATALOG_ITEMS} espacios disponibles`;
   movieGrid.innerHTML=filtered.map(item=>`<article class="movie-card" data-id="${escapeHtml(item.id)}">${posterMarkup(item)}<div class="card-info"><h3>${escapeHtml(item.titulo)}</h3><div class="card-meta">${(item.generos||[]).map(g=>`<span class="genre-tag">${escapeHtml(g)}</span>`).join("")||`<span class="genre-tag genre-tag-missing">Sin género</span>`}${item.anio?`<span class="movie-year">${escapeHtml(item.anio)}</span>`:""}</div></div></article>`).join("");
   emptyState.hidden=filtered.length!==0;
+  return filtered.length;
 }
 function normalizeVideoUrl(url){
   if(!url)return "";
@@ -158,10 +159,11 @@ if(seriesNavLink)seriesNavLink.addEventListener("click",e=>{
 });
 let searchAnalyticsTimer=null;
 let lastTrackedSearch="";
-function trackCatalogSearch(rawTerm){
+function trackCatalogSearch(rawTerm,eventType="search_query"){
   const term=String(rawTerm||"").trim().toLocaleLowerCase("es").replace(/\\s+/g," ").slice(0,80);
-  if(term.length<2||term===lastTrackedSearch)return;
-  lastTrackedSearch=term;
+  const key=eventType+"|"+term;
+  if(term.length<2||key===lastTrackedSearch)return;
+  lastTrackedSearch=key;
   try{
     const visitorId=localStorage.getItem("kynesis_visitor_id_v1");
     if(!visitorId)return;
@@ -169,15 +171,15 @@ function trackCatalogSearch(rawTerm){
     if(!sessionId){sessionId=crypto.randomUUID();sessionStorage.setItem("kynesis_content_session_v1",sessionId);}
     fetch("https://qwjkwynnmsdpaqokrzal.supabase.co/functions/v1/kinesis-content-analytics",{
       method:"POST",headers:{"Content-Type":"application/json"},
-      body:JSON.stringify({action:"track",visitorId,sessionId,eventType:"search_query",contentId:"search",title:term,contentType:"Otro",provider:"catalog-search"}),
+      body:JSON.stringify({action:"track",visitorId,sessionId,eventType,contentId:"search",title:term,contentType:"Otro",provider:"catalog-search"}),
       cache:"no-store",credentials:"omit",keepalive:true
     }).catch(()=>{});
   }catch(_){}
 }
 searchInput.addEventListener("input",()=>{
-  renderCatalog();
+  const resultCount=renderCatalog();
   if(searchAnalyticsTimer)clearTimeout(searchAnalyticsTimer);
-  searchAnalyticsTimer=setTimeout(()=>trackCatalogSearch(searchInput.value),900);
+  searchAnalyticsTimer=setTimeout(()=>trackCatalogSearch(searchInput.value,resultCount===0?"search_no_results":"search_query"),900);
 });
 document.querySelectorAll(".filter-chip").forEach(btn=>btn.addEventListener("click",()=>{
   activeType=btn.dataset.filter;
