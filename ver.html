@@ -136,6 +136,7 @@
           <a id="externalOpen" href="#" target="_blank" rel="noopener noreferrer" style="border:1px solid #b99363;padding:12px 18px;border-radius:9px;color:#fff;text-decoration:none">Abrir fuente original</a>
         </div>
       </div>
+      <section class="kynesis-subtitles" data-kynesis-subtitles aria-label="Subtítulos externos"><h3>Subtítulos</h3><div class="ks-controls"><label>Idioma / pista <select data-ks-track><option value="">Cargando…</option></select></label><label>Tamaño <input data-ks-size type="range" min="70" max="150" value="100"></label><label>Texto <input data-ks-color type="color" value="#ffffff"></label><label>Fondo <input data-ks-bg type="color" value="#000000"></label><label>Sincronía (s) <input data-ks-offset type="number" min="-30" max="30" step="0.25" value="0" style="width:76px"></label></div><p class="ks-status" data-ks-status role="status" aria-live="polite">Comprobando compatibilidad…</p></section>
       <div class="watch-details"><span id="movieNote">La reproducción depende de la disponibilidad y los permisos del proveedor.</span><div class="watch-actions"><button id="copyLink" type="button">Copiar enlace KYNESIS</button><a id="directPlayerLink" href="#" rel="noopener noreferrer">Abrir reproductor directo (TV)</a><a id="openSource" href="#" target="_blank" rel="noopener noreferrer">Abrir fuente original</a><a href="./#catalogo">Más películas</a></div></div>
     </section>
     <section class="watch-card watch-error" id="watchError" hidden><h1>Contenido no disponible</h1><p>No encontramos este título en el catálogo KYNESIS.</p><a class="primary-btn" href="./#catalogo">Volver al catálogo</a></section>
@@ -329,6 +330,7 @@
 
         trackContentEvent('detail_view',movie,movie.proveedor||'unknown');
         document.title=(movie.titulo||'KYNESIS Player')+' | KYNESIS';
+        window.KYNESIS_SUBTITLE_CONTEXT={contentId:String(movie.id),title:String(movie.titulo||'')};
         document.getElementById('movieTitle').textContent=movie.titulo||'Sin título';
         document.getElementById('movieMeta').textContent=[movie.anio,(movie.generos||[]).join(' · ')].filter(Boolean).join('  |  ');
         document.getElementById('movieNote').textContent=movie.nota||'La reproducción depende de la disponibilidad y los permisos del proveedor.';
@@ -478,6 +480,8 @@
   });
 })();
 </script>
+  <link rel="stylesheet" href="subtitles.css?v=1">
+  <script src="subtitles.js?v=1" defer></script>
   <script src="analytics.js?v=2" defer></script>
  <script src="lingua.config.js?v=2" defer></script>
   <script src="lingua.dictionaries.js?v=2" defer></script>
