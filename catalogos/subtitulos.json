@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "description": "Catálogo de pistas SRT/VTT externas asociadas a contenido KYNESIS. Agregar únicamente URLs de subtítulos autorizados y accesibles por HTTPS.",
+  "subtitles": []
+}
