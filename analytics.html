@@ -76,8 +76,11 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
  const token=sessionStorage.getItem("kynesis_analytics_token");
  const $=id=>document.getElementById(id);
  if(!token){$("status").textContent="Sesión no disponible. Regresa a KYNESIS y entra con tu clave."; $("status").classList.add("error");return;}
- const fmt=n=>Number(n||0).toLocaleString("es-GT");\n let exportRows=[];
- function csvCell(value){return '"' + String(value??"").replace(/"/g,'""') + '"';}\n function exportCsv(){if(!exportRows.length){$("status").textContent="No hay datos cargados para exportar.";return;}const csv="\uFEFF"+exportRows.map(row=>row.map(csvCell).join(",")).join("\r\n");const blob=new Blob([csv],{type:"text/csv;charset=utf-8"});const url=URL.createObjectURL(blob);const link=document.createElement("a");link.href=url;link.download="kynesis-analytics-"+$("periodSelect").value+"-dias.csv";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+ const fmt=n=>Number(n||0).toLocaleString("es-GT");
+ let exportRows=[];
+ function csvCell(value){return '"' + String(value??"").replace(/"/g,'""') + '"';}
+ function exportCsv(){if(!exportRows.length){$("status").textContent="No hay datos cargados para exportar.";return;}const csv="\uFEFF"+exportRows.map(row=>row.map(csvCell).join(",")).join("\r
+");const blob=new Blob([csv],{type:"text/csv;charset=utf-8"});const url=URL.createObjectURL(blob);const link=document.createElement("a");link.href=url;link.download="kynesis-analytics-"+$("periodSelect").value+"-dias.csv";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
  function bars(id,items,labelFn){
    const root=$(id);root.replaceChildren();
    if(!items.length){root.textContent="Aún no hay datos geográficos registrados.";return;}
@@ -151,7 +154,8 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
    const contentRes=await fetch("https://qwjkwynnmsdpaqokrzal.supabase.co/functions/v1/kinesis-content-analytics",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+token},body:JSON.stringify({action:"analytics",periodDays:Number($("periodSelect").value)}),cache:"no-store"});
    const contentData=await contentRes.json();if(!contentRes.ok)throw new Error(contentData.error||"No fue posible consultar la actividad audiovisual.");
    await loadCatalogPerformance(contentData);
-   const suspectSources=(contentData.topContent||[]).filter(x=>Number(x.playerOpens)>0&&Number(x.starts)===0).sort((a,b)=>b.playerOpens-a.playerOpens).slice(0,20);\n   renderRows("sourceDiagnostics",suspectSources,[x=>x.title,x=>fmt(x.playerOpens),x=>fmt(x.starts),x=>formatDuration(x.activeSeconds)],"No hay títulos candidatos a revisión.");
+   const suspectSources=(contentData.topContent||[]).filter(x=>Number(x.playerOpens)>0&&Number(x.starts)===0).sort((a,b)=>b.playerOpens-a.playerOpens).slice(0,20);
+   renderRows("sourceDiagnostics",suspectSources,[x=>x.title,x=>fmt(x.playerOpens),x=>fmt(x.starts),x=>formatDuration(x.activeSeconds)],"No hay títulos candidatos a revisión.");
    exportRows=[["Tipo","Título/Indicador","Valor","Detalle"],["Visitantes","Nuevos",data.newVisitors,"Período seleccionado"],["Visitantes","Recurrentes",data.returningVisitors,"Estimación por más de un día en el período"],["Visitantes","Cambio vs período anterior",data.visitorChangePercent,"Porcentaje"],...data.devices.map(x=>["Dispositivo",x.type,x.count,"Registros visitante/día"]),...contentData.topContent.map(x=>["Contenido",x.title,x.activeSeconds,"Segundos activos; aperturas "+x.playerOpens+"; inicios "+x.starts]),...contentData.topSearches.map(x=>["Búsqueda",x.term,x.searches,"Búsquedas"]),...(contentData.searchesWithoutResults||[]).map(x=>["Sin resultados",x.term,x.searches,"Búsquedas sin coincidencias"])];
    $("contentViews").textContent=fmt(contentData.detailViews);$("playerOpens").textContent=fmt(contentData.playerOpens);$("playbackStarts").textContent=fmt(contentData.playbackStarts);$("contentSessions").textContent=fmt(contentData.uniqueSessions);$("activeTime").textContent=formatDuration(contentData.activeSeconds);
    const topBody=$("topContentRows");topBody.replaceChildren();
