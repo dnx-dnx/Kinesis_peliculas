@@ -135,7 +135,6 @@
  document.getElementById("year").textContent=new Date().getFullYear();
  fetch("catalogos/series.json?nocache="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(data=>{
   show=Array.isArray(data)?data.find(x=>String(x.id)===String(id)):null;if(!show||!show.tmdbId)throw Error("Serie no encontrada");
-  const animeTranscriptionPanel=document.querySelector("[data-anime-transcription]");if(animeTranscriptionPanel)animeTranscriptionPanel.hidden=show.tipo!=="Anime";
   document.title=show.titulo+" | KYNESIS";
   document.getElementById("seriesTitle").textContent=show.titulo;
   document.getElementById("seriesMeta").textContent=[show.anio,show.generos?.join(" · "),seasons().length+" temporadas"].filter(Boolean).join(" | ");
