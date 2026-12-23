@@ -31,6 +31,9 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
 <p class="muted">Actividad registrada por KYNESIS. La ubicación es aproximada y puede variar según la red o el uso de VPN.</p>
 <div class="period-tools"><label for="periodSelect">Período de análisis</label><select id="periodSelect"><option value="7">Últimos 7 días</option><option value="30" selected>Últimos 30 días</option><option value="90">Últimos 90 días</option><option value="365">Últimos 12 meses</option></select></div>
 <div class="grid">
+<section class="card"><div class="metric-label">Visitantes nuevos</div><div class="metric" id="newVisitors">—</div></section>
+<section class="card"><div class="metric-label">Visitantes recurrentes</div><div class="metric" id="returningVisitors">—</div></section>
+<section class="card"><div class="metric-label">Cambio vs. período anterior</div><div class="metric" id="visitorChange">—</div></section>
 <section class="card"><div class="metric-label">Visitantes distintos estimados</div><div class="metric" id="unique">—</div></section>
 <section class="card"><div class="metric-label">Registros de visitante/día</div><div class="metric" id="days">—</div></section>
 <section class="card"><div class="metric-label">Países detectados</div><div class="metric" id="countriesCount">—</div></section>
@@ -61,10 +64,11 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
 
 <div class="two" style="margin-top:16px"><section class="card"><h2>Búsquedas más frecuentes</h2><div class="table-wrap"><table><thead><tr><th>Término buscado</th><th>Búsquedas</th></tr></thead><tbody id="topSearchRows"><tr><td colspan="2">Cargando…</td></tr></tbody></table></div></section><section class="card"><h2>Tendencia de actividad audiovisual</h2><div class="bars" id="contentDailyBars"></div></section></div>
 <div class="two" style="margin-top:16px"><section class="card"><h2>Dispositivos</h2><div class="bars" id="deviceBars"></div><p class="muted" id="deviceNote" style="font-size:12px">Clasificación aproximada por navegador.</p></section><section class="card"><h2>Búsquedas sin resultados</h2><div class="table-wrap"><table><thead><tr><th>Término</th><th>Intentos</th></tr></thead><tbody id="noResultRows"><tr><td colspan="2">Cargando…</td></tr></tbody></table></div></section></div>
+<section class="card" style="margin-top:16px"><h2>Diagnóstico de fuentes</h2><p class="muted">Títulos con aperturas pero sin inicios confirmados. Son candidatos a revisión, no errores de reproducción confirmados.</p><div class="table-wrap"><table><thead><tr><th>Título</th><th>Aperturas</th><th>Inicios</th><th>Tiempo activo</th></tr></thead><tbody id="sourceDiagnostics"><tr><td colspan="4">Cargando…</td></tr></tbody></table></div></section>
 <section class="card" style="margin-top:16px"><h2>Actividad diaria</h2><div class="bars" id="dailyBars"></div></section>
 <section class="card" style="margin-top:16px"><h2>Actividad reciente por ubicación</h2><div class="table-wrap"><table><thead><tr><th>Ciudad</th><th>Región</th><th>País</th><th>Fecha</th></tr></thead><tbody id="recentRows"></tbody></table></div></section>
 <div class="status" id="status" role="status">Conectando con Supabase…</div>
-<div style="display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:14px"><small class="muted" id="updated"></small><button class="refresh" id="refresh">Actualizar datos</button></div>
+<div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px"><small class="muted" id="updated"></small><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="refresh" id="exportCsv">Exportar CSV</button><button class="refresh" id="refresh">Actualizar datos</button></div></div>
 </main>
 <script>
 (()=>{
@@ -72,7 +76,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
  const token=sessionStorage.getItem("kynesis_analytics_token");
  const $=id=>document.getElementById(id);
  if(!token){$("status").textContent="Sesión no disponible. Regresa a KYNESIS y entra con tu clave."; $("status").classList.add("error");return;}
- const fmt=n=>Number(n||0).toLocaleString("es-GT");
+ const fmt=n=>Number(n||0).toLocaleString("es-GT");\n let exportRows=[];\n function csvCell(value){return '"' + String(value??"").replace(/"/g,'""') + '"';}\n function exportCsv(){if(!exportRows.length){$("status").textContent="No hay datos cargados para exportar.";return;}const csv="\\uFEFF"+exportRows.map(row=>row.map(csvCell).join(",")).join("\\r\\n");const blob=new Blob([csv],{type:"text/csv;charset=utf-8"});const url=URL.createObjectURL(blob);const link=document.createElement("a");link.href=url;link.download="kynesis-analytics-"+$("periodSelect").value+"-dias.csv";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
  function bars(id,items,labelFn){
    const root=$(id);root.replaceChildren();
    if(!items.length){root.textContent="Aún no hay datos geográficos registrados.";return;}
@@ -134,7 +138,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
   try{
    const res=await fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+token},body:JSON.stringify({action:"analytics",periodDays:Number($("periodSelect").value)}),cache:"no-store"});
    const data=await res.json();if(!res.ok)throw new Error(data.error||"No fue posible consultar las estadísticas.");
-   $("unique").textContent=fmt(data.uniqueVisitors);$("days").textContent=fmt(data.visitorDays);
+   $("unique").textContent=fmt(data.uniqueVisitors);$("days").textContent=fmt(data.visitorDays);\n   $("newVisitors").textContent=fmt(data.newVisitors);$("returningVisitors").textContent=fmt(data.returningVisitors);$("visitorChange").textContent=data.visitorChangePercent===null?"—":(data.visitorChangePercent>0?"+":"")+data.visitorChangePercent+"%";
    $("countriesCount").textContent=fmt(data.countries.length);$("citiesCount").textContent=fmt(data.cities.length);$("coverage").textContent=fmt(data.geoCoverage)+"%";$("unlocated").textContent="Sin ubicación: "+fmt(data.unlocated);
    bars("countryBars",data.countries,x=>x.name);bars("cityBars",data.cities,x=>x.name);
    const deviceNames={mobile:"Teléfonos",tablet:"Tablets",desktop:"Computadoras",tv:"Televisores",unknown:"No identificado"};
@@ -144,7 +148,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
    data.recent.forEach(item=>{const tr=document.createElement("tr");[item.city,item.region||"—",item.country,item.date].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});tbody.append(tr)});
    const contentRes=await fetch("https://qwjkwynnmsdpaqokrzal.supabase.co/functions/v1/kinesis-content-analytics",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+token},body:JSON.stringify({action:"analytics",periodDays:Number($("periodSelect").value)}),cache:"no-store"});
    const contentData=await contentRes.json();if(!contentRes.ok)throw new Error(contentData.error||"No fue posible consultar la actividad audiovisual.");
-   await loadCatalogPerformance(contentData);
+   await loadCatalogPerformance(contentData);\n   const suspectSources=(contentData.topContent||[]).filter(x=>Number(x.playerOpens)>0&&Number(x.starts)===0).sort((a,b)=>b.playerOpens-a.playerOpens).slice(0,20);\n   renderRows("sourceDiagnostics",suspectSources,[x=>x.title,x=>fmt(x.playerOpens),x=>fmt(x.starts),x=>formatDuration(x.activeSeconds)],"No hay títulos candidatos a revisión.");\n   exportRows=[["Tipo","Título/Indicador","Valor","Detalle"],["Visitantes","Nuevos",data.newVisitors,"Período seleccionado"],["Visitantes","Recurrentes",data.returningVisitors,"Estimación por más de un día en el período"],["Visitantes","Cambio vs período anterior",data.visitorChangePercent,"Porcentaje"],...data.devices.map(x=>["Dispositivo",x.type,x.count,"Registros visitante/día"]),...contentData.topContent.map(x=>["Contenido",x.title,x.activeSeconds,"Segundos activos; aperturas "+x.playerOpens+"; inicios "+x.starts]),...contentData.topSearches.map(x=>["Búsqueda",x.term,x.searches,"Búsquedas"]),...(contentData.searchesWithoutResults||[]).map(x=>["Sin resultados",x.term,x.searches,"Búsquedas sin coincidencias"])];
    $("contentViews").textContent=fmt(contentData.detailViews);$("playerOpens").textContent=fmt(contentData.playerOpens);$("playbackStarts").textContent=fmt(contentData.playbackStarts);$("contentSessions").textContent=fmt(contentData.uniqueSessions);$("activeTime").textContent=formatDuration(contentData.activeSeconds);
    const topBody=$("topContentRows");topBody.replaceChildren();
    if(!contentData.topContent.length){const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=6;td.textContent="Todavía no hay actividad audiovisual registrada desde la activación.";tr.append(td);topBody.append(tr);}
@@ -159,6 +163,6 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
    $("updated").textContent="Última actualización: "+new Date(data.updatedAt).toLocaleString("es-GT");
   }catch(err){$("status").textContent=err.message;$("status").classList.add("error");if(/sesión|autorizado|vencida/i.test(err.message)){sessionStorage.removeItem("kynesis_analytics_token");}}
  }
- $("refresh").addEventListener("click",load);$("periodSelect").addEventListener("change",load);load();
+ $("refresh").addEventListener("click",load);$("periodSelect").addEventListener("change",load);$("exportCsv").addEventListener("click",exportCsv);load();
 })();
 </script></body></html>
