@@ -161,15 +161,37 @@
       const contentVisitorId=analyticsId('kynesis_visitor_id_v1');
       let contentSessionId=null;
       try{contentSessionId=sessionStorage.getItem('kynesis_content_session_v1');if(!contentSessionId){contentSessionId=crypto.randomUUID();sessionStorage.setItem('kynesis_content_session_v1',contentSessionId);}}catch(_){}
-      function trackContentEvent(eventType,movie,provider){
+      function trackContentEvent(eventType,movie,provider,extra={}){
         if(!contentVisitorId||!contentSessionId||!movie)return;
         fetch(CONTENT_ANALYTICS_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
           action:'track',visitorId:contentVisitorId,sessionId:contentSessionId,eventType,
           contentId:String(movie.id),title:String(movie.titulo||'Sin título'),
-          contentType:String(movie.tipo||'Otro'),provider:String(provider||movie.proveedor||'unknown')
+          contentType:String(movie.tipo||'Otro'),provider:String(provider||movie.proveedor||'unknown'),activeSeconds:Number(extra.activeSeconds||0),sourceUrl:String(extra.sourceUrl||activeEmbedUrl||movie.url||movie.embedUrl||'')
         }),cache:'no-store',credentials:'omit',keepalive:true}).catch(()=>{});
       }
 
+      let playerIsPlaying=false,activeTick=null,activeBatch=0;
+      function flushPlayerActivity(){
+        if(!activeBatch||!currentMovieForActivity)return;
+        trackContentEvent('player_activity',currentMovieForActivity,'CineFlix',{activeSeconds:activeBatch,sourceUrl:activeEmbedForActivity});
+        activeBatch=0;
+      }
+      let currentMovieForActivity=null,activeEmbedForActivity='';
+      function startPlayerActivity(movie,embedUrl){
+        currentMovieForActivity=movie;activeEmbedForActivity=embedUrl;playerIsPlaying=true;
+        if(activeTick)return;
+        activeTick=setInterval(()=>{
+          if(!playerIsPlaying||document.visibilityState!=='visible')return;
+          activeBatch+=5;
+          if(activeBatch>=15)flushPlayerActivity();
+        },5000);
+      }
+      function stopPlayerActivity(){
+        playerIsPlaying=false;flushPlayerActivity();
+        if(activeTick){clearInterval(activeTick);activeTick=null;}
+      }
+      document.addEventListener('visibilitychange',()=>{if(document.visibilityState!=='visible')flushPlayerActivity();});
+      window.addEventListener('pagehide',flushPlayerActivity);
       function showFailure(message){
         if(finished)return;
         finished=true;
@@ -360,10 +382,10 @@
                   cineflixReady=true;
                   oneClickButton.hidden=false;
                 }else if(message.event==='playing'){
-                  trackContentEvent('playback_started',movie,'CineFlix');
+                  trackContentEvent('playback_started',movie,'CineFlix');startPlayerActivity(movie,activeEmbedUrl);
                   oneClickButton.hidden=true;
                   if(status)status.textContent='Reproduciendo mediante CineFlix';
-                }else if(message.event==='error'){
+                }else if(message.event==='pause'||message.event==='ended'){stopPlayerActivity();}else if(message.event==='error'){stopPlayerActivity();
                   oneClickButton.hidden=false;
                   if(status)status.textContent='CineFlix: '+(message.data?.message||'No se pudo iniciar la reproducción');
                 }
