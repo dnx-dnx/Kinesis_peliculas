@@ -50,6 +50,16 @@
  const loading=document.getElementById("seriesLoading"),content=document.getElementById("seriesContent"),error=document.getElementById("seriesError");
  const select=document.getElementById("seasonSelect"),list=document.getElementById("episodeList"),frame=document.getElementById("seriesFrame"),screen=document.getElementById("seriesWatchScreen");
  let show=null,currentSeason=0,currentEpisode=0,seasonEpisodes=[],cineflixReady=false;const oneClickPlay=document.getElementById("seriesOneClickPlay");
+ const CONTENT_ANALYTICS_ENDPOINT="https://qwjkwynnmsdpaqokrzal.supabase.co/functions/v1/kinesis-content-analytics";
+ const analyticsId=key=>{try{let x=localStorage.getItem(key);if(!x){x=crypto.randomUUID();localStorage.setItem(key,x)}return x}catch(_){return null}};
+ const visitorId=analyticsId("kynesis_visitor_id_v1");
+ let sessionId=null;try{sessionId=sessionStorage.getItem("kynesis_content_session_v1");if(!sessionId){sessionId=crypto.randomUUID();sessionStorage.setItem("kynesis_content_session_v1",sessionId)}}catch(_){}
+ let activeEpisode=false,activeSecondsBatch=0,activeTimer=null,currentEpisodeSource="";
+ function trackEpisode(eventType,seconds=0){if(!visitorId||!sessionId||!show)return;fetch(CONTENT_ANALYTICS_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"track",visitorId,sessionId,eventType,contentId:String(show.id),title:String(show.titulo+" · T"+currentSeason+" E"+currentEpisode),contentType:"Serie",provider:"CineFlix",activeSeconds:seconds,sourceUrl:currentEpisodeSource}),cache:"no-store",credentials:"omit",keepalive:true}).catch(()=>{});}
+ function flushEpisodeTime(){if(activeSecondsBatch){trackEpisode("player_activity",activeSecondsBatch);activeSecondsBatch=0;}}
+ function startEpisodeTime(){activeEpisode=true;if(activeTimer)return;activeTimer=setInterval(()=>{if(activeEpisode&&document.visibilityState==="visible"){activeSecondsBatch+=5;if(activeSecondsBatch>=15)flushEpisodeTime()}},5000)}
+ function stopEpisodeTime(){activeEpisode=false;flushEpisodeTime();if(activeTimer){clearInterval(activeTimer);activeTimer=null}}
+ document.addEventListener("visibilitychange",()=>{if(document.visibilityState!=="visible")flushEpisodeTime()});window.addEventListener("pagehide",flushEpisodeTime);
  const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  function fail(){loading.hidden=true;error.hidden=false;}
  function seasons(){return Array.isArray(show.temporadas)?show.temporadas:[];}
@@ -68,7 +78,7 @@
   currentEpisode=Number(ep.numero);
   const base="https://cineflix.click/embed/tv/"+encodeURIComponent(show.tmdbId)+"/"+currentSeason+"/"+currentEpisode;
   const qs=new URLSearchParams({lang:"es",audio:"es-419",episodes:"0",autonext:"0",autoplay:"0"});
-  cineflixReady=false;oneClickPlay.hidden=true;frame.src=base+"?"+qs.toString();
+  cineflixReady=false;stopEpisodeTime();currentEpisodeSource=base+"?"+qs.toString();trackEpisode("player_opened");oneClickPlay.hidden=true;frame.src=currentEpisodeSource;
   document.getElementById("episodeTitle").textContent="T"+String(currentSeason).padStart(2,"0")+" · E"+String(currentEpisode).padStart(2,"0")+" — "+(ep.titulo||"Episodio "+currentEpisode);
   renderSeason();
   history.replaceState(null,"",location.pathname+"?id="+encodeURIComponent(show.id)+"&s="+currentSeason+"&e="+currentEpisode);
@@ -116,7 +126,7 @@
  document.addEventListener("fullscreenchange",()=>{const active=document.fullscreenElement===screen;screen.classList.toggle("is-fullscreen",active);if(active)showNav();else{clearTimeout(navHideTimer);screen.classList.remove("show-nav");}});
 
  oneClickPlay.addEventListener("click",()=>{if(!cineflixReady||!frame.contentWindow)return;frame.contentWindow.postMessage({source:"cineflix-embed",version:1,command:"play"},"https://cineflix.click");oneClickPlay.hidden=true;});
-  window.addEventListener("message",e=>{if(e.origin!=="https://cineflix.click"||e.source!==frame.contentWindow)return;const m=e.data;if(m?.source!=="cineflix-embed")return;if(m.event==="ready"){cineflixReady=true;oneClickPlay.hidden=false;oneClickPlay.textContent="▶ Reproducir episodio";}else if(m.event==="playing"){oneClickPlay.hidden=true;}else if(m.event==="error"){oneClickPlay.hidden=false;oneClickPlay.textContent="↻ Intentar reproducir";}else if(m.event==="episodechange"){const s=Number(m.media?.season),ep=Number(m.media?.episode);if(s&&ep&&s===currentSeason){currentEpisode=ep;renderSeason();}}});
+  window.addEventListener("message",e=>{if(e.origin!=="https://cineflix.click"||e.source!==frame.contentWindow)return;const m=e.data;if(m?.source!=="cineflix-embed")return;if(m.event==="ready"){cineflixReady=true;oneClickPlay.hidden=false;oneClickPlay.textContent="▶ Reproducir episodio";}else if(m.event==="playing"){oneClickPlay.hidden=true;trackEpisode("playback_started");startEpisodeTime();}else if(m.event==="pause"||m.event==="ended"||m.event==="error"){stopEpisodeTime();}else if(m.event==="error"){oneClickPlay.hidden=false;oneClickPlay.textContent="↻ Intentar reproducir";}else if(m.event==="episodechange"){const s=Number(m.media?.season),ep=Number(m.media?.episode);if(s&&ep&&s===currentSeason){currentEpisode=ep;renderSeason();}}});
  document.getElementById("year").textContent=new Date().getFullYear();
  fetch("catalogos/series.json?nocache="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(data=>{
   show=Array.isArray(data)?data.find(x=>String(x.id)===String(id)):null;if(!show||!show.tmdbId)throw Error("Serie no encontrada");
