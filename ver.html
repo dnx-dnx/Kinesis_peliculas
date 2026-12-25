@@ -69,7 +69,10 @@
     .kup-stage{width:100%;margin-inline:auto}
     .is-tv .kup-stage{width:60%;margin-inline:auto}
     .kup-watermark{position:absolute;left:12px;bottom:12px;z-index:7;padding:5px 8px;border-radius:5px;background:rgba(0,0,0,.38);color:rgba(255,255,255,.72);font:600 11px/1.2 Inter,Arial,sans-serif;letter-spacing:.5px;text-shadow:0 1px 3px #000;pointer-events:none;user-select:none}
-    .kup-stage:fullscreen .kup-watermark,.kup-stage:-webkit-full-screen .kup-watermark{left:max(16px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom))}
+    /* La marca es una capa independiente y permanente, por encima del iframe y de los controles. */
+    .kup-stage .kup-watermark{z-index:2147483647!important;opacity:1!important;visibility:visible!important;pointer-events:none!important}
+    .kup-stage:fullscreen .kup-watermark,.kup-stage:-webkit-full-screen .kup-watermark{position:fixed;left:max(16px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom));z-index:2147483647!important}
+    .kup-stage:fullscreen .kup-player-controls,.kup-stage:-webkit-full-screen .kup-player-controls{z-index:2147483646}
     .kup-stage iframe{outline:none}
     .kup-stage iframe:focus{outline:2px solid #e6b96d;outline-offset:-2px}
     .kup-oneclick-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:6;border:1px solid #f0c477;border-radius:999px;padding:14px 24px;background:rgba(18,13,10,.94);color:#ffe0a0;font:700 15px Inter,Arial,sans-serif;box-shadow:0 5px 24px #000b;cursor:pointer;touch-action:manipulation}
@@ -128,7 +131,7 @@
           </div>
         </details></div><p class="watch-meta" id="movieMeta"></p></div></div>
       <div class="watch-screen" id="watchScreen">
-        <div id="kynesis-player"><div class="kup-stage" id="kupStage"><iframe id="kynesis-frame" src="about:blank" title="Reproductor KYNESIS" tabindex="0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen; web-share" allowfullscreen webkitallowfullscreen mozallowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><span class="kup-watermark" aria-hidden="true">kinesis_dnx</span><div class="kup-player-controls"><button type="button" id="kupReload" class="kup-fullscreen kup-reload" aria-label="Recargar reproductor" title="Recargar reproductor">↻ <span>Recargar</span></button><button type="button" id="kupFullscreen" class="kup-fullscreen" aria-label="Ver reproductor en pantalla completa" title="Pantalla completa">⛶ <span>Pantalla completa</span></button></div></div><div class="kup-status"><span id="playerStatus">Reproductor integrado</span><span>Motor: <strong id="playerEngine">Embed / Preview</strong></span></div><div id="playerError" class="kup-error" hidden></div></div>
+        <div id="kynesis-player"><div class="kup-stage" id="kupStage"><iframe id="kynesis-frame" src="about:blank" title="Reproductor KYNESIS" tabindex="0" allow="autoplay; encrypted-media; picture-in-picture; web-share; fullscreen 'none'" referrerpolicy="strict-origin-when-cross-origin"></iframe><span class="kup-watermark" aria-hidden="true">kinesis_dnx</span><div class="kup-player-controls"><button type="button" id="kupReload" class="kup-fullscreen kup-reload" aria-label="Recargar reproductor" title="Recargar reproductor">↻ <span>Recargar</span></button><button type="button" id="kupFullscreen" class="kup-fullscreen" aria-label="Ver reproductor en pantalla completa" title="Pantalla completa">⛶ <span>Pantalla completa</span></button></div></div><div class="kup-status"><span id="playerStatus">Reproductor integrado</span><span>Motor: <strong id="playerEngine">Embed / Preview</strong></span></div><div id="playerError" class="kup-error" hidden></div></div>
         <div id="externalSourcePanel" hidden style="position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;color:#f5e8da;background:radial-gradient(circle,#302219,#080605)">
           <strong id="externalSourceTitle">Fuente externa</strong>
           <p id="externalSourceText" style="max-width:560px;color:#c9b9aa">Esta fuente no ofrece un reproductor web directo.</p>
