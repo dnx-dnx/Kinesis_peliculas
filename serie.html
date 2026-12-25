@@ -14,6 +14,11 @@
 @media(max-width:480px){.kynesis-paypal-float{right:10px;bottom:12px;padding:11px 14px;font-size:12px}}
 @media(hover:hover){.kynesis-paypal-float:hover{filter:brightness(1.15);transform:translateY(-1px)}}
 .series-oneclick-play{position:absolute;z-index:7;left:50%;top:50%;transform:translate(-50%,-50%);padding:13px 22px;border:1px solid #e6bd72;border-radius:999px;background:linear-gradient(110deg,#382315,#17100d);color:#ffe3ae;font:700 14px Inter,Arial,sans-serif;box-shadow:0 8px 28px #0009;cursor:pointer}.series-oneclick-play[hidden]{display:none}
+
+/* Fullscreen series: use the entire viewport without changing the playback engine. */
+.series-watch-screen:fullscreen,.series-watch-screen:-webkit-full-screen{width:100%;height:100%;max-width:none;aspect-ratio:auto;background:#000;margin:0;border:0;border-radius:0}
+.series-watch-screen:fullscreen iframe,.series-watch-screen:-webkit-full-screen iframe{width:100%;height:100%;display:block}
+.series-watch-screen:fullscreen .series-fullscreen-control,.series-watch-screen:-webkit-full-screen .series-fullscreen-control{z-index:20;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));touch-action:manipulation}
 </style>
 </head>
 <body>
@@ -121,14 +126,35 @@
  document.getElementById("nextEpisode").addEventListener("click",()=>move(1));
  list.addEventListener("click",e=>{const b=e.target.closest("button[data-episode]");if(!b||!list.contains(b))return;playEpisode(Number(b.dataset.episode));});
  select.addEventListener("change",()=>{currentSeason=Number(select.value);currentEpisode=0;renderSeason();if(seasonEpisodes[0])playEpisode(seasonEpisodes[0].numero);});
- document.getElementById("seriesFullscreen").addEventListener("click",async()=>{
+ const fullscreenButton=document.getElementById("seriesFullscreen");
+ const fullscreenElement=()=>document.fullscreenElement||document.webkitFullscreenElement;
+ let landscapeRequested=false;
+ async function lockLandscape(){
+  if(!landscapeRequested||fullscreenElement()!==screen)return;
+  try{if(window.screen.orientation?.lock)await window.screen.orientation.lock("landscape");}catch(err){console.info("KYNESIS: la orientación horizontal depende del navegador.",err);}
+ }
+ function unlockOrientation(){landscapeRequested=false;try{window.screen.orientation?.unlock?.();}catch(err){console.info("KYNESIS orientation:",err);}}
+ async function toggleSeriesFullscreen(){
   try{
-   if(document.fullscreenElement){await document.exitFullscreen();return;}
+   if(fullscreenElement()===screen){unlockOrientation();if(document.exitFullscreen)await document.exitFullscreen();else if(document.webkitExitFullscreen)document.webkitExitFullscreen();return;}
+   if(fullscreenElement())return;
+   landscapeRequested=true;
    if(screen.requestFullscreen)await screen.requestFullscreen();
-   else if(screen.webkitRequestFullscreen)screen.webkitRequestFullscreen();
-  }catch(err){console.warn("KYNESIS fullscreen:",err);}
- });
- document.addEventListener("fullscreenchange",()=>{const active=document.fullscreenElement===screen;screen.classList.toggle("is-fullscreen",active);if(active)showNav();else{clearTimeout(navHideTimer);screen.classList.remove("show-nav");}});
+   else if(screen.webkitRequestFullscreen)await screen.webkitRequestFullscreen();
+   else{landscapeRequested=false;return;}
+   await lockLandscape();
+  }catch(err){unlockOrientation();console.warn("KYNESIS fullscreen:",err);}
+ }
+ function syncSeriesFullscreen(){
+  const active=fullscreenElement()===screen;screen.classList.toggle("is-fullscreen",active);
+  fullscreenButton.setAttribute("aria-label",active?"Salir de pantalla completa":"Pantalla completa");fullscreenButton.title=active?"Salir de pantalla completa":"Pantalla completa";fullscreenButton.textContent=active?"⛶":"⛶";
+  if(active){showNav();}else{unlockOrientation();clearTimeout(navHideTimer);screen.classList.remove("show-nav");}
+ }
+ fullscreenButton.addEventListener("click",toggleSeriesFullscreen);
+ document.addEventListener("fullscreenchange",syncSeriesFullscreen);
+ document.addEventListener("webkitfullscreenchange",syncSeriesFullscreen);
+ document.addEventListener("fullscreenerror",()=>{unlockOrientation();syncSeriesFullscreen();});
+ document.addEventListener("webkitfullscreenerror",()=>{unlockOrientation();syncSeriesFullscreen();});
 
  oneClickPlay.addEventListener("click",()=>{if(!cineflixReady||!frame.contentWindow)return;frame.contentWindow.postMessage({source:"cineflix-embed",version:1,command:"play"},"https://cineflix.click");oneClickPlay.hidden=true;});
   window.addEventListener("message",e=>{if(e.origin!=="https://cineflix.click"||e.source!==frame.contentWindow)return;const m=e.data;if(m?.source!=="cineflix-embed")return;if(m.event==="ready"){cineflixReady=true;oneClickPlay.hidden=false;oneClickPlay.textContent="▶ Reproducir episodio";}else if(m.event==="playing"){oneClickPlay.hidden=true;trackEpisode("playback_started");startEpisodeTime();}else if(m.event==="pause"||m.event==="ended"||m.event==="error"){stopEpisodeTime();}else if(m.event==="error"){oneClickPlay.hidden=false;oneClickPlay.textContent="↻ Intentar reproducir";}else if(m.event==="episodechange"){const s=Number(m.media?.season),ep=Number(m.media?.episode);if(s&&ep&&s===currentSeason){currentEpisode=ep;renderSeason();}}});
