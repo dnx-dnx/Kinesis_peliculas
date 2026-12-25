@@ -23,6 +23,10 @@
 @media(prefers-reduced-motion:reduce){.latest-track{animation:none}.latest-window{overflow-x:auto;mask-image:none}}
 </style>
 
+<style>
+.kynesis-home .main-nav{min-width:0}.kynesis-home .nav-dropdown-menu{min-width:210px}.kynesis-home .nav-submenu summary{padding:10px 12px;border-radius:7px;justify-content:space-between}.kynesis-home .nav-submenu[open] summary{color:var(--cyan)}.kynesis-home .nav-submenu-links{display:grid;gap:3px;padding-left:10px}.kynesis-home .nav-submenu-links a{white-space:normal}.kynesis-home #kynesisAnalyticsAccess{top:var(--analytics-home-top,260px)!important;right:8px!important;left:auto!important}
+@media(max-width:760px){.kynesis-home .main-nav{justify-content:flex-start;gap:18px;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;padding:8px 2px 12px;white-space:nowrap}.kynesis-home .main-nav>a,.kynesis-home .main-nav>details{flex:0 0 auto}.kynesis-home .nav-dropdown-menu{position:fixed;top:var(--m3u-menu-top,230px);left:12px;right:12px;max-height:55vh;overflow:auto}.kynesis-home .nav-dropdown-menu a{min-height:44px;display:flex;align-items:center}.kynesis-home #kynesisAnalyticsAccess{top:var(--analytics-home-top,260px)!important}}
+</style>
 </head>
 <body class="kynesis-home">
   <header class="topbar">
@@ -30,7 +34,7 @@
     <nav class="main-nav" aria-label="Navegación principal">
       <a class="active" href="#inicio">Inicio</a>
       <a href="#generos">Géneros</a>
-      <a href="#catalogo">Catálogo</a><a href="#catalogo" data-series-filter>Series</a><details class="nav-dropdown" id="tvM3uMenu"><summary>TV M3U <span aria-hidden="true">⌄</span></summary><div class="nav-dropdown-menu"><a href="en-vivo.html">TV Mundo</a><a href="listas.html">TV en Latino</a><a href="tv2.html">2 TV Latino</a><a href="en-vivo.html?lista=documentary">Documentales</a></div></details><a href="radio.html">Radio</a><a href="sentinel.html" class="nav-sentinel">🛡 Sentinel</a>
+      <a href="#catalogo">Catálogo</a><a href="#catalogo" data-series-filter>Series</a><details class="nav-dropdown" id="tvM3uMenu"><summary>M3U <span aria-hidden="true">⌄</span></summary><div class="nav-dropdown-menu"><details class="nav-submenu"><summary>Radio <span aria-hidden="true">⌄</span></summary><div class="nav-submenu-links"><a href="radio.html">Listas y emisoras de radio</a></div></details><details class="nav-submenu"><summary>TV <span aria-hidden="true">⌄</span></summary><div class="nav-submenu-links"><a href="en-vivo.html">TV Mundo</a><a href="listas.html">Listas TV en Latino</a><a href="tv2.html">2 TV Latino</a><a href="en-vivo.html?lista=documentary">Documentales</a></div></details></div></details><a href="sentinel.html" class="nav-sentinel">🛡 Sentinel</a>
 <a href="library.html" class="nav-library library-link-count">Mi biblioteca <span aria-label="Favoritos">♥ <span id="library-count">0</span></span></a>
     </nav>
     <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar películas y series..." autocomplete="off"></label>
@@ -438,5 +442,6 @@
  <script src="lingua.config.js?v=2" defer></script>
   <script src="lingua.dictionaries.js?v=2" defer></script>
   <script src="lingua.engine.js?v=2" defer></script>
-<script src="library-tracker.js" defer></script></body>
+<script src="library-tracker.js" defer></script><script>(()=>{const header=document.querySelector('.kynesis-home .topbar'),menu=document.getElementById('tvM3uMenu');if(!header||!menu)return;let frame=0;function measure(){frame=0;const bottom=Math.ceil(header.getBoundingClientRect().bottom);document.documentElement.style.setProperty('--analytics-home-top',Math.max(110,bottom+12)+'px');document.documentElement.style.setProperty('--m3u-menu-top',Math.max(80,bottom+4)+'px')}function schedule(){if(!frame)frame=requestAnimationFrame(measure)}window.addEventListener('resize',schedule);window.addEventListener('scroll',schedule,{passive:true});if('ResizeObserver'in window)new ResizeObserver(schedule).observe(header);document.addEventListener('click',e=>{if(menu.open&&!menu.contains(e.target))menu.open=false});menu.addEventListener('toggle',()=>{if(!menu.open)menu.querySelectorAll('.nav-submenu').forEach(d=>d.open=false)});schedule()})();</script>
+</body>
 </html>
