@@ -1,0 +1,35 @@
+{
+  "id": "reacher-108978",
+  "tmdbId": 108978,
+  "titulo": "Reacher",
+  "tipo": "Serie",
+  "anio": 2022,
+  "generos": [
+    "Acción",
+    "Crimen",
+    "Drama"
+  ],
+  "descripcion": "Jack Reacher, exinvestigador de la policía militar, se enfrenta a conspiraciones y criminales durante sus viajes.",
+  "temporadasReferenciales": [
+    {
+      "numero": 1,
+      "episodios": 8
+    },
+    {
+      "numero": 2,
+      "episodios": 8
+    },
+    {
+      "numero": 3,
+      "episodios": 8
+    },
+    {
+      "numero": 4,
+      "episodios": 8
+    }
+  ],
+  "fuenteSolicitada": "https://cineflix.click/titulo/serie/108978/reacher",
+  "fuenteOficial": "https://www.primevideo.com/-/es_419/detail/0K16R3PLUFGC2JUE457C26O4OD",
+  "estado": "pendiente_integracion",
+  "nota": "Metadatos referenciales; episodios y poster no verificados en CineFlix. No activar reproductor sin autorización."
+}
