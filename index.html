@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#100d0c">
-  <title>KYNESIS — Tu entretenimiento, tu universo</title>
+  <script>(()=>{let v='dark';try{const s=localStorage.getItem('kynesis-home-theme-v1');if(s==='light'||s==='dark')v=s}catch{}document.documentElement.dataset.kynesisHomeTheme=v;document.documentElement.style.colorScheme=v;document.querySelector('meta[name="theme-color"]').content=v==='light'?'#f7f0e4':'#100d0c'})();</script><title>KYNESIS — Tu entretenimiento, tu universo</title>
   <meta name="description" content="KYNESIS: películas, series y anime en un universo de entretenimiento.">
   <link rel="stylesheet" href="style.css?v=20261220-analytics-position2">
 
@@ -27,7 +27,27 @@
 .kynesis-home .main-nav{min-width:0}.kynesis-home .nav-dropdown-menu{min-width:210px}.kynesis-home .nav-submenu summary{padding:10px 12px;border-radius:7px;justify-content:space-between}.kynesis-home .nav-submenu[open] summary{color:var(--cyan)}.kynesis-home .nav-submenu-links{display:grid;gap:3px;padding-left:10px}.kynesis-home .nav-submenu-links a{white-space:normal}.kynesis-home #kynesisAnalyticsAccess{top:var(--analytics-home-top,260px)!important;right:8px!important;left:auto!important}
 @media(max-width:760px){.kynesis-home .main-nav{justify-content:flex-start;gap:18px;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;padding:8px 2px 12px;white-space:nowrap}.kynesis-home .main-nav>a,.kynesis-home .main-nav>details{flex:0 0 auto}.kynesis-home .nav-dropdown-menu{position:fixed;top:var(--m3u-menu-top,230px);left:12px;right:12px;max-height:55vh;overflow:auto}.kynesis-home .nav-dropdown-menu a{min-height:44px;display:flex;align-items:center}.kynesis-home #kynesisAnalyticsAccess{top:var(--analytics-home-top,260px)!important}}
 </style>
-</head>
+<style>
+/* KYNESIS HOME: light palette only; playback and other pages untouched */
+.kynesis-home .home-theme-toggle{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--text);font:600 12px Inter,Arial,sans-serif;cursor:pointer;white-space:nowrap}.kynesis-home .home-theme-toggle:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+html[data-kynesis-home-theme="light"]{color-scheme:light;--bg:#f7f0e4;--panel:#fffaf2;--panel2:#efe0ca;--line:#cdbb9f;--text:#2b2118;--muted:#62513e;--cyan:#89540e;--blue:#a34e37;--violet:#a04c2b}
+html[data-kynesis-home-theme="light"] .kynesis-home{background:#f7f0e4}
+html[data-kynesis-home-theme="light"] .kynesis-home::before{background:linear-gradient(180deg,#f9f3e9e8,#f4ead9ef),url("cinema-bg.jpg") center/cover no-repeat}
+html[data-kynesis-home-theme="light"] .kynesis-home::after{background:radial-gradient(ellipse at 50% 20%,#e5b66d40,transparent 55%)}
+html[data-kynesis-home-theme="light"] .kynesis-home .topbar{background:#fff8eeeF;border-color:var(--line)}
+html[data-kynesis-home-theme="light"] .kynesis-home .hero{background:linear-gradient(90deg,#fff9eff5,#f6ead9d9 52%,#f1d8b68c),url("cinema-bg.jpg") center 44%/cover no-repeat}
+html[data-kynesis-home-theme="light"] .kynesis-home .hero::after{background:linear-gradient(90deg,#fff8ef,transparent 75%),linear-gradient(0deg,#f7f0e4,transparent 24%)}
+html[data-kynesis-home-theme="light"] .kynesis-home .hero-text,html[data-kynesis-home-theme="light"] .kynesis-home .hero-bottom{color:#594633}
+html[data-kynesis-home-theme="light"] .kynesis-home .hero h1 span{text-shadow:none}
+html[data-kynesis-home-theme="light"] .kynesis-home .latest-releases{background:radial-gradient(ellipse at 50% 0%,#e8c47b55,transparent 65%),linear-gradient(#fff8eb,#f5e9d4);border-color:#cdbb9f}
+html[data-kynesis-home-theme="light"] .kynesis-home .latest-heading h2{color:#3a2b18}
+html[data-kynesis-home-theme="light"] .kynesis-home .latest-heading p:not(.eyebrow),html[data-kynesis-home-theme="light"] .kynesis-home .latest-live,html[data-kynesis-home-theme="light"] .kynesis-home .latest-empty{color:#62502f}
+html[data-kynesis-home-theme="light"] .kynesis-home .nav-dropdown-menu,html[data-kynesis-home-theme="light"] .kynesis-home .movie-card,html[data-kynesis-home-theme="light"] .kynesis-home .filter-chip,html[data-kynesis-home-theme="light"] .kynesis-home .more-genres-wrap{background:#fff9ef;color:#493722;border-color:var(--line)}
+html[data-kynesis-home-theme="light"] .kynesis-home .filter-chip.selected,html[data-kynesis-home-theme="light"] .kynesis-home .filter-chip:hover,html[data-kynesis-home-theme="light"] .kynesis-home .nav-dropdown-menu a:hover{background:#ead5b4;color:#70440c}
+html[data-kynesis-home-theme="light"] .kynesis-home .section,html[data-kynesis-home-theme="light"] .kynesis-home footer{color:var(--text)}
+html[data-kynesis-home-theme="light"] .kynesis-home .primary-btn{color:#fff}
+@media(max-width:760px){.kynesis-home .home-theme-toggle{min-height:40px;padding:0 9px;font-size:11px}.kynesis-home .search{width:auto;flex:1;min-width:100px}.kynesis-home .topbar{gap:10px 12px}}
+</style></head>
 <body class="kynesis-home">
   <header class="topbar">
     <a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a>
@@ -38,6 +58,7 @@
 <a href="library.html" class="nav-library library-link-count">Mi biblioteca <span aria-label="Favoritos">♥ <span id="library-count">0</span></span></a>
     </nav>
     <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar películas y series..." autocomplete="off"></label>
+    <button type="button" id="homeThemeToggle" class="home-theme-toggle" aria-label="Cambiar modo de apariencia">☀ <span>Modo claro</span></button>
   </header>
 
   <main>
@@ -443,5 +464,5 @@
   <script src="lingua.dictionaries.js?v=2" defer></script>
   <script src="lingua.engine.js?v=2" defer></script>
 <script src="library-tracker.js" defer></script><script>(()=>{const header=document.querySelector('.kynesis-home .topbar'),menu=document.getElementById('tvM3uMenu');if(!header||!menu)return;let frame=0;function measure(){frame=0;const bottom=Math.ceil(header.getBoundingClientRect().bottom);document.documentElement.style.setProperty('--analytics-home-top',Math.max(110,bottom+12)+'px');document.documentElement.style.setProperty('--m3u-menu-top',Math.max(80,bottom+4)+'px')}function schedule(){if(!frame)frame=requestAnimationFrame(measure)}window.addEventListener('resize',schedule);window.addEventListener('scroll',schedule,{passive:true});if('ResizeObserver'in window)new ResizeObserver(schedule).observe(header);document.addEventListener('click',e=>{if(menu.open&&!menu.contains(e.target))menu.open=false});menu.addEventListener('toggle',()=>{if(!menu.open)menu.querySelectorAll('.nav-submenu').forEach(d=>d.open=false)});schedule()})();</script>
-</body>
+<script>(()=>{const b=document.getElementById('homeThemeToggle');if(!b)return;function paint(v){b.textContent='';const icon=document.createElement('span');icon.setAttribute('aria-hidden','true');icon.textContent=v==='dark'?'☀':'☾';const label=document.createElement('span');label.textContent=v==='dark'?'Modo claro':'Modo oscuro';b.append(icon,label);b.setAttribute('aria-label',label.textContent);b.setAttribute('aria-pressed',String(v==='light'));document.documentElement.dataset.kynesisHomeTheme=v;document.documentElement.style.colorScheme=v;document.querySelector('meta[name="theme-color"]').content=v==='light'?'#f7f0e4':'#100d0c'}paint(document.documentElement.dataset.kynesisHomeTheme||'dark');b.addEventListener('click',()=>{const v=document.documentElement.dataset.kynesisHomeTheme==='light'?'dark':'light';paint(v);try{localStorage.setItem('kynesis-home-theme-v1',v)}catch{}})})();</script></body>
 </html>
