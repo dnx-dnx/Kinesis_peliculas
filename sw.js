@@ -1,4 +1,4 @@
-const CACHE_NAME = "kynesis-shell-v17";
+const CACHE_NAME = "kynesis-shell-v18";
 const APP_SHELL = [
   "./", "./index.html", "./radio.html", "./en-vivo.html",
   "./listas.html", "./listas2.html", "./tv2.html", "./ver.html", "./serie.html",
@@ -39,6 +39,7 @@ self.addEventListener("fetch", event => {
     path.endsWith("/library-premium.js") ||
     path.endsWith("/recommendations.js") ||
     path.endsWith("/smart-posters.js") ||
+    path.endsWith("/library-search.js") ||
     path.endsWith("/catalogos/catalogo.json") ||
     path.endsWith("/catalogos/series.json");
 
