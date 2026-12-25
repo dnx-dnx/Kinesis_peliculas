@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="style.css?v=20261220-analytics-position2">
 
 <style>
-.support-paypal-email{margin:10px 0;padding:11px 12px;border:1px solid #493322;border-radius:7px;background:#100d0c;color:#f6eee4;font-size:13px;overflow-wrap:anywhere}.support-paypal-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:10px;padding:12px 14px;border:1px solid #6ea8df;border-radius:7px;background:linear-gradient(100deg,#003087,#0070ba);color:#fff;text-decoration:none;font:700 13px Inter,Arial,sans-serif;box-shadow:0 5px 16px #0005;transition:filter .2s,transform .2s}.support-paypal-btn:hover{filter:brightness(1.12);transform:translateY(-1px)}.support-paypal-btn span{font-size:17px}.main-nav{align-items:center}.nav-dropdown{position:relative;color:var(--muted);font-size:13px}.nav-dropdown summary{list-style:none;cursor:pointer;white-space:nowrap;display:flex;align-items:center;gap:7px;padding:10px 0}.nav-dropdown summary::-webkit-details-marker{display:none}.nav-dropdown[open] summary,.nav-dropdown summary:hover{color:var(--cyan)}.nav-dropdown summary span{font-size:17px;transition:transform .2s}.nav-dropdown[open] summary span{transform:rotate(180deg)}.nav-dropdown-menu{position:absolute;top:calc(100% + 10px);left:0;z-index:30;min-width:175px;padding:7px;border:1px solid var(--line);border-radius:11px;background:rgba(18,13,10,.96);backdrop-filter:blur(18px);box-shadow:0 14px 34px #0009;display:grid;gap:3px}.nav-dropdown-menu a{padding:10px 12px;border-radius:7px;color:var(--muted);white-space:nowrap}.nav-dropdown-menu a:hover{background:#ffffff10;color:var(--cyan)}@media(max-width:760px){.main-nav{gap:clamp(12px,3vw,22px);overflow:visible}.nav-dropdown-menu{position:fixed;top:auto;margin-top:2px}}
+.support-paypal-email{margin:10px 0;padding:11px 12px;border:1px solid #493322;border-radius:7px;background:#100d0c;color:#f6eee4;font-size:13px;overflow-wrap:anywhere}.support-paypal-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:10px;padding:12px 14px;border:1px solid #6ea8df;border-radius:7px;background:linear-gradient(100deg,#003087,#0070ba);color:#fff;text-decoration:none;font:700 13px Inter,Arial,sans-serif;box-shadow:0 5px 16px #0005;transition:filter .2s,transform .2s}.support-paypal-btn:hover{filter:brightness(1.12);transform:translateY(-1px)}.support-paypal-btn span{font-size:17px}.kynesis-home .sentinel-badge{display:none}.main-nav{align-items:center}.nav-dropdown{position:relative;color:var(--muted);font-size:13px}.nav-dropdown summary{list-style:none;cursor:pointer;white-space:nowrap;display:flex;align-items:center;gap:7px;padding:10px 0}.nav-dropdown summary::-webkit-details-marker{display:none}.nav-dropdown[open] summary,.nav-dropdown summary:hover{color:var(--cyan)}.nav-dropdown summary span{font-size:17px;transition:transform .2s}.nav-dropdown[open] summary span{transform:rotate(180deg)}.nav-dropdown-menu{position:absolute;top:calc(100% + 10px);left:0;z-index:30;min-width:175px;padding:7px;border:1px solid var(--line);border-radius:11px;background:rgba(18,13,10,.96);backdrop-filter:blur(18px);box-shadow:0 14px 34px #0009;display:grid;gap:3px}.nav-dropdown-menu a{padding:10px 12px;border-radius:7px;color:var(--muted);white-space:nowrap}.nav-dropdown-menu a:hover{background:#ffffff10;color:var(--cyan)}@media(max-width:760px){.main-nav{gap:clamp(12px,3vw,22px);overflow:visible}.nav-dropdown-menu{position:fixed;top:auto;margin-top:2px}}
 </style>
 <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/kynesis.svg" type="image/svg+xml"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="KYNESIS">
 
@@ -24,13 +24,13 @@
 </style>
 
 </head>
-<body>
+<body class="kynesis-home">
   <header class="topbar">
     <a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a>
     <nav class="main-nav" aria-label="Navegación principal">
       <a class="active" href="#inicio">Inicio</a>
       <a href="#generos">Géneros</a>
-      <a href="#catalogo">Catálogo</a><a href="#catalogo" data-series-filter>Series</a><details class="nav-dropdown" id="tvM3uMenu"><summary>TV M3U <span aria-hidden="true">⌄</span></summary><div class="nav-dropdown-menu"><a href="en-vivo.html">TV Mundo</a><a href="listas.html">TV en Latino</a><a href="tv2.html">2 TV Latino</a><a href="en-vivo.html?lista=documentary">Documentales</a></div></details><a href="radio.html">Radio</a>
+      <a href="#catalogo">Catálogo</a><a href="#catalogo" data-series-filter>Series</a><details class="nav-dropdown" id="tvM3uMenu"><summary>TV M3U <span aria-hidden="true">⌄</span></summary><div class="nav-dropdown-menu"><a href="en-vivo.html">TV Mundo</a><a href="listas.html">TV en Latino</a><a href="tv2.html">2 TV Latino</a><a href="en-vivo.html?lista=documentary">Documentales</a></div></details><a href="radio.html">Radio</a><a href="sentinel.html" class="nav-sentinel">🛡 Sentinel</a>
     </nav>
     <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar películas y series..." autocomplete="off"></label>
   </header>
@@ -433,6 +433,7 @@
 })();
 </script>
   <script src="analytics-access.js?v=1" defer></script>
+  <script src="sentinel-guard.js?v=2" data-name="KYNESIS SENTINEL" defer></script>
  <script src="lingua.config.js?v=2" defer></script>
   <script src="lingua.dictionaries.js?v=2" defer></script>
   <script src="lingua.engine.js?v=2" defer></script>
