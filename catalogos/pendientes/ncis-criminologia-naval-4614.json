@@ -1,0 +1,21 @@
+{
+  "id": "ncis-criminologia-naval-4614",
+  "tmdbId": 4614,
+  "titulo": "NCIS: Criminología Naval",
+  "tituloOriginal": "NCIS",
+  "tipo": "Serie",
+  "anio": 2003,
+  "fechaEstreno": "2003-09-23",
+  "generos": [
+    "Crimen",
+    "Drama",
+    "Acción",
+    "Aventura"
+  ],
+  "descripcion": "Un equipo de agentes del Servicio de Investigación Criminal de la Marina investiga delitos vinculados con la Armada y el Cuerpo de Marines.",
+  "poster": "https://image.tmdb.org/t/p/w500/4fXBP3R2n193C6QvthPmvFprNs0.jpg",
+  "temporadas": [],
+  "temporadasReportadas": 24,
+  "episodiosReportados": 527,
+  "estado": "Ficha pendiente de publicación y configuración de reproducción autorizada"
+}
