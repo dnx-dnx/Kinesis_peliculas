@@ -35,6 +35,23 @@
     "nota": "Enlace externo proporcionado por el usuario. Reproducción no verificada."
   },
   {
+    "id": "dune-1-2021-438631",
+    "titulo": "Duna Parte 1",
+    "tituloOriginal": "Dune: Part One",
+    "tipo": "Película",
+    "anio": 2021,
+    "generos": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/ver/pelicula/438631",
+    "nota": "Enlace externo proporcionado por el usuario. Reproducción no verificada."
+  },
+  {
     "id": "capitan-america-un-nuevo-mundo-2025-822119",
     "titulo": "Capitán América: Un nuevo mundo",
     "tituloOriginal": "Captain America: Brave New World",
