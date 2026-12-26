@@ -1,5 +1,23 @@
 [
   {
+    "id": "dune-2026-1170608",
+    "titulo": "Dune",
+    "tituloOriginal": "Dune: Part Three",
+    "tipo": "Película",
+    "anio": 2026,
+    "fechaEstreno": "2026-12-18",
+    "generos": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción",
+      "Drama"
+    ],
+    "poster": "https://www.dunemovie.com/toolkit/media/official_art/DUNE3_VERT_MAIN_2764x4096_DOM.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/ver/pelicula/1170608",
+    "nota": "Enlace externo proporcionado por el usuario. Reproducción no verificada."
+  },
+  {
     "id": "capitan-america-un-nuevo-mundo-2025-822119",
     "titulo": "Capitán América: Un nuevo mundo",
     "tituloOriginal": "Captain America: Brave New World",
