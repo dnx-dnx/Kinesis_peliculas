@@ -113,7 +113,7 @@ function renderPagination(total){
     nav.addEventListener("click",e=>{const btn=e.target.closest("button[data-page]");if(!btn||btn.disabled)return;currentPage=Number(btn.dataset.page);renderCatalog();document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});});
   }
   nav.hidden=total<=1;nav.replaceChildren();if(total<=1)return;
-  const add=(label,page,disabled=false)=>{const b=document.createElement("button");b.type="button";b.textContent=label;b.dataset.page=page;b.disabled=disabled;if(page===currentPage&&/^\\d+$/.test(label))b.setAttribute("aria-current","page");nav.appendChild(b);};
+  const add=(label,page,disabled=false)=>{const b=document.createElement("button");b.type="button";b.textContent=label;b.dataset.page=page;b.disabled=disabled;if(page===currentPage&&/^\d+$/.test(label))b.setAttribute("aria-current","page");nav.appendChild(b);};
   add("‹ Anterior",currentPage-1,currentPage===1);
   const numbers=new Set([1,total]);for(let i=Math.max(1,currentPage-2);i<=Math.min(total,currentPage+2);i++)numbers.add(i);
   let last=0;[...numbers].sort((a,b)=>a-b).forEach(n=>{if(n-last>1){const gap=document.createElement("span");gap.textContent="…";nav.appendChild(gap);}add(String(n),n);last=n;});
