@@ -9,7 +9,9 @@ const GENRES = [
 let catalog = [];
 let activeType = "Todos";
 let activeGenre = "Todos";
-const MAX_CATALOG_ITEMS = 50;
+const PAGE_SIZE = 50;
+let currentPage = 1;
+let previousFilterKey = "";
 const FEATURED_GENRES = ["Romance", "Acción", "Ciencia ficción", "Series"];
 
 const genreGrid = document.getElementById("genreGrid");
@@ -81,17 +83,41 @@ function posterMarkup(item){
 }
 function renderCatalog(){
   const q=searchInput.value.trim().toLowerCase();
-  const filtered=catalog.slice(0,MAX_CATALOG_ITEMS).filter(item=>{
+  const filtered=catalog.filter(item=>{
     const typeOk=activeType==="Todos" || item.tipo===activeType;
     const yearOk=activeGenre!=="Estrenos" || (item.tipo==="Película" && Number(item.anio)===currentYear);
     const genreOk=activeGenre==="Todos" || activeGenre==="Estrenos" || (activeGenre==="Series" ? item.tipo==="Serie" : (item.generos||[]).includes(activeGenre));
     const textOk=!q || `${item.titulo} ${(item.generos||[]).join(" ")} ${item.descripcion||""}`.toLowerCase().includes(q);
     return typeOk && yearOk && genreOk && textOk;
   });
-  document.getElementById("resultCount").textContent=`${filtered.length} de ${MAX_CATALOG_ITEMS} espacios disponibles`;
-  movieGrid.innerHTML=filtered.map(item=>`<article class="movie-card" data-id="${escapeHtml(item.id)}">${posterMarkup(item)}<div class="card-info"><h3>${escapeHtml(item.titulo)}</h3><div class="card-meta">${(item.generos||[]).map(g=>`<span class="genre-tag">${escapeHtml(g)}</span>`).join("")||`<span class="genre-tag genre-tag-missing">Sin género</span>`}${item.anio?`<span class="movie-year">${escapeHtml(item.anio)}</span>`:""}</div></div></article>`).join("");
+  const filterKey = JSON.stringify([q,activeType,activeGenre]);
+  if(filterKey !== previousFilterKey){currentPage=1;previousFilterKey=filterKey;}
+  const pages=Math.ceil(filtered.length/PAGE_SIZE);
+  currentPage=Math.min(Math.max(1,currentPage),Math.max(1,pages));
+  const visible=filtered.slice((currentPage-1)*PAGE_SIZE,currentPage*PAGE_SIZE);
+  const countType=activeType==="Serie"?"series":activeType==="Película"?"películas":activeType==="Anime"?"anime":"títulos";
+  const title=document.getElementById("catalogTitle");
+  if(activeGenre==="Todos")title.textContent=`${filtered.length} ${countType}`;
+  document.getElementById("resultCount").textContent=filtered.length?`Mostrando ${(currentPage-1)*PAGE_SIZE+1}–${(currentPage-1)*PAGE_SIZE+visible.length} de ${filtered.length} ${countType}`:`0 resultados`;
+  renderPagination(pages);
+  movieGrid.innerHTML=visible.map(item=>`<article class="movie-card" data-id="${escapeHtml(item.id)}">${posterMarkup(item)}<div class="card-info"><h3>${escapeHtml(item.titulo)}</h3><div class="card-meta">${(item.generos||[]).map(g=>`<span class="genre-tag">${escapeHtml(g)}</span>`).join("")||`<span class="genre-tag genre-tag-missing">Sin género</span>`}${item.anio?`<span class="movie-year">${escapeHtml(item.anio)}</span>`:""}</div></div></article>`).join("");
   emptyState.hidden=filtered.length!==0;
   return filtered.length;
+}
+function renderPagination(total){
+  let nav=document.getElementById("catalogPagination");
+  if(!nav){
+    nav=document.createElement("nav");nav.id="catalogPagination";nav.setAttribute("aria-label","Páginas del catálogo");
+    document.getElementById("emptyState").insertAdjacentElement("afterend",nav);
+    const css=document.createElement("style");css.textContent="#catalogPagination{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;margin:24px 0}#catalogPagination button{min-width:42px;min-height:44px;padding:8px 12px;border:1px solid #b18b43;border-radius:8px;background:transparent;color:inherit;cursor:pointer;font:inherit}#catalogPagination button[aria-current=page]{background:#c99b3c;color:#160f06;font-weight:700}#catalogPagination button:disabled{opacity:.4;cursor:default}";document.head.appendChild(css);
+    nav.addEventListener("click",e=>{const btn=e.target.closest("button[data-page]");if(!btn||btn.disabled)return;currentPage=Number(btn.dataset.page);renderCatalog();document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});});
+  }
+  nav.hidden=total<=1;nav.replaceChildren();if(total<=1)return;
+  const add=(label,page,disabled=false)=>{const b=document.createElement("button");b.type="button";b.textContent=label;b.dataset.page=page;b.disabled=disabled;if(page===currentPage&&/^\\d+$/.test(label))b.setAttribute("aria-current","page");nav.appendChild(b);};
+  add("‹ Anterior",currentPage-1,currentPage===1);
+  const numbers=new Set([1,total]);for(let i=Math.max(1,currentPage-2);i<=Math.min(total,currentPage+2);i++)numbers.add(i);
+  let last=0;[...numbers].sort((a,b)=>a-b).forEach(n=>{if(n-last>1){const gap=document.createElement("span");gap.textContent="…";nav.appendChild(gap);}add(String(n),n);last=n;});
+  add("Siguiente ›",currentPage+1,currentPage===total);
 }
 function normalizeVideoUrl(url){
   if(!url)return "";
