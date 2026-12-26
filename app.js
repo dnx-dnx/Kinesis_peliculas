@@ -105,19 +105,33 @@ function renderCatalog(){
   return filtered.length;
 }
 function renderPagination(total){
-  let nav=document.getElementById("catalogPagination");
-  if(!nav){
-    nav=document.createElement("nav");nav.id="catalogPagination";nav.setAttribute("aria-label","Páginas del catálogo");
-    document.getElementById("emptyState").insertAdjacentElement("afterend",nav);
-    const css=document.createElement("style");css.textContent="#catalogPagination{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;margin:24px 0}#catalogPagination button{min-width:42px;min-height:44px;padding:8px 12px;border:1px solid #b18b43;border-radius:8px;background:transparent;color:inherit;cursor:pointer;font:inherit}#catalogPagination button[aria-current=page]{background:#c99b3c;color:#160f06;font-weight:700}#catalogPagination button:disabled{opacity:.4;cursor:default}";document.head.appendChild(css);
-    nav.addEventListener("click",e=>{const btn=e.target.closest("button[data-page]");if(!btn||btn.disabled)return;currentPage=Number(btn.dataset.page);renderCatalog();document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});});
+  const top=document.getElementById("resultCount");
+  const bottom=document.getElementById("movieGrid");
+  const cssId="kynesis-pagination-style";
+  if(!document.getElementById(cssId)){
+    const css=document.createElement("style");css.id=cssId;
+    css.textContent=".kynesis-pagination{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;margin:16px 0 24px}.kynesis-pagination button{min-width:42px;min-height:44px;padding:8px 12px;border:1px solid #b18b43;border-radius:8px;background:#21170f;color:#ffe1a0;cursor:pointer;font:inherit}.kynesis-pagination button[aria-current=page]{background:#c99b3c;color:#160f06;font-weight:700}.kynesis-pagination button:disabled{opacity:.4;cursor:default}.kynesis-pagination[hidden]{display:none!important}";
+    document.head.appendChild(css);
   }
-  nav.hidden=total<=1;nav.replaceChildren();if(total<=1)return;
-  const add=(label,page,disabled=false)=>{const b=document.createElement("button");b.type="button";b.textContent=label;b.dataset.page=page;b.disabled=disabled;if(page===currentPage&&/^\d+$/.test(label))b.setAttribute("aria-current","page");nav.appendChild(b);};
-  add("‹ Anterior",currentPage-1,currentPage===1);
-  const numbers=new Set([1,total]);for(let i=Math.max(1,currentPage-2);i<=Math.min(total,currentPage+2);i++)numbers.add(i);
-  let last=0;[...numbers].sort((a,b)=>a-b).forEach(n=>{if(n-last>1){const gap=document.createElement("span");gap.textContent="…";nav.appendChild(gap);}add(String(n),n);last=n;});
-  add("Siguiente ›",currentPage+1,currentPage===total);
+  function getNav(id,anchor,position){
+    let nav=document.getElementById(id);
+    if(!nav){
+      nav=document.createElement("nav");nav.id=id;nav.className="kynesis-pagination";nav.setAttribute("aria-label","Páginas del catálogo");
+      anchor.insertAdjacentElement(position,nav);
+      nav.addEventListener("click",e=>{const btn=e.target.closest("button[data-page]");if(!btn||btn.disabled)return;currentPage=Number(btn.dataset.page);renderCatalog();document.getElementById("catalogo").scrollIntoView({behavior:"smooth"});});
+    }
+    return nav;
+  }
+  const topNav=getNav("catalogPaginationTop",top,"afterend");
+  const bottomNav=getNav("catalogPaginationBottom",bottom,"afterend");
+  [topNav,bottomNav].forEach(nav=>{
+    nav.hidden=total===0;nav.replaceChildren();if(total===0)return;
+    const add=(label,page,disabled=false)=>{const b=document.createElement("button");b.type="button";b.textContent=label;b.dataset.page=page;b.disabled=disabled;if(page===currentPage&&/^\\d+$/.test(label))b.setAttribute("aria-current","page");nav.appendChild(b);};
+    add("‹ Anterior",currentPage-1,currentPage===1);
+    const numbers=new Set([1,total]);for(let i=Math.max(1,currentPage-2);i<=Math.min(total,currentPage+2);i++)numbers.add(i);
+    let last=0;[...numbers].sort((a,b)=>a-b).forEach(n=>{if(n-last>1){const gap=document.createElement("span");gap.textContent="…";nav.appendChild(gap);}add(String(n),n);last=n;});
+    add("Siguiente ›",currentPage+1,currentPage===total);
+  });
 }
 function normalizeVideoUrl(url){
   if(!url)return "";
