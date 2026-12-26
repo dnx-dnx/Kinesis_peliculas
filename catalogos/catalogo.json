@@ -18,6 +18,23 @@
     "nota": "Enlace externo proporcionado por el usuario. Reproducción no verificada."
   },
   {
+    "id": "dune-2-2024-693134",
+    "titulo": "Duna 2",
+    "tituloOriginal": "Dune: Part Two",
+    "tipo": "Película",
+    "anio": 2024,
+    "generos": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/8uO0gUM8aNqYLs1OsTBQiXu0fEv.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/ver/pelicula/693134",
+    "nota": "Enlace externo proporcionado por el usuario. Reproducción no verificada."
+  },
+  {
     "id": "capitan-america-un-nuevo-mundo-2025-822119",
     "titulo": "Capitán América: Un nuevo mundo",
     "tituloOriginal": "Captain America: Brave New World",
