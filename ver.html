@@ -231,7 +231,7 @@
       let activeEmbedUrl='';
       const fullscreenButton=document.getElementById('kupFullscreen');
       const reloadButton=document.getElementById('kupReload');
-      if(reloadButton){reloadButton.addEventListener('click',()=>{if(!activeEmbedUrl)return;const frame=document.getElementById('kynesis-frame');const status=document.getElementById('playerStatus');frame.src='about:blank';requestAnimationFrame(()=>{frame.src=activeEmbedUrl;if(status)status.textContent='Recargando reproductor…';});});}
+      if(reloadButton){reloadButton.addEventListener('click',()=>{if(!activeEmbedUrl)return;const frame=document.getElementById('kynesis-frame');const status=document.getElementById('playerStatus');if(frame.getAttribute('src')===activeEmbedUrl){if(status)status.textContent='El reproductor ya está cargado. Usa el botón de reproducción dentro del proveedor o abre el reproductor directo (TV). No recargamos automáticamente la verificación.';return;}frame.src=activeEmbedUrl;if(status)status.textContent='Reproductor cargado.';});}
       const playerStage=document.getElementById('kupStage');
       let controlsHideTimer=null;
       function isPlayerFullscreen(){return document.fullscreenElement===playerStage||document.webkitFullscreenElement===playerStage;}
@@ -378,29 +378,31 @@
               oneClickButton.hidden=true;
               oneClickButton.setAttribute('aria-label','Iniciar reproducción con un clic');
               playerStage.appendChild(oneClickButton);
-              let cineflixReady=false;
+              let cineflixReady=false,playPending=false;
               const onCineflixMessage=event=>{
                 if(event.origin!=='https://cineflix.click'||event.source!==frame.contentWindow)return;
                 const message=event.data;
                 if(!message||message.source!=='cineflix-embed')return;
                 if(message.event==='ready'){
                   cineflixReady=true;
-                  oneClickButton.hidden=false;
+                  if(!playPending)oneClickButton.hidden=false;
                 }else if(message.event==='playing'){
+                  playPending=false;
                   trackContentEvent('playback_started',movie,'CineFlix');startPlayerActivity(movie,activeEmbedUrl);
                   oneClickButton.hidden=true;
                   if(status)status.textContent='Reproduciendo mediante CineFlix';
-                }else if(message.event==='pause'||message.event==='ended'){stopPlayerActivity();}else if(message.event==='error'){stopPlayerActivity();
+                }else if(message.event==='pause'||message.event==='ended'){playPending=false;stopPlayerActivity();}else if(message.event==='error'){playPending=false;stopPlayerActivity();
                   oneClickButton.hidden=false;
-                  if(status)status.textContent='CineFlix: '+(message.data?.message||'No se pudo iniciar la reproducción');
+                  if(status)status.textContent='CineFlix no pudo iniciar. Completa la verificación dentro del reproductor; si falla, usa Abrir reproductor directo (TV).';
                 }
               };
               window.addEventListener('message',onCineflixMessage);
               oneClickButton.addEventListener('click',()=>{
-                if(!cineflixReady)return;
+                if(!cineflixReady||playPending)return;
+                playPending=true;
                 frame.contentWindow.postMessage({source:'cineflix-embed',version:1,command:'play'},'https://cineflix.click');
                 oneClickButton.hidden=true;
-                if(status)status.textContent='Enviando orden de reproducción…';
+                if(status)status.textContent='Esperando al proveedor. Si solicita verificación, complétala dentro del reproductor.';
               });
             }
             frame.onload=()=>{if(!host.includes('cineflix.click'))startPlayerActivity(movie,embedUrl);};
