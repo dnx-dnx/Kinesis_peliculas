@@ -47,6 +47,15 @@ html[data-kynesis-home-theme="light"] .kynesis-home .filter-chip.selected,html[d
 html[data-kynesis-home-theme="light"] .kynesis-home .section,html[data-kynesis-home-theme="light"] .kynesis-home footer{color:var(--text)}
 html[data-kynesis-home-theme="light"] .kynesis-home .primary-btn{color:#fff}
 @media(max-width:760px){.kynesis-home .home-theme-toggle{min-height:40px;padding:0 9px;font-size:11px}.kynesis-home .search{width:auto;flex:1;min-width:100px}.kynesis-home .topbar{gap:10px 12px}}
+/* Cabecera móvil: búsqueda y tema en celdas separadas */
+@media(max-width:760px){
+ .kynesis-home .topbar{display:grid;grid-template-columns:minmax(0,1fr) max-content;grid-template-areas:"brand ." "search theme" "nav nav";align-items:center;gap:10px 12px;height:auto;padding:12px 4%}
+ .kynesis-home .topbar>.brand{grid-area:brand;min-width:0}
+ .kynesis-home .topbar>.search{grid-area:search;width:100%;min-width:0;margin:0;box-sizing:border-box}
+ .kynesis-home .topbar>.search input{min-width:0;flex:1}
+ .kynesis-home .topbar>.home-theme-toggle{grid-area:theme;position:static;min-width:0;min-height:44px;justify-content:center}
+ .kynesis-home .topbar>.main-nav{grid-area:nav;width:100%;min-width:0;box-sizing:border-box}
+}
 </style></head>
 <body class="kynesis-home">
   <header class="topbar">
