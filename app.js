@@ -7,7 +7,7 @@ const GENRES = [
   ["Navidad","❄"],["Romance juvenil","♡"]
 ];
 let catalog = [];
-let activeType = "Todos";
+let activeType = "Película"; // El catálogo inicial pagina exclusivamente películas.
 let activeGenre = "Todos";
 const PAGE_SIZE = 50;
 let currentPage = 1;
