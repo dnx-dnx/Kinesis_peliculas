@@ -233,6 +233,22 @@
       const reloadButton=document.getElementById('kupReload');
       if(reloadButton){reloadButton.addEventListener('click',()=>{if(!activeEmbedUrl)return;const frame=document.getElementById('kynesis-frame');const status=document.getElementById('playerStatus');if(frame.getAttribute('src')===activeEmbedUrl){if(status)status.textContent='El reproductor ya está cargado. Usa el botón de reproducción dentro del proveedor o abre el reproductor directo (TV). No recargamos automáticamente la verificación.';return;}frame.src=activeEmbedUrl;if(status)status.textContent='Reproductor cargado.';});}
       const playerStage=document.getElementById('kupStage');
+      // Android: zoom visual sin cambiar la fuente ni el motor del iframe.
+      if(playerStage){
+        const style=document.createElement('style');
+        style.textContent='.kup-stage.kup-android-zoom{overflow:hidden;background:#000}.kup-stage.kup-android-zoom iframe{position:absolute!important;left:50%;top:50%;width:125%!important;height:125%!important;min-height:0!important;transform:translate(-50%,-50%);transform-origin:center}.kup-zoom-toggle{position:absolute;right:12px;bottom:48px;z-index:2147483646;border:1px solid #e6b96d;border-radius:8px;background:#120d0ae8;color:#ffe0a0;padding:10px 14px;min-height:44px;font:600 13px Inter,sans-serif;touch-action:manipulation}.kup-controls-hidden .kup-zoom-toggle{opacity:0;pointer-events:none}';
+        document.head.appendChild(style);
+        const zoom=document.createElement('button');
+        zoom.type='button';zoom.className='kup-zoom-toggle';zoom.textContent='⛶ Ampliar';zoom.setAttribute('aria-label','Ampliar imagen');
+        playerStage.appendChild(zoom);
+        zoom.addEventListener('click',()=>{
+          const active=playerStage.classList.toggle('kup-android-zoom');
+          zoom.textContent=active?'⊡ Original':'⛶ Ampliar';
+          zoom.setAttribute('aria-pressed',String(active));
+          zoom.setAttribute('aria-label',active?'Volver al tamaño original':'Ampliar imagen');
+        });
+      }
+
       let controlsHideTimer=null;
       function isPlayerFullscreen(){return document.fullscreenElement===playerStage||document.webkitFullscreenElement===playerStage;}
       function showPlayerControls(){
