@@ -87,7 +87,10 @@ function renderCatalog(){
     const typeOk=activeType==="Todos" || item.tipo===activeType;
     const yearOk=activeGenre!=="Estrenos" || (item.tipo==="Película" && Number(item.anio)===currentYear);
     const genreOk=activeGenre==="Todos" || activeGenre==="Estrenos" || (activeGenre==="Series" ? item.tipo==="Serie" : (item.generos||[]).includes(activeGenre));
-    const textOk=!q || `${item.titulo} ${(item.generos||[]).join(" ")} ${item.descripcion||""}`.toLowerCase().includes(q);
+    const normalizeSearch=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+    const words=normalizeSearch(q).split(/\s+/).filter(Boolean);
+    const haystack=normalizeSearch(`${item.titulo} ${(item.generos||[]).join(" ")} ${item.descripcion||""}`);
+    const textOk=words.every(w=>haystack.includes(w));
     return typeOk && yearOk && genreOk && textOk;
   });
   const filterKey = JSON.stringify([q,activeType,activeGenre]);
