@@ -158,6 +158,55 @@
       const params=new URLSearchParams(location.search);
       const id=params.get('id');
       let finished=false;
+      // Direct media only; do not inspect or bypass third-party iframe.
+      async function connectDataSaver(movie,source){
+        const root=document.querySelector('.kup-data'),stage=document.getElementById('kupStage'),frame=document.getElementById('kynesis-frame');
+        const note=root.querySelector('[role=status]'),normal=root.querySelector('[data-movie-normal]');
+        const buttons=[...root.querySelectorAll('.data-menu button')].filter(b=>b!==normal);
+        const valid=v=>{if(typeof v!=='string'||!v)return null;try{const u=new URL(v,location.href);return /^https?:$/.test(u.protocol)?u.href:null}catch{return null}};
+        const variants=new Map(),config=movie.fuentesCalidad||movie.qualitySources||{};
+        if(config&&typeof config==='object'&&!Array.isArray(config))for(const h of [144,240]){const v=valid(config[h]);if(v)variants.set(h,v);}
+        const direct=valid(movie.hlsUrl||movie.videoUrl||(/\.(m3u8|mp4)(?:[?#]|$)/i.test(source)?source:''));
+        const manifest=direct&&/\.m3u8(?:[?#]|$)/i.test(direct)?direct:null,progressive=direct&&!manifest?direct:null;
+        const video=document.createElement('video');video.controls=true;video.playsInline=true;video.preload='metadata';
+        video.setAttribute('aria-label','Reproductor directo KYNESIS');Object.assign(video.style,{display:'block',width:'100%',height:'100%',background:'#000'});
+        let hls=null,levels=[],mode='normal',token=0;
+        function paint(){
+          normal.setAttribute('aria-pressed',String(mode==='normal'));
+          buttons.forEach((b,i)=>{const h=[240,144][i],ok=variants.has(h)||levels.some(l=>l.height===h);b.disabled=!ok;b.textContent=h+'p'+(ok?'':' · no disponible');b.setAttribute('aria-pressed',String(mode===String(h)));});
+          note.textContent=!manifest&&!variants.size?'Fuente externa: el iframe no ofrece control de calidad. Se necesita una fuente directa autorizada con variantes 240p/144p.':!manifest?'Fuentes directas configuradas. El ahorro depende del archivo seleccionado.':levels.length?'HLS conectado. Se muestran las resoluciones reales del proveedor.':'HLS directo: esperando información de calidad o sin variantes disponibles.';
+        }
+        function choose(h){
+          const next=h==='normal'?'normal':String(h);if(next===mode)return;
+          if(h!=='normal'&&!variants.has(Number(h))&&!levels.some(l=>l.height===Number(h)))return;
+          if(hls){if(h==='normal'){hls.autoLevelCapping=-1;hls.loadLevel=-1;}else{const i=levels.findIndex(l=>l.height===Number(h));if(i<0)return;hls.autoLevelCapping=i;hls.loadLevel=i;}mode=next;paint();return;}
+          if(manifest&&!variants.has(Number(h))&&h!=='normal')return;
+          const url=h==='normal'?(manifest||progressive||variants.get(Math.max(...variants.keys()))):variants.get(Number(h));if(!url)return;
+          const current=++token,t=Number.isFinite(video.currentTime)?video.currentTime:0,playing=!video.paused;
+          video.pause();video.src=url;video.load();mode=next;paint();
+          if(t||playing)video.addEventListener('loadedmetadata',function restore(){if(current!==token)return;try{if(t)video.currentTime=Math.min(t,Number.isFinite(video.duration)?Math.max(0,video.duration-.2):t);if(playing)video.play().catch(()=>{});}catch{}},{once:true});
+        }
+        normal.addEventListener('click',()=>choose('normal'));buttons.forEach((b,i)=>b.addEventListener('click',()=>choose([240,144][i])));
+        if(!direct&&!variants.size){paint();return false;}
+        frame.hidden=true;stage.insertBefore(video,frame);paint();
+        video.addEventListener('error',()=>{note.textContent='No se pudo cargar la fuente directa seleccionada. Comprueba disponibilidad y permisos del proveedor.';});
+        if(manifest){
+          if(!window.Hls&&!video.canPlayType('application/vnd.apple.mpegurl')){
+            try{await new Promise((resolve,reject)=>{const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/hls.js@1.5.18/dist/hls.min.js';sc.onload=resolve;sc.onerror=reject;document.head.appendChild(sc);});}catch{}
+          }
+          if(window.Hls&&Hls.isSupported()){
+            hls=new Hls();hls.attachMedia(video);hls.on(Hls.Events.MEDIA_ATTACHED,()=>hls.loadSource(manifest));
+            hls.on(Hls.Events.MANIFEST_PARSED,()=>{levels=hls.levels.map(l=>({height:l.height}));paint();});
+            hls.on(Hls.Events.ERROR,(_,d)=>{if(d.fatal)note.textContent='Error al reproducir HLS directo. Verifica que el proveedor permita su acceso.';});
+          }else if(video.canPlayType('application/vnd.apple.mpegurl'))video.src=manifest;
+          else note.textContent='Este navegador no admite HLS o no pudo cargar el motor.';
+        }else{
+          const first=progressive||variants.get(Math.max(...variants.keys()));video.src=first;
+          if(!progressive){mode=String([...variants].find(x=>x[1]===first)[0]);paint();}
+        }
+        return true;
+      }
+
       const CONTENT_ANALYTICS_ENDPOINT='https://qwjkwynnmsdpaqokrzal.supabase.co/functions/v1/kinesis-content-analytics';
       function analyticsId(key){
         try{let value=localStorage.getItem(key);if(!value){value=crypto.randomUUID();localStorage.setItem(key,value);}return value;}catch(_){return null;}
@@ -382,6 +431,7 @@
             const frame=document.getElementById('kynesis-frame');
             const status=document.getElementById('playerStatus');
             const engine=document.getElementById('playerEngine');
+            if(await connectDataSaver(movie,source)){engine.textContent='Video directo / HLS';status.textContent='Reproductor directo KYNESIS';const link=document.getElementById('directPlayerLink');if(link){link.href=source;link.target='_blank';}return;}
             let embedUrl=normalizeEmbedUrl(source);
             if(!embedUrl)throw new Error('El enlace de reproducción no es válido.');
             /* No forzar autoplay en CineFlix: el proveedor espera el clic del usuario
