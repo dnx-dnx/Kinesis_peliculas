@@ -1,5 +1,20 @@
 [
   {
+    "id": "el-angel-guardian-2026-1562642",
+    "titulo": "El ángel guardián",
+    "tituloOriginal": "Ghost Soldier",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Suspenso"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1562642?lang=es&audio=es-419",
+    "nota": "Enlace embed CineFlix generado siguiendo el formato de Duna y Madame Web. Reproducción no verificada."
+  },
+  {
     "id": "madame-web-2024-634492",
     "titulo": "Madame Web",
     "tituloOriginal": "Madame Web",
