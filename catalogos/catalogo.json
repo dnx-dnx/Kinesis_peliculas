@@ -1,5 +1,21 @@
 [
   {
+    "id": "madame-web-2024-634492",
+    "titulo": "Madame Web",
+    "tituloOriginal": "Madame Web",
+    "tipo": "Película",
+    "anio": 2024,
+    "generos": [
+      "Superhéroes",
+      "Acción",
+      "Suspenso"
+    ],
+    "poster": "https://www.sonypictures.com/sites/default/files/styles/max_860x460/public/title-key-art/madameweb_onesheet_1400x2100.png?itok=uPX3KLOF",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/ver/pelicula/634492",
+    "nota": "Enlace externo proporcionado por el usuario. Reproducción no verificada."
+  },
+  {
     "id": "dune-2026-1170608",
     "titulo": "Duna Parte 3",
     "tituloOriginal": "Dune: Part Three",
