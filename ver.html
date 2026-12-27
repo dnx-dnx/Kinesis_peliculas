@@ -236,16 +236,22 @@
       // Android: zoom visual sin cambiar la fuente ni el motor del iframe.
       if(playerStage){
         const style=document.createElement('style');
-        style.textContent='.kup-stage.kup-android-zoom{overflow:hidden;background:#000}.kup-stage.kup-android-zoom iframe{position:absolute!important;left:50%;top:50%;width:125%!important;height:125%!important;min-height:0!important;transform:translate(-50%,-50%);transform-origin:center}.kup-zoom-toggle{position:absolute;right:12px;bottom:48px;z-index:2147483646;border:1px solid #e6b96d;border-radius:8px;background:#120d0ae8;color:#ffe0a0;padding:10px 14px;min-height:44px;font:600 13px Inter,sans-serif;touch-action:manipulation}.kup-controls-hidden .kup-zoom-toggle{opacity:0;pointer-events:none}';
+        style.textContent='.kup-stage.kup-android-zoom{overflow:hidden;background:#000}.kup-stage.kup-android-zoom iframe{width:100%!important;height:100%!important;min-height:0!important;transform:scale(var(--kup-zoom,1.25));transform-origin:center center}.kup-zoom-toggle{position:absolute;right:12px;bottom:48px;z-index:2147483646;border:1px solid #e6b96d;border-radius:8px;background:#120d0ae8;color:#ffe0a0;padding:10px 14px;min-height:44px;font:600 13px Inter,sans-serif;touch-action:manipulation}.kup-controls-hidden .kup-zoom-toggle{opacity:0;pointer-events:none}';
         document.head.appendChild(style);
         const zoom=document.createElement('button');
         zoom.type='button';zoom.className='kup-zoom-toggle';zoom.textContent='⛶ Ampliar';zoom.setAttribute('aria-label','Ampliar imagen');
         playerStage.appendChild(zoom);
+        const zoomLevels=[1,1.25,1.5];
+        let zoomIndex=0;
         zoom.addEventListener('click',()=>{
-          const active=playerStage.classList.toggle('kup-android-zoom');
-          zoom.textContent=active?'⊡ Original':'⛶ Ampliar';
+          zoomIndex=(zoomIndex+1)%zoomLevels.length;
+          const level=zoomLevels[zoomIndex];
+          const active=level>1;
+          playerStage.classList.toggle('kup-android-zoom',active);
+          playerStage.style.setProperty('--kup-zoom',String(level));
+          zoom.textContent=active?'⊡ Zoom '+Math.round(level*100)+'%':'⛶ Ampliar';
           zoom.setAttribute('aria-pressed',String(active));
-          zoom.setAttribute('aria-label',active?'Volver al tamaño original':'Ampliar imagen');
+          zoom.setAttribute('aria-label',active?'Zoom '+Math.round(level*100)+' por ciento. Pulsar para cambiar el tamaño':'Ampliar imagen');
         });
       }
 
