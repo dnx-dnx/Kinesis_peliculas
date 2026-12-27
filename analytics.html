@@ -79,8 +79,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
  const fmt=n=>Number(n||0).toLocaleString("es-GT");
  let exportRows=[];
  function csvCell(value){return '"' + String(value??"").replace(/"/g,'""') + '"';}
- function exportCsv(){if(!exportRows.length){$("status").textContent="No hay datos cargados para exportar.";return;}const csv="\uFEFF"+exportRows.map(row=>row.map(csvCell).join(",")).join("\r
-");const blob=new Blob([csv],{type:"text/csv;charset=utf-8"});const url=URL.createObjectURL(blob);const link=document.createElement("a");link.href=url;link.download="kynesis-analytics-"+$("periodSelect").value+"-dias.csv";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+ function exportCsv(){if(!exportRows.length){$("status").textContent="No hay datos cargados para exportar.";return;}const csv="\uFEFF"+exportRows.map(row=>row.map(csvCell).join(",")).join("\r\n");const blob=new Blob([csv],{type:"text/csv;charset=utf-8"});const url=URL.createObjectURL(blob);const link=document.createElement("a");link.href=url;link.download="kynesis-analytics-"+$("periodSelect").value+"-dias.csv";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
  function bars(id,items,labelFn){
    const root=$(id);root.replaceChildren();
    if(!items.length){root.textContent="Aún no hay datos geográficos registrados.";return;}
