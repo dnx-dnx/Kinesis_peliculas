@@ -65,7 +65,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
 <div class="two" style="margin-top:16px"><section class="card"><h2>Búsquedas más frecuentes</h2><div class="table-wrap"><table><thead><tr><th>Término buscado</th><th>Búsquedas</th></tr></thead><tbody id="topSearchRows"><tr><td colspan="2">Cargando…</td></tr></tbody></table></div></section><section class="card"><h2>Tendencia de actividad audiovisual</h2><div class="bars" id="contentDailyBars"></div></section></div>
 <div class="two" style="margin-top:16px"><section class="card"><h2>Dispositivos</h2><div class="bars" id="deviceBars"></div><p class="muted" id="deviceNote" style="font-size:12px">Clasificación aproximada por navegador.</p></section><section class="card"><h2>Búsquedas sin resultados</h2><div class="table-wrap"><table><thead><tr><th>Término</th><th>Intentos</th></tr></thead><tbody id="noResultRows"><tr><td colspan="2">Cargando…</td></tr></tbody></table></div></section></div>
 <section class="card" style="margin-top:16px"><h2>Diagnóstico de fuentes</h2><p class="muted">Títulos con aperturas pero sin inicios confirmados. Son candidatos a revisión, no errores de reproducción confirmados.</p><div class="table-wrap"><table><thead><tr><th>Título</th><th>Aperturas</th><th>Inicios</th><th>Tiempo activo</th></tr></thead><tbody id="sourceDiagnostics"><tr><td colspan="4">Cargando…</td></tr></tbody></table></div></section>
-<section class="card" style="margin-top:16px"><h2>Actividad diaria</h2><div class="bars" id="dailyBars"></div></section>
+<section class="card" style="margin-top:16px" aria-labelledby="dailyHistoryTitle"><h2 id="dailyHistoryTitle">Historial de visitantes por día</h2><p class="muted">Visitantes registrados por día · Hora de Guatemala</p><div class="table-wrap"><table><thead><tr><th scope="col">Fecha</th><th scope="col">Visitantes</th></tr></thead><tbody id="dailyHistoryRows"><tr><td colspan="2">Cargando…</td></tr></tbody></table></div><p class="muted" id="dailyHistoryNote" style="font-size:12px;margin-top:12px"></p></section>
 <section class="card" style="margin-top:16px"><h2>Actividad reciente por ubicación</h2><div class="table-wrap"><table><thead><tr><th>Ciudad</th><th>Región</th><th>País</th><th>Fecha</th></tr></thead><tbody id="recentRows"></tbody></table></div></section>
 <div class="status" id="status" role="status">Conectando con Supabase…</div>
 <div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px"><small class="muted" id="updated"></small><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="refresh" id="exportCsv">Exportar CSV</button><button class="refresh" id="refresh">Actualizar datos</button></div></div>
@@ -94,6 +94,8 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
    });
  }
 
+ function formatVisitorDate(value){const date=new Date(value+"T12:00:00Z");const parts=new Intl.DateTimeFormat("es-GT",{timeZone:"America/Guatemala",weekday:"long",day:"2-digit",month:"2-digit",year:"numeric"}).formatToParts(date);const get=t=>parts.find(p=>p.type===t)?.value||"";const weekday=get("weekday");return weekday.charAt(0).toLocaleUpperCase("es-GT")+weekday.slice(1)+" "+get("day")+"/"+get("month")+"/"+get("year");}
+ function renderDailyHistory(items){const rows=[...(items||[])].sort((a,b)=>b.date.localeCompare(a.date));renderRows("dailyHistoryRows",rows,[x=>formatVisitorDate(x.date),x=>fmt(x.count)+" H"],"No hay visitantes registrados en este período.");$("dailyHistoryNote").textContent="Se muestran "+fmt(rows.length)+" días con registros del período seleccionado. H = visitantes registrados ese día; no equivale a horas ni a personas únicas en todo el período.";}
  function formatDuration(seconds){seconds=Math.max(0,Number(seconds)||0);const h=Math.floor(seconds/3600),m=Math.floor(seconds%3600/60),s=seconds%60;return h?`${h} h ${m} min`:`${m} min ${s} s`;}
  function renderRows(id,items,columns,emptyText){
    const body=$(id);body.replaceChildren();
@@ -147,7 +149,7 @@ main{max-width:1240px;margin:auto;padding:34px clamp(16px,4vw,48px) 70px}.eyebro
    bars("countryBars",data.countries,x=>x.name);bars("cityBars",data.cities,x=>x.name);
    const deviceNames={mobile:"Teléfonos",tablet:"Tablets",desktop:"Computadoras",tv:"Televisores",unknown:"No identificado"};
    bars("deviceBars",(data.devices||[]).map(x=>({name:deviceNames[x.type]||x.type,count:x.count})),x=>x.name);
-   bars("dailyBars",data.daily.slice(-14),x=>x.date);
+   renderDailyHistory(data.daily);
    const tbody=$("recentRows");tbody.replaceChildren();
    data.recent.forEach(item=>{const tr=document.createElement("tr");[item.city,item.region||"—",item.country,item.date].forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.append(td)});tbody.append(tr)});
    const contentRes=await fetch("https://qwjkwynnmsdpaqokrzal.supabase.co/functions/v1/kinesis-content-analytics",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+token},body:JSON.stringify({action:"analytics",periodDays:Number($("periodSelect").value)}),cache:"no-store"});
