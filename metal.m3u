@@ -1,3 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="MetalRocks" tvg-name="Metal.Rocks" group-title="Heavy Metal",Metal.Rocks - Canal 24/7 de rock y metal
-https://amg00771-amg00771c5-rakuten-gb-9713.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00771-kochfilmsfast-metalrocks-rakutengb/playlist.m3u8
+#EXTINF:-1 tvg-id="NuclearBlastLive" tvg-name="Nuclear Blast · Metal 24/7" group-title="Metal en vivo",🔴 Nuclear Blast · METAL 24/7 LIVE
+https://www.youtube.com/watch?v=3LWMFjRZQ6k
+#EXTINF:-1 tvg-id="SabatonLive" tvg-name="Sabaton · Live Stream 24/7" group-title="Metal en vivo",🔴 Sabaton · Live Stream 24/7
+https://www.youtube.com/watch?v=HSJOF4ulYG8
