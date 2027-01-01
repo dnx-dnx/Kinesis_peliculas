@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090d">
+<title>KYNESIS · Metal TV</title>
+<meta name="description" content="Canales online de metal, conciertos, festivales y entrevistas.">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/kynesis.svg" type="image/svg+xml">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style>
+:root{color-scheme:dark}
+body{background:#09090d;color:#f5f2f5}
+.metal-main{width:min(1180px,calc(100% - 32px));margin:34px auto 80px}
+.metal-back{display:inline-block;margin:0 0 18px;color:#d7a66b;text-decoration:none;font-size:13px}
+.metal-hero{position:relative;overflow:hidden;padding:clamp(24px,5vw,54px);border:1px solid #8b273b66;border-radius:18px;background:radial-gradient(ellipse at 80% 10%,#a21d3a44,transparent 42%),linear-gradient(125deg,#211018,#0d1018 65%,#15101a)}
+.metal-kicker{margin:0 0 9px;color:#ff9aaf;font-size:11px;font-weight:800;letter-spacing:2.5px}
+.metal-hero h1{margin:0;font-size:clamp(34px,7vw,66px);line-height:1;font-weight:900;letter-spacing:-2px}
+.metal-hero h1 span{color:#ff526f}
+.metal-hero p{max-width:760px;color:#c9bdc4;line-height:1.65;font-size:14px}
+.metal-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.metal-tags span{padding:7px 10px;border:1px solid #ffffff20;border-radius:30px;background:#ffffff08;color:#e9dce2;font-size:11px}
+.metal-section-title{margin:30px 0 14px;font-size:18px}
+.metal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:15px}
+.metal-card{display:flex;flex-direction:column;min-height:220px;padding:18px;border:1px solid #ffffff20;border-radius:14px;background:linear-gradient(145deg,#1b171d,#101117);text-decoration:none;color:inherit;transition:transform .18s,border-color .18s}
+.metal-card:hover,.metal-card:focus-visible{transform:translateY(-2px);border-color:#ff526f99;outline:none}
+.metal-card:focus-visible{box-shadow:0 0 0 3px #ff526f55}
+.metal-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}
+.metal-symbol{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:linear-gradient(140deg,#762239,#201522);font-size:22px;font-weight:900;color:#fff}
+.metal-type{padding:5px 8px;border:1px solid #ffffff20;border-radius:20px;color:#c7b9c0;font-size:10px;white-space:nowrap}
+.metal-card h3{margin:0 0 7px;font-size:17px}
+.metal-card p{margin:0 0 18px;color:#bdb2ba;font-size:12px;line-height:1.55}
+.metal-open{margin-top:auto;color:#ff8298;font-size:11px;font-weight:800;letter-spacing:.5px}
+.metal-note{margin-top:22px;padding:14px 16px;border:1px solid #ffffff1c;border-radius:12px;color:#b9afb6;font-size:12px;line-height:1.65;background:#ffffff05}
+.metal-note strong{color:#f2e6ec}
+@media(max-width:600px){.metal-main{margin-top:22px}.metal-card{min-height:190px}.metal-hero h1{letter-spacing:-1px}}
+@media(prefers-reduced-motion:reduce){.metal-card{transition:none}.metal-card:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a>
+<nav class="main-nav" aria-label="Navegación principal">
+<a href="./">Inicio</a><a href="en-vivo.html">TV Mundo</a><a href="listas.html">TV Latino</a><a href="tv2.html">TV Latino 2</a><a class="active" href="metal-tv.html">Metal TV</a>
+</nav>
+</header>
+<main class="metal-main">
+<a class="metal-back" href="./">← Volver a KYNESIS</a>
+<section class="metal-hero">
+<p class="metal-kicker">KYNESIS · CANALES ONLINE</p>
+<h1>METAL <span>TV</span></h1>
+<p>Una selección de canales y medios oficiales dedicados al heavy metal, conciertos, festivales, entrevistas y música underground. Abre cada señal desde su plataforma oficial.</p>
+<div class="metal-tags"><span>Heavy Metal</span><span>Death / Black / Doom</span><span>Conciertos</span><span>Entrevistas</span><span>Festivales</span></div>
+</section>
+<h2 class="metal-section-title">Canales online</h2>
+<section class="metal-grid" aria-label="Canales de metal online">
+<a class="metal-card" href="https://metal.rocks/" target="_blank" rel="noopener noreferrer">
+<div class="metal-card-top"><span class="metal-symbol">M</span><span class="metal-type">FAST · 24/7</span></div>
+<h3>Metal.Rocks</h3>
+<p>Canal internacional de rock y metal. Su programación incluye videos musicales y grabaciones de conciertos; disponible en plataformas FAST según región.</p>
+<span class="metal-open">ABRIR CANAL OFICIAL ↗</span>
+</a>
+<a class="metal-card" href="https://metaltv.live/" target="_blank" rel="noopener noreferrer">
+<div class="metal-card-top"><span class="metal-symbol">MT</span><span class="metal-type">ONLINE · 24/7</span></div>
+<h3>Metal TV Live</h3>
+<p>Televisión gratuita de metal underground con ocho señales: Metal, Black, Death, Doom, Thrash, Core, Progressive y Requests. Principalmente videos musicales.</p>
+<span class="metal-open">VER TRANSMISIÓN ↗</span>
+</a>
+<a class="metal-card" href="https://www.youtube.com/@wackentv" target="_blank" rel="noopener noreferrer">
+<div class="metal-card-top"><span class="metal-symbol">W</span><span class="metal-type">YOUTUBE · ALEMANIA</span></div>
+<h3>WackenTV</h3>
+<p>Canal oficial del festival Wacken Open Air. Presentaciones de bandas, actuaciones históricas, documentales y contenido de backstage con Harry Metal.</p>
+<span class="metal-open">ABRIR WACKENTV ↗</span>
+</a>
+<a class="metal-card" href="https://www.youtube.com/@SwedenRockFestival" target="_blank" rel="noopener noreferrer">
+<div class="metal-card-top"><span class="metal-symbol">SR</span><span class="metal-type">YOUTUBE · SUECIA</span></div>
+<h3>Sweden Rock TV</h3>
+<p>Programas desde el festival, entrevistas con bandas y músicos, reportajes y actuaciones en estudio. Las emisiones especiales se concentran en los días del festival.</p>
+<span class="metal-open">ABRIR SWEDEN ROCK TV ↗</span>
+</a>
+<a class="metal-card" href="https://www.youtube.com/watch?v=2CL4NU5-drs" target="_blank" rel="noopener noreferrer">
+<div class="metal-card-top"><span class="metal-symbol">SR</span><span class="metal-type">PROGRAMA · 2026</span></div>
+<h3>Sweden Rock TV · Entrevistas</h3>
+<p>Programa oficial con entrevistas a Zakk Wylde, John 5, Eclipse y Evergrey, además de una presentación musical en estudio.</p>
+<span class="metal-open">VER PROGRAMA ↗</span>
+</a>
+<a class="metal-card" href="https://ucm.one/en/metal-rocks/" target="_blank" rel="noopener noreferrer">
+<div class="metal-card-top"><span class="metal-symbol">U</span><span class="metal-type">DISTRIBUCIÓN</span></div>
+<h3>Metal.Rocks · Plataformas</h3>
+<p>Información del operador sobre disponibilidad en servicios de televisión conectada y plataformas de streaming. La disponibilidad depende del país y proveedor.</p>
+<span class="metal-open">CONSULTAR DISPONIBILIDAD ↗</span>
+</a>
+</section>
+<div class="metal-note"><strong>Compatibilidad y M3U:</strong> esta sección reúne canales online oficiales. No todos publican una URL M3U/HLS abierta: WackenTV y Sweden Rock TV se distribuyen mediante YouTube, mientras que Metal.Rocks usa plataformas FAST y Metal TV Live tiene su propio reproductor web. No se incluyen direcciones M3U inventadas ni enlaces HLS sin verificar. Para reproducir estos servicios se abre su plataforma oficial; no se modifica ni se sustituye el motor de TV Mundo.</div>
+</main>
+<script src="analytics.js?v=2" defer></script>
+<script src="lingua.config.js?v=2" defer></script>
+<script src="lingua.dictionaries.js?v=2" defer></script>
+<script src="lingua.engine.js?v=2" defer></script>
+<script src="sentinel-guard.js" data-name="KYNESIS SENTINEL" defer></script>
+</body></html>
