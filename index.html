@@ -114,6 +114,38 @@ html[data-kynesis-home-theme="light"] .kynesis-home .filter-chip.selected{backgr
  .kynesis-home .filter-chip{font-size:14px;padding:10px 14px}
  .kynesis-home .premieres-main{font-size:17px}
 }
+
+/* KYNESIS HOME: acceso M3U destacado para lectura a distancia */
+.kynesis-home #tvM3uMenu>summary{
+  min-height:48px;
+  padding:10px 20px;
+  border:2px solid #ffd45a;
+  border-radius:10px;
+  background:linear-gradient(110deg,#6f3d12,#3a2110 58%,#24160d);
+  color:#fff0b8;
+  font-size:19px;
+  font-weight:850;
+  letter-spacing:.8px;
+  text-shadow:0 1px 3px #000;
+  box-shadow:0 0 0 2px #ffd45a30,0 4px 16px #0008,inset 0 1px 0 #fff5;
+}
+.kynesis-home #tvM3uMenu>summary span{font-size:21px;color:#ffe27a}
+.kynesis-home #tvM3uMenu[open]>summary,
+.kynesis-home #tvM3uMenu>summary:hover,
+.kynesis-home #tvM3uMenu>summary:focus-visible{
+  background:linear-gradient(110deg,#9a5a18,#57300f 58%,#30200d);
+  border-color:#fff0a0;
+  color:#fff8d8;
+  outline:2px solid #ffd45a80;
+  outline-offset:2px;
+  box-shadow:0 0 0 3px #ffd45a45,0 0 22px #ffd45a70,0 5px 18px #0009;
+}
+@media(max-width:760px){
+ .kynesis-home #tvM3uMenu>summary{min-height:50px;padding:11px 18px;font-size:18px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .kynesis-home #tvM3uMenu>summary{transition:background .2s,border-color .2s,box-shadow .2s}
+}
 </style></head>
 <body class="kynesis-home">
   <header class="topbar">
