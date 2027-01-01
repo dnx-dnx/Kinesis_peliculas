@@ -85,6 +85,35 @@ html[data-kynesis-home-theme="light"] .kynesis-home .latest-releases{background:
 .kynesis-home .latest-card:hover,.kynesis-home .latest-card:focus-visible{border-color:var(--cyan)}
 .kynesis-home .genre-card.selected,.kynesis-home .filter-chip.selected{border-color:var(--blue)}
 html[data-kynesis-home-theme="light"] .kynesis-home .filter-chip.selected{background:#ffe1a2;color:#81201d}
+
+/* KYNESIS HOME: tipografia ampliada en navegacion y secciones */
+.kynesis-home .main-nav{gap:clamp(16px,2vw,26px)}
+.kynesis-home .main-nav>a,
+.kynesis-home .main-nav>.nav-dropdown>summary{font-size:16px;font-weight:650;line-height:1.35}
+.kynesis-home .nav-dropdown{font-size:16px}
+.kynesis-home .nav-dropdown-menu a,
+.kynesis-home .nav-submenu summary{font-size:15px;line-height:1.4}
+.kynesis-home .latest-heading h2{font-size:clamp(25px,3.4vw,34px)}
+.kynesis-home .latest-heading p:not(.eyebrow){font-size:14px}
+.kynesis-home .latest-heading .eyebrow{font-size:12px}
+.kynesis-home .section-heading h2{font-size:clamp(25px,3.2vw,34px);line-height:1.2}
+.kynesis-home .section-heading .eyebrow{font-size:12px;letter-spacing:2px}
+.kynesis-home .section-heading>.muted{font-size:14px}
+.kynesis-home .filter-chip{font-size:15px;font-weight:650;padding:11px 16px}
+.kynesis-home .premieres-main{font-size:19px}
+.kynesis-home .more-genres-wrap>span{font-size:14px}
+@media(max-width:760px){
+ .kynesis-home .main-nav{gap:20px}
+ .kynesis-home .main-nav>a,
+ .kynesis-home .main-nav>.nav-dropdown>summary{font-size:16px}
+ .kynesis-home .nav-dropdown-menu a,
+ .kynesis-home .nav-submenu summary{font-size:15px}
+ .kynesis-home .latest-heading h2{font-size:26px}
+ .kynesis-home .latest-heading p:not(.eyebrow){font-size:13px}
+ .kynesis-home .section-heading h2{font-size:26px}
+ .kynesis-home .filter-chip{font-size:14px;padding:10px 14px}
+ .kynesis-home .premieres-main{font-size:17px}
+}
 </style></head>
 <body class="kynesis-home">
   <header class="topbar">
