@@ -1,9 +1,31 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100d0c"><title>Novela | KYNESIS</title><link rel="stylesheet" href="style.css?v=20261218-watermark1"><link rel="manifest" href="./manifest.webmanifest">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#160d20"><title>Novela | KYNESIS</title><link rel="stylesheet" href="style.css?v=20261218-watermark1"><link rel="manifest" href="./manifest.webmanifest">
 <style>
 .novela-main{width:min(1180px,92%);margin:26px auto 70px}.novela-back{display:inline-block;color:#e8c36b;text-decoration:none;margin-bottom:18px}.novela-detail{display:grid;grid-template-columns:minmax(150px,260px) 1fr;gap:26px;align-items:start}.novela-poster{width:100%;border-radius:12px;border:1px solid #76552b}.novela-info h1{font-size:clamp(28px,4vw,42px);margin:5px 0}.novela-meta{color:#c8b99f;font-size:13px}.novela-description{line-height:1.6;color:#ddd0bb}.novela-season{margin:20px 0}.novela-season select{padding:10px;border-radius:8px;background:#1c1512;color:#fff;border:1px solid #76552b}.novela-watch{margin:26px 0}.novela-screen{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;border:1px solid #76552b}.novela-screen iframe{width:100%;height:100%;border:0;display:block}.novela-episodes{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}.novela-episode{display:flex;align-items:center;gap:12px;text-align:left;padding:12px;border:1px solid #59412b;border-radius:9px;background:#19110e;color:#fff;cursor:pointer}.novela-episode.active{border-color:#e8c15a;background:#382719}.novela-episode span{color:#e8c15a;font-weight:800;min-width:30px}.novela-player-note{color:#b9a98f;font-size:12px}.novela-error{padding:22px;color:#f0c7a5}
 @media(max-width:620px){.novela-detail{grid-template-columns:105px 1fr;gap:14px}.novela-poster{max-width:105px}.novela-episodes{grid-template-columns:1fr 1fr;gap:8px}.novela-episode{padding:10px;font-size:12px}}
-</style></head><body><header class="topbar"><a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><nav class="main-nav"><a href="./#inicio">Inicio</a><a class="active" href="novelas.html">Novelas</a><a href="en-vivo.html">En vivo</a></nav></header>
+</style>
+<style>
+/* Paleta violeta coordinada para fichas y capítulos de Novelas */
+html,body{background:#160d20!important;color:#f4eaff}
+body{background-image:radial-gradient(ellipse at 78% 10%,rgba(126,70,171,.2),transparent 48%),linear-gradient(180deg,#1b1027 0%,#120b1a 68%,#0e0914 100%)!important}
+.novela-main{position:relative;z-index:1}
+.novela-back{color:#d6b3ff!important}
+.novela-poster{border-color:#76509b!important;box-shadow:0 8px 26px #0007}
+.novela-info .eyebrow{color:#c89aff!important}
+.novela-info h1,.novela-main h2{color:#f5eaff}
+.novela-meta,.novela-player-note{color:#cbb8dc!important}
+.novela-description{color:#e0d2ed!important}
+.novela-season select{background:#24152f!important;color:#f5eaff!important;border-color:#76509b!important}
+.novela-screen{border-color:#76509b!important;box-shadow:0 8px 28px #0007}
+.novela-episode{background:linear-gradient(145deg,#281735,#180f22)!important;border-color:#59406f!important;color:#f4eaff!important}
+.novela-episode span{color:#d6adff!important}
+.novela-episode.active,.novela-episode:hover{border-color:#d4a5ff!important;background:linear-gradient(120deg,#583476,#342044)!important}
+.novela-error{color:#e7c9ff!important}
+.novela-main~footer{background:linear-gradient(180deg,#160d20,#0e0914)!important;border-top:1px solid #4b3263!important}
+.novela-main~footer .brand-mark{border-color:#bd8be8!important;color:#d7b3ff!important}
+.novela-main~footer p,.novela-main~footer small{color:#c8b6d9!important}
+</style>
+</head><body><header class="topbar"><a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><nav class="main-nav"><a href="./#inicio">Inicio</a><a class="active" href="novelas.html">Novelas</a><a href="en-vivo.html">En vivo</a></nav></header>
 <main class="novela-main"><a class="novela-back" href="novelas.html">← Volver a Novelas</a><section id="novelaLoading" class="series-empty">Cargando novela…</section><section id="novelaContent" hidden><div class="novela-detail"><img id="novelaPoster" class="novela-poster" alt="Póster de la novela"><div class="novela-info"><p class="eyebrow">KYNESIS · NOVELAS</p><h1 id="novelaTitle"></h1><p id="novelaMeta" class="novela-meta"></p><p id="novelaDescription" class="novela-description"></p><div class="novela-season"><label for="novelaSeason">Temporada </label><select id="novelaSeason"></select><p id="novelaCount" class="novela-meta"></p></div><a id="novelaSource" class="novela-back" target="_blank" rel="noopener noreferrer">Ver ficha en CineFlix ↗</a></div></div>
 <section class="novela-watch"><h2 id="novelaEpisodeTitle">Selecciona un capítulo</h2><div class="novela-screen"><iframe id="novelaFrame" src="about:blank" title="Reproductor de novela" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div><p class="novela-player-note">La reproducción se carga desde CineFlix. La disponibilidad depende del proveedor.</p></section><h2>Capítulos</h2><p class="novela-meta">Selecciona el capítulo que deseas reproducir.</p><div id="novelaEpisodes" class="novela-episodes"></div></section><section id="novelaError" class="novela-error" hidden>No se encontró esta novela en el catálogo.</section></main>
 <footer><a class="brand footer-brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><p>Tu entretenimiento. Tu universo.</p><small>© <span id="year"></span> KYNESIS.</small></footer>
