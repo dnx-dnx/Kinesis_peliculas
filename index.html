@@ -149,6 +149,14 @@ html[data-kynesis-home-theme="light"] .kynesis-home .filter-chip.selected{backgr
 .kynesis-home .hero-copy>.novelas-home-btn span{font-size:19px;line-height:1}
 .kynesis-home .hero-copy>.novelas-home-btn:hover,.kynesis-home .hero-copy>.novelas-home-btn:focus-visible{border-color:#ffd78d;background:linear-gradient(110deg,#694020,#302015);outline:2px solid #ffd78d;outline-offset:3px}
 </style>
+
+<style>
+/* Acceso persistente a Novelas: navegación y botón principal */
+.kynesis-home .main-nav>a.nav-novelas{color:#ffd24d!important;font-weight:800!important;text-shadow:0 0 12px #e7ad3b55}
+.kynesis-home .main-nav>a.nav-novelas:focus-visible{outline:2px solid #ffd24d;outline-offset:4px;border-radius:4px}
+.kynesis-home .hero-copy>a.novelas-home-btn{display:inline-flex!important;visibility:visible!important;opacity:1!important;align-items:center!important;justify-content:space-between!important;min-height:48px!important;width:min(100%,320px)!important;box-sizing:border-box!important;margin:12px 0 0!important;padding:13px 18px!important;border:2px solid #ffd24d!important;border-radius:8px!important;background:linear-gradient(110deg,#7a291e,#3a1d13)!important;color:#fff0c4!important;font:800 15px Inter,Arial,sans-serif!important;letter-spacing:1.2px!important;text-decoration:none!important;position:relative!important;z-index:10!important}
+.kynesis-home .hero-copy>a.novelas-home-btn span{font-size:20px!important}
+</style>
 </head>
 <body class="kynesis-home">
   <header class="topbar">
@@ -156,7 +164,7 @@ html[data-kynesis-home-theme="light"] .kynesis-home .filter-chip.selected{backgr
     <nav class="main-nav" aria-label="Navegación principal">
       <a class="active" href="#inicio">Inicio</a>
       <a href="#generos">Géneros</a>
-      <a href="#catalogo">Catálogo</a><a href="#catalogo" data-series-filter>Series</a><details class="nav-dropdown" id="tvM3uMenu"><summary>M3U <span aria-hidden="true">⌄</span></summary><div class="nav-dropdown-menu"><details class="nav-submenu"><summary>Radio <span aria-hidden="true">⌄</span></summary><div class="nav-submenu-links"><a href="radio.html">Listas y emisoras de radio</a></div></details><details class="nav-submenu"><summary>TV <span aria-hidden="true">⌄</span></summary><div class="nav-submenu-links"><a href="en-vivo.html">TV Mundo</a><a href="listas.html">Listas TV en Latino</a><a href="tv2.html">2 TV Latino</a><a href="en-vivo.html?lista=metal">Metal TV</a><a href="en-vivo.html?lista=documentary">Documentales</a></div></details></div></details><a href="sentinel.html" class="nav-sentinel">🛡 Sentinel</a>
+      <a href="#catalogo">Catálogo</a><a href="#catalogo" data-series-filter>Series</a><a class="nav-novelas" href="./novelas.html">Novelas</a><details class="nav-dropdown" id="tvM3uMenu"><summary>M3U <span aria-hidden="true">⌄</span></summary><div class="nav-dropdown-menu"><details class="nav-submenu"><summary>Radio <span aria-hidden="true">⌄</span></summary><div class="nav-submenu-links"><a href="radio.html">Listas y emisoras de radio</a></div></details><details class="nav-submenu"><summary>TV <span aria-hidden="true">⌄</span></summary><div class="nav-submenu-links"><a href="en-vivo.html">TV Mundo</a><a href="listas.html">Listas TV en Latino</a><a href="tv2.html">2 TV Latino</a><a href="en-vivo.html?lista=metal">Metal TV</a><a href="en-vivo.html?lista=documentary">Documentales</a></div></details></div></details><a href="sentinel.html" class="nav-sentinel">🛡 Sentinel</a>
 <a href="ayuda.html" class="nav-help">Ayuda / Reportar</a>
 <a href="library.html" class="nav-library library-link-count">Mi biblioteca <span aria-label="Favoritos">♥ <span id="library-count">0</span></span></a>
     </nav>
