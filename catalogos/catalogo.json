@@ -5406,5 +5406,308 @@
     "url": "https://cineflix.click/embed/movie/508883?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/508883?lang=es&audio=es-419",
     "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "logan-2017-263115",
+    "titulo": "Logan",
+    "tituloOriginal": "Logan",
+    "tipo": "Película",
+    "anio": 2017,
+    "generos": [
+      "Action",
+      "Drama",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/263115?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/263115?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "x-men-days-of-future-past-2014-127585",
+    "titulo": "X-Men: Days of Future Past",
+    "tituloOriginal": "X-Men: Days of Future Past",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/tYfijzolzgoMOtegh1Y7j2Enorg.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/127585?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/127585?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "x-men-first-class-2011-49538",
+    "titulo": "X-Men: First Class",
+    "tituloOriginal": "X-Men: First Class",
+    "tipo": "Película",
+    "anio": 2011,
+    "generos": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/hNEokmUke0dazoBhttFN0o3L7Xv.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/49538?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/49538?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "venom-2018-335983",
+    "titulo": "Venom",
+    "tituloOriginal": "Venom",
+    "tipo": "Película",
+    "anio": 2018,
+    "generos": [
+      "Science Fiction",
+      "Action"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/2uNW4WbgBXL25BAbXGLnLqX71Sw.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/335983?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/335983?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "venom-let-there-be-carnage-2021-580489",
+    "titulo": "Venom: Let There Be Carnage",
+    "tituloOriginal": "Venom: Let There Be Carnage",
+    "tipo": "Película",
+    "anio": 2021,
+    "generos": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/pzKsRuKLFmYrW5Q0q8E8G78Tcgo.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/580489?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/580489?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "shazam-2019-287947",
+    "titulo": "Shazam!",
+    "tituloOriginal": "Shazam!",
+    "tipo": "Película",
+    "anio": 2019,
+    "generos": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/xnopI5Xtky18MPhK40cZAGAOVeV.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/287947?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/287947?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "mission-impossible-1996-954",
+    "titulo": "Mission: Impossible",
+    "tituloOriginal": "Mission: Impossible",
+    "tipo": "Película",
+    "anio": 1996,
+    "generos": [
+      "Adventure",
+      "Action",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/l5uxY5m5OInWpcExIpKG6AR3rgL.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/954?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/954?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "mission-impossible-ii-2000-955",
+    "titulo": "Mission: Impossible II",
+    "tituloOriginal": "Mission: Impossible II",
+    "tipo": "Película",
+    "anio": 2000,
+    "generos": [
+      "Adventure",
+      "Action",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/hfnrual76gPeNFduhD4xzHWpfTw.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/955?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/955?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "mission-impossible-ghost-protocol-2011-56292",
+    "titulo": "Mission: Impossible - Ghost Protocol",
+    "tituloOriginal": "Mission: Impossible - Ghost Protocol",
+    "tipo": "Película",
+    "anio": 2011,
+    "generos": [
+      "Action",
+      "Thriller",
+      "Adventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/eRZTGx7GsiKqPch96k27LK005ZL.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/56292?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/56292?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "mission-impossible-rogue-nation-2015-177677",
+    "titulo": "Mission: Impossible - Rogue Nation",
+    "tituloOriginal": "Mission: Impossible - Rogue Nation",
+    "tipo": "Película",
+    "anio": 2015,
+    "generos": [
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/fRJLXQBHK2wyznK5yZbO7vmsuVK.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/177677?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/177677?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "mission-impossible-fallout-2018-353081",
+    "titulo": "Mission: Impossible - Fallout",
+    "tituloOriginal": "Mission: Impossible - Fallout",
+    "tipo": "Película",
+    "anio": 2018,
+    "generos": [
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/353081?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/353081?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "john-wick-chapter-2-2017-324552",
+    "titulo": "John Wick: Chapter 2",
+    "tituloOriginal": "John Wick: Chapter 2",
+    "tipo": "Película",
+    "anio": 2017,
+    "generos": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/hXWBc0ioZP3cN4zCu6SN3YHXZVO.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/324552?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/324552?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "john-wick-chapter-3-parabellum-2019-458156",
+    "titulo": "John Wick: Chapter 3 - Parabellum",
+    "tituloOriginal": "John Wick: Chapter 3 - Parabellum",
+    "tipo": "Película",
+    "anio": 2019,
+    "generos": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/ziEuG1essDuWuC5lpWUaw1uXY2O.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/458156?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/458156?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "john-wick-chapter-4-2023-603692",
+    "titulo": "John Wick: Chapter 4",
+    "tituloOriginal": "John Wick: Chapter 4",
+    "tipo": "Película",
+    "anio": 2023,
+    "generos": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/603692?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/603692?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "mad-max-1979-9659",
+    "titulo": "Mad Max",
+    "tituloOriginal": "Mad Max",
+    "tipo": "Película",
+    "anio": 1979,
+    "generos": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/5LrI4GiCSrChgkdskVZiwv643Kg.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/9659?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/9659?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "furiosa-a-mad-max-saga-2024-786892",
+    "titulo": "Furiosa: A Mad Max Saga",
+    "tituloOriginal": "Furiosa: A Mad Max Saga",
+    "tipo": "Película",
+    "anio": 2024,
+    "generos": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/iADOJ8Zymht2JPMoy3R7xceZprc.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/786892?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/786892?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "gladiator-ii-2024-558449",
+    "titulo": "Gladiator II",
+    "tituloOriginal": "Gladiator II",
+    "tipo": "Película",
+    "anio": 2024,
+    "generos": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/2cxhvwyEwRlysAmRH4iodkvo0z5.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/558449?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/558449?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-terminator-1984-218",
+    "titulo": "The Terminator",
+    "tituloOriginal": "The Terminator",
+    "tipo": "Película",
+    "anio": 1984,
+    "generos": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/218?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/218?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
   }
 ]
