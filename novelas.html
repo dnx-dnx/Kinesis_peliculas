@@ -19,7 +19,23 @@ body{background-image:radial-gradient(ellipse at 75% 12%,rgba(126,70,171,.22),tr
 .novelas-main~footer .brand-mark{border-color:#bd8be8!important;color:#d7b3ff!important}
 .novelas-main~footer p,.novelas-main~footer small{color:#c8b6d9!important}
 </style>
-</head><body><header class="topbar"><a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><nav class="main-nav"><a href="./#inicio">Inicio</a><a class="active" href="novelas.html">Novelas</a><a href="en-vivo.html">En vivo</a></nav></header>
+<style id="novelas-purple-final">
+html:has(body .novelas-main){background:#120a1b!important;color-scheme:dark}
+body:has(.novelas-main){--bg:#120a1b!important;--panel:#24152f!important;--panel2:#332044!important;--line:#694887!important;--text:#f6edff!important;--muted:#cbb8dc!important;--cyan:#d0a0ff!important;--blue:#a56bd0!important;--violet:#8b5bb5!important;background:#120a1b!important;color:#f6edff!important}
+body:has(.novelas-main)::before{background:radial-gradient(ellipse at 78% 8%,rgba(132,75,177,.34),transparent 48%),linear-gradient(180deg,#1c1028 0%,#160d20 55%,#100817 100%)!important;opacity:1!important}
+body:has(.novelas-main)::after{background:radial-gradient(ellipse at 50% 30%,rgba(153,91,202,.13),transparent 65%)!important}
+body:has(.novelas-main)>.topbar{background:rgba(25,14,36,.96)!important;border-bottom:1px solid #684487!important}
+body:has(.novelas-main)>.topbar .brand-mark{border-color:#c99af0!important;color:#d7b5ff!important;box-shadow:0 0 18px #a76bd455!important}
+body:has(.novelas-main)>.topbar .main-nav{color:#cbb8dc!important}
+body:has(.novelas-main)>.topbar .main-nav .active{color:#dfbdff!important}
+body:has(.novelas-main)>footer{background:linear-gradient(180deg,#170d22,#0d0712)!important;border-top:1px solid #51356b!important;color:#cbb8dc!important}
+body:has(.novelas-main)>footer .brand-mark{border-color:#c99af0!important;color:#d7b5ff!important}
+body:has(.novelas-main)>footer .brand,body:has(.novelas-main)>footer p,body:has(.novelas-main)>footer small{color:#e7d5f7!important}
+.novelas-head .eyebrow{color:#d4a8ff!important}.novelas-head h1{color:#f6edff!important}.novelas-head p{color:#d0bfdf!important}.novelas-back{color:#dfbdff!important}
+.novela-card{background:linear-gradient(145deg,#2a1938,#170e20)!important;border-color:#76509b!important;color:#fff!important;box-shadow:0 9px 28px #0007!important}
+.novela-card:hover,.novela-card:focus-visible{border-color:#dfbdff!important;box-shadow:0 0 0 2px #bd8be833,0 14px 32px #0009!important}
+.novela-card p{color:#d0bfdf!important}
+</style></head><body><header class="topbar"><a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><nav class="main-nav"><a href="./#inicio">Inicio</a><a class="active" href="novelas.html">Novelas</a><a href="en-vivo.html">En vivo</a></nav></header>
 <main class="novelas-main"><a class="novelas-back" href="./">← Volver a KYNESIS</a><header class="novelas-head"><p class="eyebrow">KYNESIS · TELENOVELAS</p><h1>Novelas</h1><p>Explora las novelas disponibles y abre su catálogo de capítulos.</p></header><section id="novelasGrid" class="novelas-grid" aria-label="Catálogo de novelas"></section><p id="novelasEmpty" hidden>No hay novelas registradas todavía.</p></main><footer><a class="brand footer-brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><p>Tu entretenimiento. Tu universo.</p><small>© <span id="year"></span> KYNESIS.</small></footer>
 <script>
 (()=>{const grid=document.getElementById("novelasGrid");fetch("catalogos/novelas.json?v=1",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(data=>{if(!Array.isArray(data)||!data.length){document.getElementById("novelasEmpty").hidden=false;return}grid.innerHTML=data.map(n=>'<a class="novela-card" href="novela.html?id='+encodeURIComponent(n.id)+'"><img src="'+String(n.poster||"").replace(/"/g,"&quot;")+'" alt="Póster de '+String(n.titulo||"Novela").replace(/"/g,"&quot;")+'" loading="lazy"><div><h2>'+String(n.titulo||"Novela")+'</h2><p>'+String(n.anio||"")+' · '+(n.temporadas||[]).reduce((a,s)=>a+(s.episodios||[]).length,0)+' capítulos</p></div></a>').join("")}).catch(e=>{console.warn("KYNESIS novelas:",e);document.getElementById("novelasEmpty").hidden=false});document.getElementById("year").textContent=new Date().getFullYear()})();
