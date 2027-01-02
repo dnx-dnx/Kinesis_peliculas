@@ -1734,5 +1734,1702 @@
     "embedUrl": "https://cineflix.click/embed/movie/603?lang=es&audio=es-419",
     "nota": "Enlace convertido al formato embed oficial de CineFlix. La disponibilidad de fuente y la reproducción deben comprobarse desde KYNESIS.",
     "poster": "https://image.tmdb.org/t/p/w500/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg"
+  },
+  {
+    "id": "proyecto-fin-del-mundo-2026-687163",
+    "titulo": "Proyecto Fin del Mundo",
+    "tituloOriginal": "Project Hail Mary",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Ciencia ficción",
+      "Aventura",
+      "Comedia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/687163?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/687163?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "ray-gunn-2026-940009",
+    "titulo": "Ray Gunn",
+    "tituloOriginal": "Ray Gunn",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Ciencia ficción",
+      "Animación",
+      "Crimen",
+      "Misterio"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/940009?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/940009?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "la-guerra-de-los-mundos-2025-755898",
+    "titulo": "La guerra de los mundos",
+    "tituloOriginal": "War of the Worlds",
+    "tipo": "Película",
+    "anio": 2025,
+    "generos": [
+      "Ciencia ficción",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/755898?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/755898?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/yvirUYrva23IudARHn3mMGVxWqM.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "interestelar-2014-157336",
+    "titulo": "Interestelar",
+    "tituloOriginal": "Interstellar",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Ciencia ficción",
+      "Aventura",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/157336?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/157336?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "el-origen-2010-27205",
+    "titulo": "El origen",
+    "tituloOriginal": "Inception",
+    "tipo": "Película",
+    "anio": 2010,
+    "generos": [
+      "Ciencia ficción",
+      "Acción",
+      "Crimen"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/27205?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/27205?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "avengers-secret-wars-2027-1003598",
+    "titulo": "Avengers: Secret Wars",
+    "tituloOriginal": "Avengers: Secret Wars",
+    "tipo": "Película",
+    "anio": 2027,
+    "generos": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1003598?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1003598?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "clayface-2026-1400940",
+    "titulo": "Clayface",
+    "tituloOriginal": "Clayface",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Ciencia ficción",
+      "Terror",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1400940?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1400940?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "el-final-de-la-calle-oak-2026-1101383",
+    "titulo": "El final de la calle Oak",
+    "tituloOriginal": "The End of Oak Street",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Ciencia ficción",
+      "Misterio",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1101383?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1101383?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "angry-birds-3-la-pelicula-2026-1300926",
+    "titulo": "Angry Birds 3: La película",
+    "tituloOriginal": "The Angry Birds Movie 3",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Ciencia ficción",
+      "Animación",
+      "Aventura",
+      "Comedia",
+      "Familia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1300926?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1300926?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "el-dia-de-la-revelacion-2026-1275779",
+    "titulo": "El día de la revelación",
+    "tituloOriginal": "Disclosure Day",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Ciencia ficción",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1275779?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1275779?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "hope-el-primer-impacto-2026-1058424",
+    "titulo": "Hope: El primer impacto",
+    "tituloOriginal": "Hope",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Ciencia ficción",
+      "Misterio",
+      "Acción"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1058424?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1058424?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "blade-runner-2049-2017-335984",
+    "titulo": "Blade Runner 2049",
+    "tituloOriginal": "Blade Runner 2049",
+    "tipo": "Película",
+    "anio": 2017,
+    "generos": [
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/335984?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/335984?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "spider-man-a-traves-del-spider-verso-2023-569094",
+    "titulo": "Spider-Man: A través del Spider-Verso",
+    "tituloOriginal": "Spider-Man: Across the Spider-Verse",
+    "tipo": "Película",
+    "anio": 2023,
+    "generos": [
+      "Ciencia ficción",
+      "Animación",
+      "Acción",
+      "Aventura"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/569094?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/569094?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/b0h6oQPbfGIE4xohgl0Y4mAoYVk.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "spider-man-un-nuevo-universo-2018-324857",
+    "titulo": "Spider-Man: Un nuevo universo",
+    "tituloOriginal": "Spider-Man: Into the Spider-Verse",
+    "tipo": "Película",
+    "anio": 2018,
+    "generos": [
+      "Ciencia ficción",
+      "Animación",
+      "Acción",
+      "Aventura"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/324857?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/324857?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "robot-salvaje-2024-1184918",
+    "titulo": "Robot salvaje",
+    "tituloOriginal": "The Wild Robot",
+    "tipo": "Película",
+    "anio": 2024,
+    "generos": [
+      "Ciencia ficción",
+      "Familia",
+      "Animación",
+      "Aventura"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1184918?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1184918?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "el-hombre-arana-2002-557",
+    "titulo": "El hombre araña",
+    "tituloOriginal": "Spider-Man",
+    "tipo": "Película",
+    "anio": 2002,
+    "generos": [
+      "Ciencia ficción",
+      "Acción"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/557?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/557?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "la-guerra-de-las-galaxias-1977-11",
+    "titulo": "La guerra de las galaxias",
+    "tituloOriginal": "Star Wars",
+    "tipo": "Película",
+    "anio": 1977,
+    "generos": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/11?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/11?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "thunderbolts-2025-986056",
+    "titulo": "Thunderbolts*",
+    "tituloOriginal": "Thunderbolts*",
+    "tipo": "Película",
+    "anio": 2025,
+    "generos": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/986056?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/986056?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "volver-al-futuro-1985-105",
+    "titulo": "Volver al futuro",
+    "tituloOriginal": "Back to the Future",
+    "tipo": "Película",
+    "anio": 1985,
+    "generos": [
+      "Ciencia ficción",
+      "Aventura",
+      "Comedia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/105?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/105?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/vN5B5WgYscRGcQpVhHl6p9DDTP0.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "avatar-fuego-y-ceniza-2025-83533",
+    "titulo": "Avatar: Fuego y ceniza",
+    "tituloOriginal": "Avatar: Fire and Ash",
+    "tipo": "Película",
+    "anio": 2025,
+    "generos": [
+      "Ciencia ficción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/83533?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/83533?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/bRBeSHfGHwkEpImlhxPmOcUsaeg.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "la-llegada-2016-329865",
+    "titulo": "La llegada",
+    "tituloOriginal": "Arrival",
+    "tipo": "Película",
+    "anio": 2016,
+    "generos": [
+      "Ciencia ficción",
+      "Drama",
+      "Misterio"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/329865?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/329865?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/pEzNVQfdzYDzVK0XqxERIw2x2se.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "todo-en-todas-partes-al-mismo-tiempo-2022-545611",
+    "titulo": "Todo en todas partes al mismo tiempo",
+    "tituloOriginal": "Everything Everywhere All at Once",
+    "tipo": "Película",
+    "anio": 2022,
+    "generos": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/545611?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/545611?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/u68AjlvlutfEIcpmbYpKcdi09ut.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "mad-max-furia-en-el-camino-2015-76341",
+    "titulo": "Mad Max: Furia en el camino",
+    "tituloOriginal": "Mad Max: Fury Road",
+    "tipo": "Película",
+    "anio": 2015,
+    "generos": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/76341?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/76341?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "wall-e-2008-10681",
+    "titulo": "WALL·E",
+    "tituloOriginal": "WALL·E",
+    "tipo": "Película",
+    "anio": 2008,
+    "generos": [
+      "Ciencia ficción",
+      "Animación",
+      "Familia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/10681?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/10681?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "alien-el-octavo-pasajero-1979-348",
+    "titulo": "Alien, el octavo pasajero",
+    "tituloOriginal": "Alien",
+    "tipo": "Película",
+    "anio": 1979,
+    "generos": [
+      "Ciencia ficción",
+      "Terror"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/348?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/348?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "maze-runner-correr-o-morir-2014-198663",
+    "titulo": "Maze Runner: Correr o morir",
+    "tituloOriginal": "The Maze Runner",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Ciencia ficción",
+      "Acción",
+      "Misterio",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/198663?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/198663?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/ode14q7WtDugFDp78fo9lCsmay9.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "hoppers-operacion-castor-2026-1327819",
+    "titulo": "Hoppers: Operación castor",
+    "tituloOriginal": "Hoppers",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Ciencia ficción",
+      "Animación",
+      "Aventura",
+      "Comedia",
+      "Familia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1327819?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1327819?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/pBDLAQTS2dvQ2lWMLX1NXXnWU0t.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "los-juegos-del-hambre-balada-de-pajaros-cantores-y-serpientes-2023-695721",
+    "titulo": "Los juegos del hambre: Balada de pájaros cantores y serpientes",
+    "tituloOriginal": "The Hunger Games: The Ballad of Songbirds & Snakes",
+    "tipo": "Película",
+    "anio": 2023,
+    "generos": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/695721?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/695721?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/mBaXZ95R2OxueZhvQbcEWy2DqyO.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "los-juegos-del-hambre-sinsajo-parte-1-2014-131631",
+    "titulo": "Los juegos del hambre: Sinsajo - Parte 1",
+    "tituloOriginal": "The Hunger Games: Mockingjay - Part 1",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Ciencia ficción",
+      "Aventura",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/131631?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/131631?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/4FAA18ZIja70d1Tu5hr5cj2q1sB.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "supergirl-2026-1081003",
+    "titulo": "Supergirl",
+    "tituloOriginal": "Supergirl",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1081003?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1081003?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "el-gran-truco-2006-1124",
+    "titulo": "El gran truco",
+    "tituloOriginal": "The Prestige",
+    "tipo": "Película",
+    "anio": 2006,
+    "generos": [
+      "Ciencia ficción",
+      "Drama",
+      "Misterio"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1124?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1124?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "superman-2025-1061474",
+    "titulo": "Superman",
+    "tituloOriginal": "Superman",
+    "tipo": "Película",
+    "anio": 2025,
+    "generos": [
+      "Ciencia ficción",
+      "Aventura",
+      "Acción"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1061474?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1061474?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "aliens-el-regreso-1986-679",
+    "titulo": "Aliens: El regreso",
+    "tituloOriginal": "Aliens",
+    "tipo": "Película",
+    "anio": 1986,
+    "generos": [
+      "Ciencia ficción",
+      "Acción",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/679?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/679?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "jumanji-en-el-mundo-real-2026-1260649",
+    "titulo": "Jumanji: En el mundo real",
+    "tituloOriginal": "Jumanji: Open World",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1260649?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1260649?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "la-odisea-2026-1368337",
+    "titulo": "La Odisea",
+    "tituloOriginal": "The Odyssey",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1368337?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1368337?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "king-2026-1145110",
+    "titulo": "King",
+    "tituloOriginal": "King",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1145110?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1145110?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "ramayana-el-nacimiento-de-una-leyenda-2026-656908",
+    "titulo": "Ramayana: El nacimiento de una leyenda",
+    "tituloOriginal": "Ramayana: Rise of a Legend",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/656908?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/656908?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "el-senor-de-los-anillos-la-comunidad-del-anillo-2001-120",
+    "titulo": "El señor de los anillos: La comunidad del anillo",
+    "tituloOriginal": "The Lord of the Rings: The Fellowship of the Ring",
+    "tipo": "Película",
+    "anio": 2001,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/120?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/120?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "misiones-cruzadas-2-2026-1579433",
+    "titulo": "Misiones cruzadas 2",
+    "tituloOriginal": "Mission: Cross 2",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Comedia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1579433?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1579433?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "avatar-aang-el-ultimo-maestro-del-aire-2026-980431",
+    "titulo": "Avatar Aang: El último maestro del aire",
+    "tituloOriginal": "Avatar Aang: The Last Airbender",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Animación",
+      "Aventura",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/980431?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/980431?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "el-senor-de-los-anillos-el-retorno-del-rey-2003-122",
+    "titulo": "El señor de los anillos: El retorno del rey",
+    "tituloOriginal": "The Lord of the Rings: The Return of the King",
+    "tipo": "Película",
+    "anio": 2003,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/122?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/122?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "codigo-venganza-2026-1288445",
+    "titulo": "Código venganza",
+    "tituloOriginal": "Mutiny",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1288445?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1288445?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/pu2VxGlpGwffOx292w18b1tv96j.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "the-furious-2026-1280738",
+    "titulo": "The Furious",
+    "tituloOriginal": "The Furious",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Crimen",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1280738?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1280738?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "duro-de-matar-1988-562",
+    "titulo": "Duro de matar",
+    "tituloOriginal": "Die Hard",
+    "tipo": "Película",
+    "anio": 1988,
+    "generos": [
+      "Acción",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/562?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/562?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "el-senor-de-los-anillos-las-dos-torres-2002-121",
+    "titulo": "El señor de los anillos: Las dos torres",
+    "tituloOriginal": "The Lord of the Rings: The Two Towers",
+    "tipo": "Película",
+    "anio": 2002,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/121?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/121?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "batman-knightfall-parte-1-2026-1560520",
+    "titulo": "Batman: Knightfall - Parte 1",
+    "tituloOriginal": "Batman: Knightfall Part 1: Knightfall",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Animación",
+      "Aventura",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1560520?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1560520?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "deadpool-2016-293660",
+    "titulo": "Deadpool",
+    "tituloOriginal": "Deadpool",
+    "tipo": "Película",
+    "anio": 2016,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Comedia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/293660?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/293660?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "street-fighter-2026-1153576",
+    "titulo": "Street Fighter",
+    "tituloOriginal": "Street Fighter",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1153576?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1153576?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "prasert-2026-1653298",
+    "titulo": "Prasert",
+    "tituloOriginal": "Prasert",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Drama",
+      "Crimen",
+      "Comedia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1653298?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1653298?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/2iWR5FvZtEElfHsAbCe0RO4NViW.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "batman-knightfall-parte-2-2026-1389765",
+    "titulo": "Batman: Knightfall - Parte 2",
+    "tituloOriginal": "Batman: Knightfall Part 2: Knightquest",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Animación",
+      "Aventura"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1389765?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1389765?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "demon-slayer-castillo-infinito-2025-1311031",
+    "titulo": "Demon Slayer: Castillo infinito",
+    "tituloOriginal": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "tipo": "Película",
+    "anio": 2025,
+    "generos": [
+      "Acción",
+      "Animación",
+      "Fantasía",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1311031?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1311031?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "operacion-sombra-2025-1419406",
+    "titulo": "Operación Sombra",
+    "tituloOriginal": "The Shadow's Edge",
+    "tipo": "Película",
+    "anio": 2025,
+    "generos": [
+      "Acción",
+      "Crimen",
+      "Drama",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1419406?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1419406?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/cHKo3m8N1fwvEy2ZEr0xGmmMODV.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "gladiador-2000-98",
+    "titulo": "Gladiador",
+    "tituloOriginal": "Gladiator",
+    "tipo": "Película",
+    "anio": 2000,
+    "generos": [
+      "Acción",
+      "Drama",
+      "Aventura"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/98?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/98?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "corazones-de-hierro-2014-228150",
+    "titulo": "Corazones de hierro",
+    "tituloOriginal": "Fury",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Acción",
+      "Bélica",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/228150?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/228150?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/pfte7wdMobMF4CVHuOxyu6oqeeA.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "pecadores-2025-1233413",
+    "titulo": "Pecadores",
+    "tituloOriginal": "Sinners",
+    "tipo": "Película",
+    "anio": 2025,
+    "generos": [
+      "Acción",
+      "Terror",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1233413?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1233413?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "el-hobbit-la-batalla-de-los-cinco-ejercitos-2014-122917",
+    "titulo": "El Hobbit: La batalla de los cinco ejércitos",
+    "tituloOriginal": "The Hobbit: The Battle of the Five Armies",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/122917?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/122917?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/xT98tLqatZPQApyRmlPL12LtiWp.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "f1-la-pelicula-2025-911430",
+    "titulo": "F1: La película",
+    "tituloOriginal": "F1",
+    "tipo": "Película",
+    "anio": 2025,
+    "generos": [
+      "Acción",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/911430?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/911430?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/9PXZIUsSDh4alB80jheWX4fhZmy.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "piratas-del-caribe-la-maldicion-del-perla-negra-2003-22",
+    "titulo": "Piratas del Caribe: La maldición del Perla Negra",
+    "tituloOriginal": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "tipo": "Película",
+    "anio": 2003,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/22?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/22?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/poHwCZeWzJCShH7tOjg8RIoyjcw.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "doctor-strange-hechicero-supremo-2016-284052",
+    "titulo": "Doctor Strange: Hechicero supremo",
+    "tituloOriginal": "Doctor Strange",
+    "tipo": "Película",
+    "anio": 2016,
+    "generos": [
+      "Acción",
+      "Fantasía",
+      "Aventura"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/284052?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/284052?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/xf8PbyQcR5ucXErmZNzdKR0s8ya.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "codigo-traje-rojo-2024-845781",
+    "titulo": "Código: Traje rojo",
+    "tituloOriginal": "Red One",
+    "tipo": "Película",
+    "anio": 2024,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/845781?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/845781?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/cdqLnri3NEGcmfnqwk2TSIYtddg.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "los-increibles-2004-9806",
+    "titulo": "Los increíbles",
+    "tituloOriginal": "The Incredibles",
+    "tipo": "Película",
+    "anio": 2004,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Animación",
+      "Familia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/9806?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/9806?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "entrega-al-limite-2026-1377237",
+    "titulo": "Entrega al límite",
+    "tituloOriginal": "Runner",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Acción",
+      "Comedia",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1377237?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1377237?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "grandes-heroes-2014-177572",
+    "titulo": "Grandes héroes",
+    "tituloOriginal": "Big Hero 6",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Acción",
+      "Aventura",
+      "Familia",
+      "Animación",
+      "Comedia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/177572?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/177572?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/2mxS4wUimwlLmI1xp6QW6NSU361.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "fuego-contra-fuego-1995-949",
+    "titulo": "Fuego contra fuego",
+    "tituloOriginal": "Heat",
+    "tipo": "Película",
+    "anio": 1995,
+    "generos": [
+      "Acción",
+      "Crimen",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/949?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/949?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/umSVjVdbVwtx5ryCA2QXL44Durm.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "mision-imposible-la-sentencia-final-2025-575265",
+    "titulo": "Misión imposible: La sentencia final",
+    "tituloOriginal": "Mission: Impossible - The Final Reckoning",
+    "tipo": "Película",
+    "anio": 2025,
+    "generos": [
+      "Acción",
+      "Suspenso",
+      "Aventura"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/575265?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/575265?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/iKPsC9EFUafRP9SrUznI61getVP.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "operacion-kabul-2025-1481600",
+    "titulo": "Operación Kabul",
+    "tituloOriginal": "Operation Kabul",
+    "tipo": "Película",
+    "anio": 2025,
+    "generos": [
+      "Acción",
+      "Historia",
+      "Drama",
+      "Bélica"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1481600?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1481600?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "irandu-vaanam-2026-1318314",
+    "titulo": "Irandu Vaanam",
+    "tituloOriginal": "Irandu Vaanam",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Romance",
+      "Drama",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1318314?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1318314?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "aakasamlo-oka-tara-2026-1322273",
+    "titulo": "Aakasamlo Oka Tara",
+    "tituloOriginal": "Aakasamlo Oka Tara",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1322273?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1322273?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "la-nueva-focker-2026-1400336",
+    "titulo": "La nueva Focker",
+    "tituloOriginal": "Focker In-Law",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Romance",
+      "Comedia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1400336?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1400336?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/3WtMvpa21veH78hTvXATpuyA2N.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "el-sexo-y-la-joven-soltera-1964-26817",
+    "titulo": "El sexo y la joven soltera",
+    "tituloOriginal": "Sex and the Single Girl",
+    "tipo": "Película",
+    "anio": 1964,
+    "generos": [
+      "Romance",
+      "Comedia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/26817?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/26817?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/eGGj9foBY4jonHskGq7ysgf2ESR.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "titanic-1997-597",
+    "titulo": "Titanic",
+    "tituloOriginal": "Titanic",
+    "tipo": "Película",
+    "anio": 1997,
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/597?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/597?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "her-story-2024-1260951",
+    "titulo": "Her Story",
+    "tituloOriginal": "Her Story",
+    "tipo": "Película",
+    "anio": 2024,
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1260951?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1260951?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/l65OFHGSxAtXv3SLxDYRR1qu2FV.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "forrest-gump-1994-13",
+    "titulo": "Forrest Gump",
+    "tituloOriginal": "Forrest Gump",
+    "tipo": "Película",
+    "anio": 1994,
+    "generos": [
+      "Romance",
+      "Comedia",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/13?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/13?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "la-invitacion-2026-950028",
+    "titulo": "La invitación",
+    "tituloOriginal": "The Invite",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Romance",
+      "Comedia",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/950028?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/950028?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "el-descanso-2006-1581",
+    "titulo": "El descanso",
+    "tituloOriginal": "The Holiday",
+    "tipo": "Película",
+    "anio": 2006,
+    "generos": [
+      "Romance",
+      "Comedia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1581?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1581?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "tu-nombre-2016-372058",
+    "titulo": "Tu nombre",
+    "tituloOriginal": "Your Name.",
+    "tipo": "Película",
+    "anio": 2016,
+    "generos": [
+      "Romance",
+      "Animación",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/372058?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/372058?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/vfJFJPepRKapMd5G2ro7klIRysq.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "realmente-amor-2003-508",
+    "titulo": "Realmente amor",
+    "tituloOriginal": "Love Actually",
+    "tipo": "Película",
+    "anio": 2003,
+    "generos": [
+      "Romance",
+      "Comedia",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/508?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/508?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "el-drama-2026-1325734",
+    "titulo": "El drama",
+    "tituloOriginal": "The Drama",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Romance",
+      "Comedia",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1325734?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1325734?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "la-la-land-una-historia-de-amor-2016-313369",
+    "titulo": "La La Land: Una historia de amor",
+    "tituloOriginal": "La La Land",
+    "tipo": "Película",
+    "anio": 2016,
+    "generos": [
+      "Romance",
+      "Comedia",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/313369?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/313369?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "el-hombre-de-mis-fantasias-2026-1195803",
+    "titulo": "El hombre de mis fantasías",
+    "tituloOriginal": "Wicker",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Romance",
+      "Comedia",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1195803?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1195803?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "como-proteger-a-una-estrella-2026-1551025",
+    "titulo": "Cómo proteger a una estrella",
+    "tituloOriginal": "Guarding Stars",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Romance",
+      "Comedia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1551025?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1551025?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/jqgeN5KDzk3HPUrQotXcKQHGq2M.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "culpa-mia-2023-1010581",
+    "titulo": "Culpa mía",
+    "tituloOriginal": "My Fault",
+    "tipo": "Película",
+    "anio": 2023,
+    "generos": [
+      "Romance",
+      "Drama",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1010581?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1010581?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/w46Vw536HwNnEzOa7J24YH9DPRS.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "perdidos-en-beijing-2007-30112",
+    "titulo": "Perdidos en Beijing",
+    "tituloOriginal": "Lost in Beijing",
+    "tipo": "Película",
+    "anio": 2007,
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/30112?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/30112?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/sGIGSF44jWa3t08yQlrB1vu8pO4.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "con-animo-de-amar-2000-843",
+    "titulo": "Con ánimo de amar",
+    "tituloOriginal": "In the Mood for Love",
+    "tipo": "Película",
+    "anio": 2000,
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/843?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/843?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/iYypPT4bhqXfq1b6EnmxvRt6b2Y.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "aladdin-1992-812",
+    "titulo": "Aladdín",
+    "tituloOriginal": "Aladdin",
+    "tipo": "Película",
+    "anio": 1992,
+    "generos": [
+      "Romance",
+      "Animación",
+      "Familia",
+      "Aventura",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/812?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/812?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "chainsaw-man-arco-de-reze-2025-1218925",
+    "titulo": "Chainsaw Man: Arco de Reze",
+    "tituloOriginal": "Chainsaw Man - The Movie: Reze Arc",
+    "tipo": "Película",
+    "anio": 2025,
+    "generos": [
+      "Romance",
+      "Animación",
+      "Acción",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1218925?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1218925?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/crBfxNvvsQV3rATX12EuX4W9ECo.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "la-doncella-2016-290098",
+    "titulo": "La doncella",
+    "tituloOriginal": "The Handmaiden",
+    "tipo": "Película",
+    "anio": 2016,
+    "generos": [
+      "Romance",
+      "Suspenso",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/290098?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/290098?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/dLlH4aNHdnmf62umnInL8xPlPzw.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "tu-corazon-sera-destrozado-2026-1523145",
+    "titulo": "Tu corazón será destrozado",
+    "tituloOriginal": "Your Heart Will Be Broken",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Romance"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1523145?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1523145?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/7wIBfBl2gejt6xHxNSK0reVIm7E.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "crepusculo-2008-8966",
+    "titulo": "Crepúsculo",
+    "tituloOriginal": "Twilight",
+    "tipo": "Película",
+    "anio": 2008,
+    "generos": [
+      "Romance",
+      "Fantasía",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/8966?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/8966?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/3Gkb6jm6962ADUPaCBqzz9CTbn9.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "el-tigre-y-el-dragon-2000-146",
+    "titulo": "El tigre y el dragón",
+    "tituloOriginal": "Crouching Tiger, Hidden Dragon",
+    "tipo": "Película",
+    "anio": 2000,
+    "generos": [
+      "Romance",
+      "Drama",
+      "Acción"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/146?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/146?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/iNDVBFNz4XyYzM9Lwip6atSTFqf.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "diario-de-una-pasion-2004-11036",
+    "titulo": "Diario de una pasión",
+    "tituloOriginal": "The Notebook",
+    "tipo": "Película",
+    "anio": 2004,
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/11036?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/11036?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/rNzQyW4f8B8cQeg7Dgj3n6eT5k9.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "amelie-2001-194",
+    "titulo": "Amélie",
+    "tituloOriginal": "Amélie",
+    "tipo": "Película",
+    "anio": 2001,
+    "generos": [
+      "Romance",
+      "Comedia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/194?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/194?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/nSxDa3M9aMvGVLoItzWTepQ5h5d.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "peligrosa-obsesion-2014-269955",
+    "titulo": "Peligrosa obsesión",
+    "tituloOriginal": "Obsessed",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/269955?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/269955?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/XdVqGnvRqCQXalcJPDGIeDn7Kj.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "cincuenta-sombras-de-grey-2015-216015",
+    "titulo": "Cincuenta sombras de Grey",
+    "tituloOriginal": "Fifty Shades of Grey",
+    "tipo": "Película",
+    "anio": 2015,
+    "generos": [
+      "Romance",
+      "Drama",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/216015?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/216015?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/63kGofUkt1Mx0SIL4XI4Z5AoSgt.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "pehla-pyaar-doosri-baar-2026-1772549",
+    "titulo": "Pehla Pyaar Doosri Baar",
+    "tituloOriginal": "Pehla Pyaar Doosri Baar",
+    "tipo": "Película",
+    "anio": 2026,
+    "generos": [
+      "Romance",
+      "Comedia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1772549?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1772549?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/npSoRDwI5OU66T5IHksEzACx3pC.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "wicked-2024-402431",
+    "titulo": "Wicked",
+    "tituloOriginal": "Wicked",
+    "tipo": "Película",
+    "anio": 2024,
+    "generos": [
+      "Romance",
+      "Drama",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/402431?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/402431?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/xDGbZ0JJ3mYaGKy4Nzd9Kph6M9L.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "lujuria-precaucion-2007-4588",
+    "titulo": "Lujuria, precaución",
+    "tituloOriginal": "Lust, Caution",
+    "tipo": "Película",
+    "anio": 2007,
+    "generos": [
+      "Romance",
+      "Acción",
+      "Drama",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/4588?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/4588?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/6c1tqfJEBuIyhQC19SLlLQAUAvJ.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "anora-2024-1064213",
+    "titulo": "Anora",
+    "tituloOriginal": "Anora",
+    "tipo": "Película",
+    "anio": 2024,
+    "generos": [
+      "Romance",
+      "Drama",
+      "Comedia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1064213?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1064213?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/cgXk2tNYhJZLXdBDO5DidAVzQ82.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "eterno-resplandor-de-una-mente-sin-recuerdos-2004-38",
+    "titulo": "Eterno resplandor de una mente sin recuerdos",
+    "tituloOriginal": "Eternal Sunshine of the Spotless Mind",
+    "tipo": "Película",
+    "anio": 2004,
+    "generos": [
+      "Romance",
+      "Ciencia ficción",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/38?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/38?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/5MwkWH9tYHv3mV9OdYTMR5qreIz.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "orgullo-y-prejuicio-2005-4348",
+    "titulo": "Orgullo y prejuicio",
+    "tituloOriginal": "Pride & Prejudice",
+    "tipo": "Película",
+    "anio": 2005,
+    "generos": [
+      "Romance",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/4348?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/4348?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/o8UhmEbWPHmTUxP0lMuCoqNkbB3.jpg",
+    "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
   }
 ]
