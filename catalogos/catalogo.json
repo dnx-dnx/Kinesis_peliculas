@@ -8436,5 +8436,21 @@
     "url": "https://cineflix.click/embed/movie/140607?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/140607?lang=es&audio=es-419",
     "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "life-is-beautiful-1997-637",
+    "titulo": "Life Is Beautiful",
+    "tituloOriginal": "Life Is Beautiful",
+    "tipo": "Película",
+    "anio": 1997,
+    "generos": [
+      "Comedia",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/74hLDKjD5aGYOotO6esUVaeISa2.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/637?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/637?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
   }
 ]
