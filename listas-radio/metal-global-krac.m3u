@@ -1,3 +1,11 @@
 #EXTM3U
 #EXTINF:-1 group-title="Metal Global · Death / Black / Doom / Progressive / Thrash / Power",KRAC Radio · Canadá
 https://stream.kracradio.com/listen/metal/radio.mp3
+#EXTINF:-1 group-title="Heavy / Thrash / Extreme Metal",KMET-DB MetalRadio · Estados Unidos
+https://metalradio.live/listen/metalradio/high.mp3
+#EXTINF:-1 group-title="Heavy / Hard Rock / Metal",Metal Express Radio · Noruega
+https://s39.myradiostream.com:11590/stream
+#EXTINF:-1 group-title="Metal Global",SomaFM · Metal Detector · Estados Unidos
+https://ice5.somafm.com/metal-128-mp3
+#EXTINF:-1 group-title="Heavy / Metal",RADIO BOB! Metal · Alemania
+https://streams.radiobob.de/bob-metal/mp3-192/streams.radiobob.de/
