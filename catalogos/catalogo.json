@@ -8388,5 +8388,53 @@
     "url": "https://cineflix.click/embed/movie/281957?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/281957?lang=es&audio=es-419",
     "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-empire-strikes-back-1980-1891",
+    "titulo": "The Empire Strikes Back",
+    "tituloOriginal": "The Empire Strikes Back",
+    "tipo": "Película",
+    "anio": 1980,
+    "generos": [
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/nNAeTmF4CtdSgMDplXTDPOpYzsX.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1891?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1891?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "return-of-the-jedi-1983-1892",
+    "titulo": "Return of the Jedi",
+    "tituloOriginal": "Return of the Jedi",
+    "tipo": "Película",
+    "anio": 1983,
+    "generos": [
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/jQYlydvHm3kUix1f8prMucrplhm.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1892?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1892?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "star-wars-the-force-awakens-2015-140607",
+    "titulo": "Star Wars: The Force Awakens",
+    "tituloOriginal": "Star Wars: The Force Awakens",
+    "tipo": "Película",
+    "anio": 2015,
+    "generos": [
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/wqnLdwVXoBjKibFRR5U3y0aDUhs.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/140607?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/140607?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
   }
 ]
