@@ -1,8 +1,25 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100d0c"><title>Novelas | KYNESIS</title><link rel="stylesheet" href="style.css?v=20270101-novelas1"><link rel="manifest" href="./manifest.webmanifest">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#160d20"><title>Novelas | KYNESIS</title><link rel="stylesheet" href="style.css?v=20270101-novelas1"><link rel="manifest" href="./manifest.webmanifest">
 <style>
 .novelas-main{width:min(1180px,92%);margin:30px auto 70px}.novelas-head{margin:24px 0 28px}.novelas-head .eyebrow{color:#e4b84b;letter-spacing:2px}.novelas-head h1{font-size:clamp(30px,5vw,48px);margin:6px 0}.novelas-head p{color:var(--muted,#aaa);max-width:650px}.novelas-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}.novela-card{display:block;overflow:hidden;border:1px solid #76552b;border-radius:12px;background:#17100e;color:#fff;text-decoration:none;transition:transform .2s,border-color .2s}.novela-card:hover,.novela-card:focus-visible{transform:translateY(-4px);border-color:#f1c85b;outline:none}.novela-card img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}.novela-card div{padding:12px}.novela-card h2{font-size:16px;margin:0 0 5px}.novela-card p{font-size:12px;color:#c7b69b;margin:0}.novelas-back{display:inline-block;color:#e8c36b;text-decoration:none}
-</style></head><body><header class="topbar"><a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><nav class="main-nav"><a href="./#inicio">Inicio</a><a class="active" href="novelas.html">Novelas</a><a href="en-vivo.html">En vivo</a></nav></header>
+</style>
+<style>
+/* Paleta violeta para el universo de Novelas */
+html,body{background:#160d20!important;color:#f4eaff}
+body{background-image:radial-gradient(ellipse at 75% 12%,rgba(126,70,171,.22),transparent 48%),linear-gradient(180deg,#1b1027 0%,#120b1a 68%,#0e0914 100%)!important}
+.novelas-main{position:relative;z-index:1}
+.novelas-head .eyebrow{color:#c89aff!important}
+.novelas-head h1{color:#f5eaff}
+.novelas-head p{color:#c8b6d9!important}
+.novelas-back{color:#d6b3ff!important}
+.novela-card{border-color:#76509b!important;background:linear-gradient(145deg,#281735,#180f22)!important;color:#fff!important;box-shadow:0 9px 28px rgba(0,0,0,.28)}
+.novela-card:hover,.novela-card:focus-visible{border-color:#d4a5ff!important;box-shadow:0 0 0 2px rgba(180,124,232,.2),0 14px 32px rgba(0,0,0,.4)}
+.novela-card p{color:#cbb8dc!important}
+.novelas-main~footer{background:linear-gradient(180deg,#160d20,#0e0914)!important;border-top:1px solid #4b3263!important}
+.novelas-main~footer .brand-mark{border-color:#bd8be8!important;color:#d7b3ff!important}
+.novelas-main~footer p,.novelas-main~footer small{color:#c8b6d9!important}
+</style>
+</head><body><header class="topbar"><a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><nav class="main-nav"><a href="./#inicio">Inicio</a><a class="active" href="novelas.html">Novelas</a><a href="en-vivo.html">En vivo</a></nav></header>
 <main class="novelas-main"><a class="novelas-back" href="./">← Volver a KYNESIS</a><header class="novelas-head"><p class="eyebrow">KYNESIS · TELENOVELAS</p><h1>Novelas</h1><p>Explora las novelas disponibles y abre su catálogo de capítulos.</p></header><section id="novelasGrid" class="novelas-grid" aria-label="Catálogo de novelas"></section><p id="novelasEmpty" hidden>No hay novelas registradas todavía.</p></main><footer><a class="brand footer-brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><p>Tu entretenimiento. Tu universo.</p><small>© <span id="year"></span> KYNESIS.</small></footer>
 <script>
 (()=>{const grid=document.getElementById("novelasGrid");fetch("catalogos/novelas.json?v=1",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(data=>{if(!Array.isArray(data)||!data.length){document.getElementById("novelasEmpty").hidden=false;return}grid.innerHTML=data.map(n=>'<a class="novela-card" href="novela.html?id='+encodeURIComponent(n.id)+'"><img src="'+String(n.poster||"").replace(/"/g,"&quot;")+'" alt="Póster de '+String(n.titulo||"Novela").replace(/"/g,"&quot;")+'" loading="lazy"><div><h2>'+String(n.titulo||"Novela")+'</h2><p>'+String(n.anio||"")+' · '+(n.temporadas||[]).reduce((a,s)=>a+(s.episodios||[]).length,0)+' capítulos</p></div></a>').join("")}).catch(e=>{console.warn("KYNESIS novelas:",e);document.getElementById("novelasEmpty").hidden=false});document.getElementById("year").textContent=new Date().getFullYear()})();
