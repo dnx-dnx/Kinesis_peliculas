@@ -1,3 +1,11 @@
 #EXTM3U
-#EXTINF:-1 group-title="Heavy / Thrash / Extreme Metal",KMET-DB MetalRadio · Estados Unidos
+#EXTINF:-1 group-title="Heavy / Thrash / Extreme Metal",KMET-DB MetalRadio · Estados Unidos · 320 kbps
 https://metalradio.live/listen/metalradio/high.mp3
+#EXTINF:-1 group-title="Heavy / Thrash / Extreme Metal",KMET-DB MetalRadio · AAC 64 kbps
+https://metalradio.live/listen/metalradio/mobile.aac
+#EXTINF:-1 group-title="Metal Global",KRAC Radio · Canadá
+https://stream.kracradio.com/listen/metal/radio.mp3
+#EXTINF:-1 group-title="Heavy / Metal",RADIO BOB! Metal · Alemania
+https://streams.radiobob.de/bob-metal/mp3-192/streams.radiobob.de/
+#EXTINF:-1 group-title="Heavy / Doom / Extreme Metal",Metal Express Radio · Noruega
+https://s39.myradiostream.com:11590/stream
