@@ -1,4 +1,4 @@
-const CACHE_NAME = "kynesis-shell-v41";
+const CACHE_NAME = "kynesis-shell-v42";
 const APP_SHELL = [
   "./", "./index.html", "./radio.html", "./en-vivo.html",
   "./listas.html", "./listas2.html", "./tv2.html", "./metal-tv.html", "./metal.m3u", "./ver.html", "./serie.html", "./novelas.html", "./novela.html",
