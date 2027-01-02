@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100d0c"><title>Shorts KYNESIS</title><meta name="description" content="Short dramas de fantasía, bestias, lobos, dragones y poderes sobrenaturales en KYNESIS."><link rel="stylesheet" href="style.css?v=20261220-analytics-position2"><link rel="manifest" href="./manifest.webmanifest">
+<style>
+body:has(.shorts-main){background:#100d0c!important;color:#fff0d1!important}
+.shorts-main{width:min(1180px,92%);margin:26px auto 70px;position:relative;z-index:1}
+.shorts-back{display:inline-block;color:#ffd24d;text-decoration:none;margin-bottom:18px;font-weight:700}
+.shorts-head{margin:0 0 24px;padding:25px 26px;border:1px solid #71432d;border-radius:16px;background:radial-gradient(ellipse at 85% 0%,#7c3a2844,transparent 50%),linear-gradient(130deg,#26120f,#130d0c)}
+.shorts-head .eyebrow{color:#ffd24d;letter-spacing:2px;font-size:11px}.shorts-head h1{margin:5px 0 8px;color:#fff0d1;font-size:clamp(28px,5vw,42px)}.shorts-head p:last-child{margin:0;color:#d6bda0;line-height:1.5}
+.shorts-tools{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:18px 0}
+.shorts-search{flex:1;min-width:180px;max-width:420px;padding:12px 14px;border:1px solid #70452f;border-radius:9px;background:#1b1210;color:#fff}.shorts-filter{padding:11px 13px;border:1px solid #70452f;border-radius:9px;background:#1b1210;color:#f8e8ce}
+.shorts-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.short-card{display:block;min-width:0;padding:0;overflow:hidden;text-align:left;border:1px solid #65402c;border-radius:12px;background:linear-gradient(145deg,#251711,#120d0b);color:#fff;cursor:pointer;box-shadow:0 8px 22px #0006;transition:transform .2s,border-color .2s}
+.short-card:hover,.short-card:focus-visible{transform:translateY(-3px);border-color:#ffd24d;outline:2px solid #ffd24d55;outline-offset:2px}
+.short-card img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;background:#1b1210}
+.short-card-copy{padding:11px}.short-card h2{margin:0 0 6px;font-size:14px;line-height:1.35;color:#fff0d1}.short-card p{margin:0;color:#cbb69b;font-size:11px;line-height:1.4}.short-card .short-duration{color:#ffd24d;margin-top:7px;font-weight:700}
+.shorts-empty{padding:25px;text-align:center;color:#cbb69b}
+.shorts-player{margin:30px 0 0;overflow:hidden;border:1px solid #70452f;border-radius:14px;background:#140e0c;box-shadow:0 12px 32px #0008}
+.shorts-player[hidden]{display:none}
+.shorts-player-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 16px;background:linear-gradient(120deg,#321b13,#1c110e)}
+.shorts-player-head .eyebrow{margin:0 0 4px;color:#ffd24d;font-size:10px;letter-spacing:1.5px}.shorts-player-head h2{margin:0;color:#fff0d1;font-size:clamp(15px,2.5vw,20px)}
+.shorts-actions{display:flex;gap:8px;flex-wrap:wrap}.shorts-actions button{min-height:42px;padding:9px 13px;border:1px solid #8b5a37;border-radius:8px;background:#392319;color:#fff0d1;font-weight:750;cursor:pointer;touch-action:manipulation}.shorts-actions button:disabled{opacity:.35;cursor:not-allowed}
+.shorts-screen{position:relative;width:100%;aspect-ratio:16/9;background:#000;overflow:hidden}
+.shorts-screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.shorts-tapbar{position:absolute;z-index:5;left:0;right:0;top:0;height:48px;display:flex;align-items:center;justify-content:flex-end;padding:0 10px;pointer-events:none}
+.shorts-tapbar button{pointer-events:auto;min-height:36px;padding:7px 12px;border:1px solid #ffffff75;border-radius:999px;background:#100d0cce;color:#fff;font-weight:700;backdrop-filter:blur(8px);cursor:pointer;touch-action:manipulation}
+.shorts-watermark{position:absolute;z-index:4;left:12px;bottom:12px;padding:5px 8px;border-radius:5px;background:#0009;color:#ffffffbd;font:700 10px Arial,sans-serif;letter-spacing:1px;pointer-events:none}
+.shorts-screen-nav{position:absolute;z-index:6;left:0;right:0;bottom:10px;display:flex;justify-content:space-between;padding:0 12px;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(5px);transition:.2s}
+.shorts-screen.show-controls .shorts-screen-nav{opacity:1;visibility:visible;pointer-events:auto;transform:none}
+.shorts-screen-nav button{min-height:44px;padding:9px 14px;border:1px solid #ffffff80;border-radius:999px;background:#100d0ce8;color:#fff;font-weight:750;cursor:pointer;touch-action:manipulation;backdrop-filter:blur(10px)}
+.shorts-screen-nav button:disabled{opacity:.35}
+.shorts-screen:fullscreen,.shorts-screen:-webkit-full-screen{width:100vw;height:100vh;aspect-ratio:auto}
+.shorts-screen:fullscreen iframe,.shorts-screen:-webkit-full-screen iframe{width:100%;height:100%}
+.shorts-screen:fullscreen .shorts-watermark,.shorts-screen:-webkit-full-screen .shorts-watermark{left:max(14px,env(safe-area-inset-left));bottom:max(14px,env(safe-area-inset-bottom))}
+.shorts-note{margin:0;padding:12px 15px;color:#cbb69b;font-size:12px;line-height:1.5}
+.shorts-player-foot{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:0 15px 15px;color:#cbb69b;font-size:12px}
+.shorts-player-foot a{color:#ffd24d;text-decoration:none;font-weight:700}
+@media(max-width:620px){.shorts-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.short-card h2{font-size:12px}.short-card-copy{padding:9px}.shorts-head{padding:20px}.shorts-player-head{padding:11px}.shorts-actions button{min-height:39px;padding:8px 10px;font-size:12px}.shorts-screen-nav button{min-height:44px;padding:8px 11px;font-size:12px}}
+</style></head><body>
+<header class="topbar"><a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><nav class="main-nav"><a href="./#inicio">Inicio</a><a class="active" href="shorts-kynesis.html">Shorts</a><a href="novelas.html">Novelas</a></nav></header>
+<main class="shorts-main"><a class="shorts-back" href="./">← Volver a KYNESIS</a>
+<header class="shorts-head"><p class="eyebrow">KYNESIS · SHORT DRAMAS</p><h1>Shorts KYNESIS</h1><p>Fantasía, reyes bestia, lobos, dragones y poderes sobrenaturales. Selecciona una historia para reproducirla.</p></header>
+<div class="shorts-tools"><input id="shortsSearch" class="shorts-search" type="search" placeholder="Buscar un drama..." aria-label="Buscar un drama"><select id="shortsFilter" class="shorts-filter" aria-label="Filtrar por categoría"><option value="">Todas las categorías</option></select><span id="shortsCount" class="shorts-note"></span></div>
+<section id="shortsGrid" class="shorts-grid" aria-label="Catálogo de short dramas"></section><p id="shortsEmpty" class="shorts-empty" hidden>No se encontraron dramas.</p>
+<section id="shortsPlayer" class="shorts-player" aria-label="Reproductor KYNESIS Shorts" hidden>
+<div class="shorts-player-head"><div><p class="eyebrow">KYNESIS PLAYER</p><h2 id="shortsPlayerTitle">Selecciona un drama</h2></div><div class="shorts-actions"><button id="shortsPrev" type="button">Anterior</button><button id="shortsNext" type="button">Siguiente</button><button id="shortsFullscreen" type="button" aria-label="Pantalla completa">⛶</button></div></div>
+<div id="shortsScreen" class="shorts-screen"><iframe id="shortsFrame" src="about:blank" title="Reproductor KYNESIS Shorts" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen webkitallowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="shorts-tapbar"><button id="shortsToggle" type="button">Mostrar controles</button></div><span class="shorts-watermark" aria-hidden="true">KYNESIS PLAYER</span><div class="shorts-screen-nav"><button id="shortsScreenPrev" type="button">⏮ Anterior</button><button id="shortsScreenNext" type="button">Siguiente ⏭</button></div></div>
+<p class="shorts-note">Los anuncios y el botón «Saltar anuncio» pertenecen al reproductor de Dailymotion y permanecen intactos. No se bloquean ni se automatizan.</p><div class="shorts-player-foot"><span id="shortsMeta"></span><a id="shortsSource" href="#" target="_blank" rel="noopener noreferrer">Abrir en Dailymotion ↗</a></div>
+</section></main>
+<footer><a class="brand footer-brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><p>Tu entretenimiento. Tu universo.</p><small>© <span id="shortsYear"></span> KYNESIS.</small></footer>
+<script>
+(()=>{const $=id=>document.getElementById(id),grid=$("shortsGrid"),player=$("shortsPlayer"),screen=$("shortsScreen"),frame=$("shortsFrame");let all=[],filtered=[],current=-1,timer=null;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const time=s=>{s=Number(s)||0;return Math.floor(s/3600)?Math.floor(s/3600)+" h "+Math.floor(s%3600/60)+" min":Math.floor(s/60)+" min"};
+function showControls(){screen.classList.add("show-controls");clearTimeout(timer);timer=setTimeout(()=>screen.classList.remove("show-controls"),4500)}
+function draw(){const q=$("shortsSearch").value.trim().toLocaleLowerCase("es"),cat=$("shortsFilter").value;filtered=all.filter(x=>(!cat||x.categoria===cat)&&(!q||(x.titulo+" "+x.categoria+" "+x.descripcion).toLocaleLowerCase("es").includes(q)));grid.innerHTML=filtered.map((x,i)=>'<button class="short-card" type="button" data-index="'+i+'"><img src="'+esc(x.poster)+'" alt="Póster de '+esc(x.titulo)+'" loading="lazy"><div class="short-card-copy"><h2>'+esc(x.titulo)+'</h2><p>'+esc(x.categoria)+'</p><p class="short-duration">'+time(x.duracion)+' · Ver completo</p></div></button>').join("");$("shortsEmpty").hidden=filtered.length>0;$("shortsCount").textContent=filtered.length+" dramas";}
+function play(i){if(i<0||i>=filtered.length)return;current=i;const x=filtered[i];$("shortsPlayerTitle").textContent=x.titulo;$("shortsMeta").textContent=x.idioma+" · "+time(x.duracion);$("shortsSource").href=x.sourceUrl;frame.src=x.embedUrl+"?autoplay=1&queue-enable=false";$("shortsPrev").disabled=i===0;$("shortsScreenPrev").disabled=i===0;$("shortsNext").disabled=i===filtered.length-1;$("shortsScreenNext").disabled=i===filtered.length-1;player.hidden=false;showControls();player.scrollIntoView({behavior:"smooth",block:"start"});}
+function move(delta){play(current+delta)}
+grid.addEventListener("click",e=>{const b=e.target.closest("[data-index]");if(b)play(Number(b.dataset.index))});
+$("shortsSearch").addEventListener("input",draw);$("shortsFilter").addEventListener("change",draw);
+$("shortsPrev").addEventListener("click",()=>move(-1));$("shortsNext").addEventListener("click",()=>move(1));$("shortsScreenPrev").addEventListener("click",e=>{e.stopPropagation();move(-1)});$("shortsScreenNext").addEventListener("click",e=>{e.stopPropagation();move(1)});
+$("shortsToggle").addEventListener("click",e=>{e.stopPropagation();showControls();$("shortsToggle").textContent="Controles visibles";setTimeout(()=>$("shortsToggle").textContent="Mostrar controles",1500)});
+screen.addEventListener("click",e=>{if(e.target!==frame&&!e.target.closest(".shorts-screen-nav")&&!e.target.closest(".shorts-tapbar"))showControls()});
+screen.addEventListener("touchstart",e=>{if(e.target!==frame&&!e.target.closest(".shorts-screen-nav"))showControls()},{passive:true});
+const fs=()=>document.fullscreenElement||document.webkitFullscreenElement;
+async function fullscreen(){try{if(fs()===screen){if(document.exitFullscreen)await document.exitFullscreen();else document.webkitExitFullscreen();return}if(screen.requestFullscreen)await screen.requestFullscreen();else if(screen.webkitRequestFullscreen)screen.webkitRequestFullscreen();try{await window.screen.orientation?.lock?.("landscape")}catch(_){}}catch(e){console.warn("KYNESIS Shorts fullscreen",e)}}
+$("shortsFullscreen").addEventListener("click",fullscreen);document.addEventListener("fullscreenchange",()=>{if(fs()===screen)showControls();else screen.classList.remove("show-controls")});document.addEventListener("webkitfullscreenchange",()=>{if(fs()===screen)showControls();else screen.classList.remove("show-controls")});
+$("shortsYear").textContent=new Date().getFullYear();
+fetch("catalogos/shorts.json?v=1",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(data=>{all=Array.isArray(data)?data:[];[...new Set(all.map(x=>x.categoria))].sort().forEach(c=>{const o=document.createElement("option");o.value=c;o.textContent=c;$("shortsFilter").append(o)});draw()}).catch(e=>{console.warn("KYNESIS Shorts",e);$("shortsEmpty").hidden=false;$("shortsEmpty").textContent="No se pudo cargar el catálogo."});
+})();
+</script></body></html>
