@@ -10,8 +10,9 @@ let catalog = [];
 let activeType = "Película"; // El catálogo inicial pagina exclusivamente películas.
 let activeGenre = "Todos";
 const PAGE_SIZE = 50;
-let currentPage = 1;
-let previousFilterKey = "";
+const pageParam = Number(new URLSearchParams(location.search).get("pagina"));
+let currentPage = Number.isInteger(pageParam) && pageParam > 0 ? pageParam : 1;
+let previousFilterKey = null;
 const FEATURED_GENRES = ["Romance", "Acción", "Ciencia ficción", "Series"];
 
 const genreGrid = document.getElementById("genreGrid");
@@ -94,9 +95,14 @@ function renderCatalog(){
     return typeOk && yearOk && genreOk && textOk;
   });
   const filterKey = JSON.stringify([q,activeType,activeGenre]);
-  if(filterKey !== previousFilterKey){currentPage=1;previousFilterKey=filterKey;}
+  if(previousFilterKey !== null && filterKey !== previousFilterKey){currentPage=1;}
+  previousFilterKey=filterKey;
   const pages=Math.ceil(filtered.length/PAGE_SIZE);
   currentPage=Math.min(Math.max(1,currentPage),Math.max(1,pages));
+  const pageUrl=new URL(location.href);
+  if(currentPage>1) pageUrl.searchParams.set("pagina",String(currentPage));
+  else pageUrl.searchParams.delete("pagina");
+  history.replaceState(null,"",pageUrl.pathname+pageUrl.search+pageUrl.hash);
   const visible=filtered.slice((currentPage-1)*PAGE_SIZE,currentPage*PAGE_SIZE);
   const countType=activeType==="Serie"?"series":activeType==="Película"?"películas":activeType==="Anime"?"anime":"títulos";
   const title=document.getElementById("catalogTitle");
