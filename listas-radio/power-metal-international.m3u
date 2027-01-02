@@ -1,3 +1,11 @@
 #EXTM3U
 #EXTINF:-1 group-title="Power Metal",RADIO BOB! Power Metal · Alemania
 https://streams.radiobob.de/powermetal/mp3-192/streams.radiobob.de/
+#EXTINF:-1 group-title="Power / Progressive Metal",Prog Palace Radio · The Armory · Canadá
+https://cheetah.streemlion.com/progpalace64
+#EXTINF:-1 group-title="Power / Festival Metal",RADIO BOB! Wacken Nonstop · Alemania
+http://streams.radiobob.de/bob-wacken/mp3-192/streams.radiobob.de/
+#EXTINF:-1 group-title="Power / Heavy Metal",RauteMusik · Wacken Radio · Alemania
+http://wackenradio-high.rautemusik.fm/
+#EXTINF:-1 group-title="Power / Symphonic Metal",Nightwish Radio
+https://stream.zeno.fm/98wt67yfky8uv
