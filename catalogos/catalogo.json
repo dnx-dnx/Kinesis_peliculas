@@ -5080,7 +5080,7 @@
     "anio": 1972,
     "generos": [
       "Drama",
-      "Crime"
+      "Crimen"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
     "proveedor": "CineFlix",
@@ -5096,7 +5096,7 @@
     "anio": 1974,
     "generos": [
       "Drama",
-      "Crime"
+      "Crimen"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
     "proveedor": "CineFlix",
@@ -5112,7 +5112,7 @@
     "anio": 1994,
     "generos": [
       "Drama",
-      "Crime"
+      "Crimen"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
     "proveedor": "CineFlix",
@@ -5127,9 +5127,9 @@
     "tipo": "Película",
     "anio": 1994,
     "generos": [
-      "Thriller",
-      "Crime",
-      "Comedy"
+      "Suspenso",
+      "Crimen",
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
     "proveedor": "CineFlix",
@@ -5144,9 +5144,9 @@
     "tipo": "Película",
     "anio": 2003,
     "generos": [
-      "Action",
-      "Thriller",
-      "Science Fiction"
+      "Acción",
+      "Suspenso",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/8xEVAe84zlL9rkfYT6dZXero4KK.jpg",
     "proveedor": "CineFlix",
@@ -5161,9 +5161,9 @@
     "tipo": "Película",
     "anio": 2003,
     "generos": [
-      "Action",
-      "Thriller",
-      "Science Fiction"
+      "Acción",
+      "Suspenso",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg",
     "proveedor": "CineFlix",
@@ -5179,8 +5179,8 @@
     "anio": 2024,
     "generos": [
       "Drama",
-      "Crime",
-      "Thriller"
+      "Crimen",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/aciP8Km0waTLXEYf5ybFK5CSUxl.jpg",
     "proveedor": "CineFlix",
@@ -5212,8 +5212,8 @@
     "anio": 2009,
     "generos": [
       "Drama",
-      "Thriller",
-      "War"
+      "Suspenso",
+      "Bélica"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg",
     "proveedor": "CineFlix",
@@ -5228,8 +5228,8 @@
     "tipo": "Película",
     "anio": 2003,
     "generos": [
-      "Action",
-      "Crime"
+      "Acción",
+      "Crimen"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
     "proveedor": "CineFlix",
@@ -5244,9 +5244,9 @@
     "tipo": "Película",
     "anio": 2004,
     "generos": [
-      "Action",
-      "Crime",
-      "Thriller"
+      "Acción",
+      "Crimen",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/2yhg0mZQMhDyvUQ4rG1IZ4oIA8L.jpg",
     "proveedor": "CineFlix",
@@ -5261,9 +5261,9 @@
     "tipo": "Película",
     "anio": 2013,
     "generos": [
-      "Crime",
+      "Crimen",
       "Drama",
-      "Comedy"
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg",
     "proveedor": "CineFlix",
@@ -5279,8 +5279,8 @@
     "anio": 1993,
     "generos": [
       "Drama",
-      "History",
-      "War"
+      "Historia",
+      "Bélica"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
     "proveedor": "CineFlix",
@@ -5295,9 +5295,9 @@
     "tipo": "Película",
     "anio": 1998,
     "generos": [
-      "War",
+      "Bélica",
       "Drama",
-      "History"
+      "Historia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg",
     "proveedor": "CineFlix",
@@ -5312,10 +5312,10 @@
     "tipo": "Película",
     "anio": 1995,
     "generos": [
-      "History",
+      "Historia",
       "Drama",
-      "War",
-      "Action"
+      "Bélica",
+      "Acción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/or1gBugydmjToAEq7OZY0owwFk.jpg",
     "proveedor": "CineFlix",
@@ -5330,8 +5330,8 @@
     "tipo": "Película",
     "anio": 1999,
     "generos": [
-      "Mystery",
-      "Thriller",
+      "Misterio",
+      "Suspenso",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/vOyfUXNFSnaTk7Vk5AjpsKTUWsu.jpg",
@@ -5347,8 +5347,8 @@
     "tipo": "Película",
     "anio": 2000,
     "generos": [
-      "Mystery",
-      "Thriller"
+      "Misterio",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
     "proveedor": "CineFlix",
@@ -5364,8 +5364,8 @@
     "anio": 2014,
     "generos": [
       "Drama",
-      "Music",
-      "Thriller"
+      "Música",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
     "proveedor": "CineFlix",
@@ -5380,8 +5380,8 @@
     "tipo": "Película",
     "anio": 2019,
     "generos": [
-      "Comedy",
-      "Thriller",
+      "Comedia",
+      "Suspenso",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
@@ -5397,8 +5397,8 @@
     "tipo": "Película",
     "anio": 2023,
     "generos": [
-      "Animation",
-      "Fantasy",
+      "Animación",
+      "Fantasía",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/4GKye5dR4uJyYbcyTveSue1gATD.jpg",
@@ -5414,9 +5414,9 @@
     "tipo": "Película",
     "anio": 2017,
     "generos": [
-      "Action",
+      "Acción",
       "Drama",
-      "Science Fiction"
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/fnbjcRDYn6YviCcePDnGdyAkYsB.jpg",
     "proveedor": "CineFlix",
@@ -5431,9 +5431,9 @@
     "tipo": "Película",
     "anio": 2014,
     "generos": [
-      "Action",
-      "Adventure",
-      "Science Fiction"
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/tYfijzolzgoMOtegh1Y7j2Enorg.jpg",
     "proveedor": "CineFlix",
@@ -5448,9 +5448,9 @@
     "tipo": "Película",
     "anio": 2011,
     "generos": [
-      "Action",
-      "Science Fiction",
-      "Adventure"
+      "Acción",
+      "Ciencia ficción",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/hNEokmUke0dazoBhttFN0o3L7Xv.jpg",
     "proveedor": "CineFlix",
@@ -5465,8 +5465,8 @@
     "tipo": "Película",
     "anio": 2018,
     "generos": [
-      "Science Fiction",
-      "Action"
+      "Ciencia ficción",
+      "Acción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/2uNW4WbgBXL25BAbXGLnLqX71Sw.jpg",
     "proveedor": "CineFlix",
@@ -5481,9 +5481,9 @@
     "tipo": "Película",
     "anio": 2021,
     "generos": [
-      "Science Fiction",
-      "Action",
-      "Adventure"
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/pzKsRuKLFmYrW5Q0q8E8G78Tcgo.jpg",
     "proveedor": "CineFlix",
@@ -5498,9 +5498,9 @@
     "tipo": "Película",
     "anio": 2019,
     "generos": [
-      "Action",
-      "Comedy",
-      "Fantasy"
+      "Acción",
+      "Comedia",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/xnopI5Xtky18MPhK40cZAGAOVeV.jpg",
     "proveedor": "CineFlix",
@@ -5515,9 +5515,9 @@
     "tipo": "Película",
     "anio": 1996,
     "generos": [
-      "Adventure",
-      "Action",
-      "Thriller"
+      "Aventura",
+      "Acción",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/l5uxY5m5OInWpcExIpKG6AR3rgL.jpg",
     "proveedor": "CineFlix",
@@ -5532,9 +5532,9 @@
     "tipo": "Película",
     "anio": 2000,
     "generos": [
-      "Adventure",
-      "Action",
-      "Thriller"
+      "Aventura",
+      "Acción",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/hfnrual76gPeNFduhD4xzHWpfTw.jpg",
     "proveedor": "CineFlix",
@@ -5549,9 +5549,9 @@
     "tipo": "Película",
     "anio": 2011,
     "generos": [
-      "Action",
-      "Thriller",
-      "Adventure"
+      "Acción",
+      "Suspenso",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/eRZTGx7GsiKqPch96k27LK005ZL.jpg",
     "proveedor": "CineFlix",
@@ -5566,8 +5566,8 @@
     "tipo": "Película",
     "anio": 2015,
     "generos": [
-      "Action",
-      "Adventure"
+      "Acción",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/fRJLXQBHK2wyznK5yZbO7vmsuVK.jpg",
     "proveedor": "CineFlix",
@@ -5582,8 +5582,8 @@
     "tipo": "Película",
     "anio": 2018,
     "generos": [
-      "Action",
-      "Adventure"
+      "Acción",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg",
     "proveedor": "CineFlix",
@@ -5598,9 +5598,9 @@
     "tipo": "Película",
     "anio": 2017,
     "generos": [
-      "Action",
-      "Thriller",
-      "Crime"
+      "Acción",
+      "Suspenso",
+      "Crimen"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/hXWBc0ioZP3cN4zCu6SN3YHXZVO.jpg",
     "proveedor": "CineFlix",
@@ -5615,9 +5615,9 @@
     "tipo": "Película",
     "anio": 2019,
     "generos": [
-      "Action",
-      "Thriller",
-      "Crime"
+      "Acción",
+      "Suspenso",
+      "Crimen"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/ziEuG1essDuWuC5lpWUaw1uXY2O.jpg",
     "proveedor": "CineFlix",
@@ -5632,9 +5632,9 @@
     "tipo": "Película",
     "anio": 2023,
     "generos": [
-      "Action",
-      "Thriller",
-      "Crime"
+      "Acción",
+      "Suspenso",
+      "Crimen"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg",
     "proveedor": "CineFlix",
@@ -5649,9 +5649,9 @@
     "tipo": "Película",
     "anio": 1979,
     "generos": [
-      "Action",
-      "Thriller",
-      "Science Fiction"
+      "Acción",
+      "Suspenso",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/5LrI4GiCSrChgkdskVZiwv643Kg.jpg",
     "proveedor": "CineFlix",
@@ -5666,9 +5666,9 @@
     "tipo": "Película",
     "anio": 2024,
     "generos": [
-      "Action",
-      "Science Fiction",
-      "Adventure"
+      "Acción",
+      "Ciencia ficción",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/iADOJ8Zymht2JPMoy3R7xceZprc.jpg",
     "proveedor": "CineFlix",
@@ -5683,8 +5683,8 @@
     "tipo": "Película",
     "anio": 2024,
     "generos": [
-      "Action",
-      "Adventure",
+      "Acción",
+      "Aventura",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/2cxhvwyEwRlysAmRH4iodkvo0z5.jpg",
@@ -5700,9 +5700,9 @@
     "tipo": "Película",
     "anio": 1984,
     "generos": [
-      "Action",
-      "Thriller",
-      "Science Fiction"
+      "Acción",
+      "Suspenso",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/qvktm0BHcnmDpul4Hz01GIazWPr.jpg",
     "proveedor": "CineFlix",
@@ -5717,9 +5717,9 @@
     "tipo": "Película",
     "anio": 1991,
     "generos": [
-      "Action",
-      "Thriller",
-      "Science Fiction"
+      "Acción",
+      "Suspenso",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg",
     "proveedor": "CineFlix",
@@ -5734,10 +5734,10 @@
     "tipo": "Película",
     "anio": 1987,
     "generos": [
-      "Science Fiction",
-      "Action",
-      "Adventure",
-      "Thriller"
+      "Ciencia ficción",
+      "Acción",
+      "Aventura",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/k3mW4qfJo6SKqe6laRyNGnbB9n5.jpg",
     "proveedor": "CineFlix",
@@ -5752,9 +5752,9 @@
     "tipo": "Película",
     "anio": 1982,
     "generos": [
-      "Science Fiction",
+      "Ciencia ficción",
       "Drama",
-      "Thriller"
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg",
     "proveedor": "CineFlix",
@@ -5769,9 +5769,9 @@
     "tipo": "Película",
     "anio": 1984,
     "generos": [
-      "Action",
-      "Science Fiction",
-      "Adventure"
+      "Acción",
+      "Ciencia ficción",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/4kJmUCE7mkVJjXa7A0g2rY4IGTm.jpg",
     "proveedor": "CineFlix",
@@ -5786,10 +5786,10 @@
     "tipo": "Película",
     "anio": 1968,
     "generos": [
-      "Science Fiction",
-      "Adventure",
+      "Ciencia ficción",
+      "Aventura",
       "Drama",
-      "Action"
+      "Acción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/2r9iKnlSYEk4daQadsXfcjHfIjQ.jpg",
     "proveedor": "CineFlix",
@@ -5804,10 +5804,10 @@
     "tipo": "Película",
     "anio": 2011,
     "generos": [
-      "Thriller",
-      "Action",
+      "Suspenso",
+      "Acción",
       "Drama",
-      "Science Fiction"
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/oqA45qMyyo1TtrnVEBKxqmTPhbN.jpg",
     "proveedor": "CineFlix",
@@ -5822,10 +5822,10 @@
     "tipo": "Película",
     "anio": 2014,
     "generos": [
-      "Science Fiction",
-      "Action",
+      "Ciencia ficción",
+      "Acción",
       "Drama",
-      "Thriller"
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/mSmAc9G25fhOHH45SLEeagR0qi7.jpg",
     "proveedor": "CineFlix",
@@ -5841,8 +5841,8 @@
     "anio": 2017,
     "generos": [
       "Drama",
-      "Science Fiction",
-      "War"
+      "Ciencia ficción",
+      "Bélica"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/3vYhLLxrTtZLysXtIWktmd57Snv.jpg",
     "proveedor": "CineFlix",
@@ -5857,9 +5857,9 @@
     "tipo": "Película",
     "anio": 2018,
     "generos": [
-      "Adventure",
-      "Action",
-      "Science Fiction"
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/pU1ULUq8D3iRxl1fdX2lZIzdHuI.jpg",
     "proveedor": "CineFlix",
@@ -5874,8 +5874,8 @@
     "tipo": "Película",
     "anio": 2014,
     "generos": [
-      "Action",
-      "Science Fiction"
+      "Acción",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/nBM9MMa2WCwvMG4IJ3eiGUdbPe6.jpg",
     "proveedor": "CineFlix",
@@ -5890,9 +5890,9 @@
     "tipo": "Película",
     "anio": 1989,
     "generos": [
-      "Adventure",
-      "Comedy",
-      "Science Fiction"
+      "Aventura",
+      "Comedia",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/hQq8xZe5uLjFzSBt4LanNP7SQjl.jpg",
     "proveedor": "CineFlix",
@@ -5907,8 +5907,8 @@
     "tipo": "Película",
     "anio": 1990,
     "generos": [
-      "Comedy",
-      "Science Fiction",
+      "Comedia",
+      "Ciencia ficción",
       "Western"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/crzoVQnMzIrRfHtQw0tLBirNfVg.jpg",
@@ -5924,9 +5924,9 @@
     "tipo": "Película",
     "anio": 1982,
     "generos": [
-      "Adventure",
-      "Science Fiction",
-      "Family"
+      "Aventura",
+      "Ciencia ficción",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/an0nD6uq6byfxXCfk6lQBzdL2J1.jpg",
     "proveedor": "CineFlix",
@@ -5941,9 +5941,9 @@
     "tipo": "Película",
     "anio": 2005,
     "generos": [
-      "Adventure",
+      "Aventura",
       "Drama",
-      "Action"
+      "Acción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/6a2HY6UmD7XiDD3NokgaBAXEsD2.jpg",
     "proveedor": "CineFlix",
@@ -5958,9 +5958,9 @@
     "tipo": "Película",
     "anio": 2007,
     "generos": [
-      "Adventure",
-      "Fantasy",
-      "Action"
+      "Aventura",
+      "Fantasía",
+      "Acción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/jGWpG4YhpQwVmjyHEGkxEkeRf0S.jpg",
     "proveedor": "CineFlix",
@@ -5975,9 +5975,9 @@
     "tipo": "Película",
     "anio": 2011,
     "generos": [
-      "Adventure",
-      "Action",
-      "Fantasy"
+      "Aventura",
+      "Acción",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/keGfSvCmYj7CvdRx36OdVrAEibE.jpg",
     "proveedor": "CineFlix",
@@ -5992,9 +5992,9 @@
     "tipo": "Película",
     "anio": 2017,
     "generos": [
-      "Adventure",
-      "Action",
-      "Fantasy"
+      "Aventura",
+      "Acción",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/6lAPOAFYFWIO3SQRemEY2wInQMC.jpg",
     "proveedor": "CineFlix",
@@ -6009,8 +6009,8 @@
     "tipo": "Película",
     "anio": 1981,
     "generos": [
-      "Adventure",
-      "Action"
+      "Aventura",
+      "Acción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/ceG9VzoRAVGwivFU403Wc3AHRys.jpg",
     "proveedor": "CineFlix",
@@ -6025,8 +6025,8 @@
     "tipo": "Película",
     "anio": 1989,
     "generos": [
-      "Adventure",
-      "Action"
+      "Aventura",
+      "Acción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/sizg1AU8f8JDZX4QIgE4pjUMBvx.jpg",
     "proveedor": "CineFlix",
@@ -6041,8 +6041,8 @@
     "tipo": "Película",
     "anio": 2008,
     "generos": [
-      "Adventure",
-      "Action"
+      "Aventura",
+      "Acción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/56As6XEM1flWvprX4LgkPl8ii4K.jpg",
     "proveedor": "CineFlix",
@@ -6057,8 +6057,8 @@
     "tipo": "Película",
     "anio": 2023,
     "generos": [
-      "Adventure",
-      "Action"
+      "Aventura",
+      "Acción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/Af4bXE63pVsb2FtbW8uYIyPBadD.jpg",
     "proveedor": "CineFlix",
@@ -6073,8 +6073,8 @@
     "tipo": "Película",
     "anio": 2001,
     "generos": [
-      "Adventure",
-      "Fantasy"
+      "Aventura",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
     "proveedor": "CineFlix",
@@ -6089,8 +6089,8 @@
     "tipo": "Película",
     "anio": 2004,
     "generos": [
-      "Adventure",
-      "Fantasy"
+      "Aventura",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
     "proveedor": "CineFlix",
@@ -6105,8 +6105,8 @@
     "tipo": "Película",
     "anio": 2005,
     "generos": [
-      "Adventure",
-      "Fantasy"
+      "Aventura",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg",
     "proveedor": "CineFlix",
@@ -6121,8 +6121,8 @@
     "tipo": "Película",
     "anio": 2007,
     "generos": [
-      "Adventure",
-      "Fantasy"
+      "Aventura",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/5aOyriWkPec0zUDxmHFP9qMmBaj.jpg",
     "proveedor": "CineFlix",
@@ -6137,8 +6137,8 @@
     "tipo": "Película",
     "anio": 2009,
     "generos": [
-      "Adventure",
-      "Fantasy"
+      "Aventura",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/z7uo9zmQdQwU5ZJHFpv2Upl30i1.jpg",
     "proveedor": "CineFlix",
@@ -6153,8 +6153,8 @@
     "tipo": "Película",
     "anio": 2011,
     "generos": [
-      "Adventure",
-      "Fantasy"
+      "Aventura",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/c54HpQmuwXjHq2C9wmoACjxoom3.jpg",
     "proveedor": "CineFlix",
@@ -6169,8 +6169,8 @@
     "tipo": "Película",
     "anio": 2016,
     "generos": [
-      "Fantasy",
-      "Adventure"
+      "Fantasía",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/h6NYfVUyM6CDURtZSnBpz647Ldd.jpg",
     "proveedor": "CineFlix",
@@ -6185,8 +6185,8 @@
     "tipo": "Película",
     "anio": 2018,
     "generos": [
-      "Fantasy",
-      "Adventure"
+      "Fantasía",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/fMMrl8fD9gRCFJvsx0SuFwkEOop.jpg",
     "proveedor": "CineFlix",
@@ -6201,9 +6201,9 @@
     "tipo": "Película",
     "anio": 2005,
     "generos": [
-      "Adventure",
-      "Family",
-      "Fantasy"
+      "Aventura",
+      "Familia",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/iREd0rNCjYdf5Ar0vfaW32yrkm.jpg",
     "proveedor": "CineFlix",
@@ -6218,10 +6218,10 @@
     "tipo": "Película",
     "anio": 2005,
     "generos": [
-      "Adventure",
-      "Comedy",
-      "Family",
-      "Fantasy"
+      "Aventura",
+      "Comedia",
+      "Familia",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/iKP6wg3c6COUe8gYutoGG7qcPnO.jpg",
     "proveedor": "CineFlix",
@@ -6236,9 +6236,9 @@
     "tipo": "Película",
     "anio": 1964,
     "generos": [
-      "Comedy",
-      "Family",
-      "Fantasy"
+      "Comedia",
+      "Familia",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/o4Wsby4ydIXhWmtmfvb451D5Np1.jpg",
     "proveedor": "CineFlix",
@@ -6253,9 +6253,9 @@
     "tipo": "Película",
     "anio": 2006,
     "generos": [
-      "Fantasy",
-      "Family",
-      "Comedy"
+      "Fantasía",
+      "Familia",
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/pDsAAYf6Zn0yiAGJ6lYGs6hoZ4E.jpg",
     "proveedor": "CineFlix",
@@ -6270,11 +6270,11 @@
     "tipo": "Película",
     "anio": 2009,
     "generos": [
-      "Adventure",
-      "Fantasy",
-      "Action",
-      "Comedy",
-      "Family"
+      "Aventura",
+      "Fantasía",
+      "Acción",
+      "Comedia",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/l9yAQn6TyrA3gv5xZZkiMMoZsiw.jpg",
     "proveedor": "CineFlix",
@@ -6289,9 +6289,9 @@
     "tipo": "Película",
     "anio": 1995,
     "generos": [
-      "Adventure",
-      "Fantasy",
-      "Family"
+      "Aventura",
+      "Fantasía",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/bdHG5Mo83VPobeZZdlSz0Y7HQHB.jpg",
     "proveedor": "CineFlix",
@@ -6306,9 +6306,9 @@
     "tipo": "Película",
     "anio": 2017,
     "generos": [
-      "Adventure",
-      "Comedy",
-      "Fantasy"
+      "Aventura",
+      "Comedia",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/pSgXKPU5h6U89ipF7HBYajvYt7j.jpg",
     "proveedor": "CineFlix",
@@ -6323,8 +6323,8 @@
     "tipo": "Película",
     "anio": 1990,
     "generos": [
-      "Comedy",
-      "Family"
+      "Comedia",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
     "proveedor": "CineFlix",
@@ -6339,9 +6339,9 @@
     "tipo": "Película",
     "anio": 1992,
     "generos": [
-      "Comedy",
-      "Family",
-      "Adventure"
+      "Comedia",
+      "Familia",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
     "proveedor": "CineFlix",
@@ -6357,7 +6357,7 @@
     "anio": 2011,
     "generos": [
       "Romance",
-      "Comedy"
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/nKhhDFCdzxeJ3GUunQ570LDpUkz.jpg",
     "proveedor": "CineFlix",
@@ -6372,7 +6372,7 @@
     "tipo": "Película",
     "anio": 2009,
     "generos": [
-      "Comedy"
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/A0uS9rHR56FeBtpjVki16M5xxSW.jpg",
     "proveedor": "CineFlix",
@@ -6387,7 +6387,7 @@
     "tipo": "Película",
     "anio": 2011,
     "generos": [
-      "Comedy"
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/cKZu0Fdkj7dmwbfMpgDqVVCkLJQ.jpg",
     "proveedor": "CineFlix",
@@ -6402,7 +6402,7 @@
     "tipo": "Película",
     "anio": 2013,
     "generos": [
-      "Comedy"
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/vtxuPWkdllLNLVyGjKYa267ntuH.jpg",
     "proveedor": "CineFlix",
@@ -6417,7 +6417,7 @@
     "tipo": "Película",
     "anio": 2010,
     "generos": [
-      "Comedy"
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/cQGM5k1NtU85n4TUlrOrwijSCcm.jpg",
     "proveedor": "CineFlix",
@@ -6432,7 +6432,7 @@
     "tipo": "Película",
     "anio": 2013,
     "generos": [
-      "Comedy"
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/hT6ijOtjtYrnyDhN7VA2QWyGFAm.jpg",
     "proveedor": "CineFlix",
@@ -6447,9 +6447,9 @@
     "tipo": "Película",
     "anio": 2006,
     "generos": [
-      "Comedy",
+      "Comedia",
       "Drama",
-      "Fantasy"
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/oL0k5JA53PyoHSZqKb3cNkhwBCE.jpg",
     "proveedor": "CineFlix",
@@ -6464,8 +6464,8 @@
     "tipo": "Película",
     "anio": 2012,
     "generos": [
-      "Comedy",
-      "Fantasy"
+      "Comedia",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/1QVZXQQHCEIj8lyUhdBYd2qOYtq.jpg",
     "proveedor": "CineFlix",
@@ -6480,8 +6480,8 @@
     "tipo": "Película",
     "anio": 2015,
     "generos": [
-      "Comedy",
-      "Fantasy"
+      "Comedia",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/38C91I7Xft0gyY7BITm8i4yvuRb.jpg",
     "proveedor": "CineFlix",
@@ -6496,9 +6496,9 @@
     "tipo": "Película",
     "anio": 1995,
     "generos": [
-      "Action",
-      "Crime",
-      "Thriller",
+      "Acción",
+      "Crimen",
+      "Suspenso",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/qfx2EENW1sOpKNVKLzr7VOhlxkt.jpg",
@@ -6514,9 +6514,9 @@
     "tipo": "Película",
     "anio": 1994,
     "generos": [
-      "Comedy",
-      "Crime",
-      "Mystery"
+      "Comedia",
+      "Crimen",
+      "Misterio"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/pqiRuETmuSybfnVZ7qyeoXhQyN1.jpg",
     "proveedor": "CineFlix",
@@ -6531,9 +6531,9 @@
     "tipo": "Película",
     "anio": 1984,
     "generos": [
-      "Comedy",
-      "Crime",
-      "Action"
+      "Comedia",
+      "Crimen",
+      "Acción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/eBJEvKkhQ0tUt1dBAcTEYW6kCle.jpg",
     "proveedor": "CineFlix",
@@ -6548,8 +6548,8 @@
     "tipo": "Película",
     "anio": 2001,
     "generos": [
-      "Action",
-      "Crime",
+      "Acción",
+      "Crimen",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/bUeiwBQdupBLQthMCHKV7zv56uv.jpg",
@@ -6566,7 +6566,7 @@
     "anio": 1990,
     "generos": [
       "Drama",
-      "Crime"
+      "Crimen"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
     "proveedor": "CineFlix",
@@ -6581,7 +6581,7 @@
     "tipo": "Película",
     "anio": 1995,
     "generos": [
-      "Crime",
+      "Crimen",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/gziIkUSnYuj9ChCi8qOu2ZunpSC.jpg",
@@ -6598,8 +6598,8 @@
     "anio": 2006,
     "generos": [
       "Drama",
-      "Thriller",
-      "Crime"
+      "Suspenso",
+      "Crimen"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/aqfeqtqnuCk2zCG7QxVkvm7kf1O.jpg",
     "proveedor": "CineFlix",
@@ -6614,8 +6614,8 @@
     "tipo": "Película",
     "anio": 1983,
     "generos": [
-      "Action",
-      "Crime",
+      "Acción",
+      "Crimen",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/iQ5ztdjvteGeboxtmRdXEChJOHh.jpg",
@@ -6631,9 +6631,9 @@
     "tipo": "Película",
     "anio": 2019,
     "generos": [
-      "Crime",
+      "Crimen",
       "Drama",
-      "History"
+      "Historia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/mbm8k3GFhXS0ROd9AD1gqYbIFbM.jpg",
     "proveedor": "CineFlix",
@@ -6648,8 +6648,8 @@
     "tipo": "Película",
     "anio": 2023,
     "generos": [
-      "Crime",
-      "Thriller"
+      "Crimen",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/e7Jvsry47JJQruuezjU2X1Z6J77.jpg",
     "proveedor": "CineFlix",
@@ -6665,8 +6665,8 @@
     "anio": 2013,
     "generos": [
       "Drama",
-      "Thriller",
-      "Crime"
+      "Suspenso",
+      "Crimen"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/uhviyknTT5cEQXbn6vWIqfM4vGm.jpg",
     "proveedor": "CineFlix",
@@ -6681,9 +6681,9 @@
     "tipo": "Película",
     "anio": 2007,
     "generos": [
-      "Crime",
-      "Mystery",
-      "Thriller"
+      "Crimen",
+      "Misterio",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/6YmeO4pB7XTh8P8F960O1uA14JO.jpg",
     "proveedor": "CineFlix",
@@ -6698,9 +6698,9 @@
     "tipo": "Película",
     "anio": 1995,
     "generos": [
-      "Crime",
-      "Mystery",
-      "Thriller"
+      "Crimen",
+      "Misterio",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg",
     "proveedor": "CineFlix",
@@ -6715,8 +6715,8 @@
     "tipo": "Película",
     "anio": 2014,
     "generos": [
-      "Mystery",
-      "Thriller",
+      "Misterio",
+      "Suspenso",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/ts996lKsxvjkO2yiYG0ht4qAicO.jpg",
@@ -6732,9 +6732,9 @@
     "tipo": "Película",
     "anio": 2010,
     "generos": [
-      "Thriller",
-      "Mystery",
-      "Crime"
+      "Suspenso",
+      "Misterio",
+      "Crimen"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg",
     "proveedor": "CineFlix",
@@ -6750,8 +6750,8 @@
     "anio": 1982,
     "generos": [
       "Drama",
-      "Comedy",
-      "Crime"
+      "Comedia",
+      "Crimen"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/m24EbHxT9NGYEkOlu29YcLOgjgK.jpg",
     "proveedor": "CineFlix",
@@ -6767,8 +6767,8 @@
     "anio": 2007,
     "generos": [
       "Drama",
-      "Science Fiction",
-      "Thriller"
+      "Ciencia ficción",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/fhbiz5BsGUVEZmzPP72SoPlbMz0.jpg",
     "proveedor": "CineFlix",
@@ -6783,9 +6783,9 @@
     "tipo": "Película",
     "anio": 2013,
     "generos": [
-      "Action",
-      "Horror",
-      "Science Fiction"
+      "Acción",
+      "Terror",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/aCnVdvExw6UWSeQfr0tUH3jr4qG.jpg",
     "proveedor": "CineFlix",
@@ -6800,8 +6800,8 @@
     "tipo": "Película",
     "anio": 2004,
     "generos": [
-      "Action",
-      "Science Fiction"
+      "Acción",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/efwv6F2lGaghjPpBRSINHtoEiZB.jpg",
     "proveedor": "CineFlix",
@@ -6816,9 +6816,9 @@
     "tipo": "Película",
     "anio": 2002,
     "generos": [
-      "Science Fiction",
-      "Action",
-      "Thriller"
+      "Ciencia ficción",
+      "Acción",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/qtgFcnwh9dAFLocsDk2ySDVS8UF.jpg",
     "proveedor": "CineFlix",
@@ -6833,7 +6833,7 @@
     "tipo": "Película",
     "anio": 2009,
     "generos": [
-      "Science Fiction"
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/tuGlQkqLxnodDSk6mp5c2wvxUEd.jpg",
     "proveedor": "CineFlix",
@@ -6848,10 +6848,10 @@
     "tipo": "Película",
     "anio": 2013,
     "generos": [
-      "Science Fiction",
-      "Action",
+      "Ciencia ficción",
+      "Acción",
       "Drama",
-      "Thriller"
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/aRjuJuPXHtVs6YegfeeQWXGRs1E.jpg",
     "proveedor": "CineFlix",
@@ -6866,9 +6866,9 @@
     "tipo": "Película",
     "anio": 2015,
     "generos": [
-      "Crime",
-      "Action",
-      "Science Fiction"
+      "Crimen",
+      "Acción",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/uuDUpzlMFomdSfNWlpEPS9nVZWV.jpg",
     "proveedor": "CineFlix",
@@ -6884,7 +6884,7 @@
     "anio": 2015,
     "generos": [
       "Drama",
-      "Science Fiction"
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/dmJW8IAKHKxFNiUnoDR7JfsK7Rp.jpg",
     "proveedor": "CineFlix",
@@ -6900,7 +6900,7 @@
     "anio": 2013,
     "generos": [
       "Romance",
-      "Science Fiction",
+      "Ciencia ficción",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/eCOtqtfvn7mxGl6nfmq4b1exJRc.jpg",
@@ -6916,9 +6916,9 @@
     "tipo": "Película",
     "anio": 2011,
     "generos": [
-      "Action",
-      "Thriller",
-      "Science Fiction"
+      "Acción",
+      "Suspenso",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/3Mwj2sIONQckOZP3YwsUXF7U5I4.jpg",
     "proveedor": "CineFlix",
@@ -6933,9 +6933,9 @@
     "tipo": "Película",
     "anio": 2012,
     "generos": [
-      "Action",
-      "Thriller",
-      "Science Fiction"
+      "Acción",
+      "Suspenso",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/sNjL6SqErDBE8OUZlrDLkexfsCj.jpg",
     "proveedor": "CineFlix",
@@ -6950,8 +6950,8 @@
     "tipo": "Película",
     "anio": 2012,
     "generos": [
-      "Action",
-      "Science Fiction"
+      "Acción",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/wLx65gtGVnUFCxceHWGszcruCZj.jpg",
     "proveedor": "CineFlix",
@@ -6966,9 +6966,9 @@
     "tipo": "Película",
     "anio": 1987,
     "generos": [
-      "Action",
-      "Thriller",
-      "Science Fiction"
+      "Acción",
+      "Suspenso",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/hHtOgGb3NihlyRATHlKPaFApbrd.jpg",
     "proveedor": "CineFlix",
@@ -6983,9 +6983,9 @@
     "tipo": "Película",
     "anio": 2014,
     "generos": [
-      "Action",
-      "Science Fiction",
-      "Thriller"
+      "Acción",
+      "Ciencia ficción",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/gM5ql3BKYmHG3WtZ0buKXN7xY8O.jpg",
     "proveedor": "CineFlix",
@@ -7000,9 +7000,9 @@
     "tipo": "Película",
     "anio": 2010,
     "generos": [
-      "Adventure",
-      "Action",
-      "Science Fiction"
+      "Aventura",
+      "Acción",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/xcO8Uun0mfmE3N9CaiCy0tvjpiu.jpg",
     "proveedor": "CineFlix",
@@ -7017,10 +7017,10 @@
     "tipo": "Película",
     "anio": 2013,
     "generos": [
-      "Action",
-      "Science Fiction",
-      "Adventure",
-      "Mystery"
+      "Acción",
+      "Ciencia ficción",
+      "Aventura",
+      "Misterio"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/eO3r38fwnhb58M1YgcjQBd3VNcp.jpg",
     "proveedor": "CineFlix",
@@ -7035,9 +7035,9 @@
     "tipo": "Película",
     "anio": 2004,
     "generos": [
-      "Science Fiction",
-      "Thriller",
-      "Adventure"
+      "Ciencia ficción",
+      "Suspenso",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/Wr4HeYQRvwVCxzOV5TmGE7UkXq.jpg",
     "proveedor": "CineFlix",
@@ -7052,9 +7052,9 @@
     "tipo": "Película",
     "anio": 2009,
     "generos": [
-      "Action",
-      "Adventure",
-      "Science Fiction"
+      "Acción",
+      "Aventura",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/c2PkTPT5D9zB8SIm5wNlDAANEqM.jpg",
     "proveedor": "CineFlix",
@@ -7069,9 +7069,9 @@
     "tipo": "Película",
     "anio": 2017,
     "generos": [
-      "Action",
-      "Science Fiction",
-      "Thriller"
+      "Acción",
+      "Ciencia ficción",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/nrsx0jEaBgXq4PWo7SooSnYJTv.jpg",
     "proveedor": "CineFlix",
@@ -7086,7 +7086,7 @@
     "tipo": "Película",
     "anio": 2015,
     "generos": [
-      "Thriller",
+      "Suspenso",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/89jXZYnP7RB6xTHhZCMUxk14HaZ.jpg",
@@ -7102,8 +7102,8 @@
     "tipo": "Película",
     "anio": 1996,
     "generos": [
-      "Action",
-      "Adventure",
+      "Acción",
+      "Aventura",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/d4ie3f6QTvNw40V770Uzo87SDZn.jpg",
@@ -7119,9 +7119,9 @@
     "tipo": "Película",
     "anio": 2022,
     "generos": [
-      "Horror",
-      "Science Fiction",
-      "Thriller"
+      "Terror",
+      "Ciencia ficción",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/AcKVlWaNVVVFQwro3nLXqPljcYA.jpg",
     "proveedor": "CineFlix",
@@ -7136,9 +7136,9 @@
     "tipo": "Película",
     "anio": 2021,
     "generos": [
-      "Science Fiction",
-      "Thriller",
-      "Horror"
+      "Ciencia ficción",
+      "Suspenso",
+      "Terror"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/4q2hz2m8hubgvijz8Ez0T2Os2Yv.jpg",
     "proveedor": "CineFlix",
@@ -7153,9 +7153,9 @@
     "tipo": "Película",
     "anio": 2020,
     "generos": [
-      "Thriller",
-      "Science Fiction",
-      "Horror"
+      "Suspenso",
+      "Ciencia ficción",
+      "Terror"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/5EufsDwXdY2CVttYOk2WtYhgKpa.jpg",
     "proveedor": "CineFlix",
@@ -7170,9 +7170,9 @@
     "tipo": "Película",
     "anio": 2016,
     "generos": [
-      "Horror",
-      "Fantasy",
-      "Mystery"
+      "Terror",
+      "Fantasía",
+      "Misterio"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/zap5hpFCWSvdWSuPGAQyjUv2wAC.jpg",
     "proveedor": "CineFlix",
@@ -7187,8 +7187,8 @@
     "tipo": "Película",
     "anio": 2019,
     "generos": [
-      "Horror",
-      "Thriller",
+      "Terror",
+      "Suspenso",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/zfE0R94v1E8cuKAerbskfD3VfUt.jpg",
@@ -7204,7 +7204,7 @@
     "tipo": "Película",
     "anio": 2016,
     "generos": [
-      "Horror"
+      "Terror"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/zEqyD0SBt6HL7W9JQoWwtd5Do1T.jpg",
     "proveedor": "CineFlix",
@@ -7219,8 +7219,8 @@
     "tipo": "Película",
     "anio": 2013,
     "generos": [
-      "Horror",
-      "Thriller"
+      "Terror",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/w5JjiB3O1CLDXbTJe1QpU5RHmlU.jpg",
     "proveedor": "CineFlix",
@@ -7235,8 +7235,8 @@
     "tipo": "Película",
     "anio": 2009,
     "generos": [
-      "Horror",
-      "Mystery"
+      "Terror",
+      "Misterio"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/tmclkEpjeo4Zu564gf3KrwIOuKw.jpg",
     "proveedor": "CineFlix",
@@ -7251,9 +7251,9 @@
     "tipo": "Película",
     "anio": 1975,
     "generos": [
-      "Horror",
-      "Mystery",
-      "Thriller"
+      "Terror",
+      "Misterio",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/wq7RxV5gMvgO0EKeWpNhegnpJBh.jpg",
     "proveedor": "CineFlix",
@@ -7269,8 +7269,8 @@
     "anio": 2005,
     "generos": [
       "Drama",
-      "Horror",
-      "Thriller"
+      "Terror",
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/bHbz7z2pecTawhkqLpuC2m0qywe.jpg",
     "proveedor": "CineFlix",
@@ -7285,9 +7285,9 @@
     "tipo": "Película",
     "anio": 1996,
     "generos": [
-      "Crime",
-      "Horror",
-      "Mystery"
+      "Crimen",
+      "Terror",
+      "Misterio"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/lr9ZIrmuwVmZhpZuTCW8D9g0ZJe.jpg",
     "proveedor": "CineFlix",
@@ -7302,8 +7302,8 @@
     "tipo": "Película",
     "anio": 1997,
     "generos": [
-      "Horror",
-      "Mystery"
+      "Terror",
+      "Misterio"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/dORlVasiaDkJXTqt9bdH7nFNs6C.jpg",
     "proveedor": "CineFlix",
@@ -7318,9 +7318,9 @@
     "tipo": "Película",
     "anio": 2023,
     "generos": [
-      "Horror",
-      "Thriller",
-      "Crime"
+      "Terror",
+      "Suspenso",
+      "Crimen"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/wDWwtvkRRlgTiUr6TyLSMX8FCuZ.jpg",
     "proveedor": "CineFlix",
@@ -7335,7 +7335,7 @@
     "tipo": "Película",
     "anio": 2000,
     "generos": [
-      "Horror"
+      "Terror"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/1mXhlQMnlfvJ2frxTjZSQNnA9Vp.jpg",
     "proveedor": "CineFlix",
@@ -7350,10 +7350,10 @@
     "tipo": "Película",
     "anio": 1995,
     "generos": [
-      "Family",
-      "Comedy",
-      "Animation",
-      "Adventure"
+      "Familia",
+      "Comedia",
+      "Animación",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
     "proveedor": "CineFlix",
@@ -7368,9 +7368,9 @@
     "tipo": "Película",
     "anio": 1999,
     "generos": [
-      "Animation",
-      "Comedy",
-      "Family"
+      "Animación",
+      "Comedia",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg",
     "proveedor": "CineFlix",
@@ -7385,9 +7385,9 @@
     "tipo": "Película",
     "anio": 2010,
     "generos": [
-      "Animation",
-      "Family",
-      "Comedy"
+      "Animación",
+      "Familia",
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg",
     "proveedor": "CineFlix",
@@ -7402,10 +7402,10 @@
     "tipo": "Película",
     "anio": 2019,
     "generos": [
-      "Family",
-      "Comedy",
-      "Animation",
-      "Adventure"
+      "Familia",
+      "Comedia",
+      "Animación",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg",
     "proveedor": "CineFlix",
@@ -7420,9 +7420,9 @@
     "tipo": "Película",
     "anio": 2003,
     "generos": [
-      "Animation",
-      "Family",
-      "Adventure"
+      "Animación",
+      "Familia",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
     "proveedor": "CineFlix",
@@ -7437,10 +7437,10 @@
     "tipo": "Película",
     "anio": 2016,
     "generos": [
-      "Adventure",
-      "Animation",
-      "Family",
-      "Comedy"
+      "Aventura",
+      "Animación",
+      "Familia",
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/3UVe8NL1E2ZdUZ9EDlKGJY5UzE.jpg",
     "proveedor": "CineFlix",
@@ -7455,10 +7455,10 @@
     "tipo": "Película",
     "anio": 2018,
     "generos": [
-      "Action",
-      "Adventure",
-      "Animation",
-      "Family"
+      "Acción",
+      "Aventura",
+      "Animación",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/9lFKBtaVIhP7E2Pk0IY1CwTKTMZ.jpg",
     "proveedor": "CineFlix",
@@ -7473,10 +7473,10 @@
     "tipo": "Película",
     "anio": 2001,
     "generos": [
-      "Animation",
-      "Comedy",
-      "Family",
-      "Fantasy"
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
     "proveedor": "CineFlix",
@@ -7491,10 +7491,10 @@
     "tipo": "Película",
     "anio": 2013,
     "generos": [
-      "Animation",
-      "Family",
-      "Comedy",
-      "Fantasy"
+      "Animación",
+      "Familia",
+      "Comedia",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/y7thwJ7z5Bplv6vwl6RI0yteaDD.jpg",
     "proveedor": "CineFlix",
@@ -7509,10 +7509,10 @@
     "tipo": "Película",
     "anio": 2006,
     "generos": [
-      "Animation",
-      "Adventure",
-      "Comedy",
-      "Family"
+      "Animación",
+      "Aventura",
+      "Comedia",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/2Touk3m5gzsqr1VsvxypdyHY5ci.jpg",
     "proveedor": "CineFlix",
@@ -7527,10 +7527,10 @@
     "tipo": "Película",
     "anio": 2011,
     "generos": [
-      "Animation",
-      "Family",
-      "Adventure",
-      "Comedy"
+      "Animación",
+      "Familia",
+      "Aventura",
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/okIz1HyxeVOMzYwwHUjH2pHi74I.jpg",
     "proveedor": "CineFlix",
@@ -7545,11 +7545,11 @@
     "tipo": "Película",
     "anio": 2017,
     "generos": [
-      "Animation",
+      "Animación",
       "Drama",
-      "Family",
-      "Adventure",
-      "Comedy"
+      "Familia",
+      "Aventura",
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/fyy1nDC8wm553FCiBDojkJmKLCs.jpg",
     "proveedor": "CineFlix",
@@ -7564,10 +7564,10 @@
     "tipo": "Película",
     "anio": 2007,
     "generos": [
-      "Animation",
-      "Comedy",
-      "Family",
-      "Fantasy"
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg",
     "proveedor": "CineFlix",
@@ -7582,10 +7582,10 @@
     "tipo": "Película",
     "anio": 2009,
     "generos": [
-      "Animation",
-      "Comedy",
-      "Family",
-      "Adventure"
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
     "proveedor": "CineFlix",
@@ -7600,10 +7600,10 @@
     "tipo": "Película",
     "anio": 2017,
     "generos": [
-      "Family",
-      "Animation",
-      "Music",
-      "Adventure"
+      "Familia",
+      "Animación",
+      "Música",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
     "proveedor": "CineFlix",
@@ -7618,11 +7618,11 @@
     "tipo": "Película",
     "anio": 2015,
     "generos": [
-      "Animation",
-      "Family",
-      "Adventure",
+      "Animación",
+      "Familia",
+      "Aventura",
       "Drama",
-      "Comedy"
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
     "proveedor": "CineFlix",
@@ -7637,10 +7637,10 @@
     "tipo": "Película",
     "anio": 2024,
     "generos": [
-      "Animation",
-      "Adventure",
-      "Comedy",
-      "Family"
+      "Animación",
+      "Aventura",
+      "Comedia",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
     "proveedor": "CineFlix",
@@ -7655,10 +7655,10 @@
     "tipo": "Película",
     "anio": 2013,
     "generos": [
-      "Animation",
-      "Family",
-      "Adventure",
-      "Fantasy"
+      "Animación",
+      "Familia",
+      "Aventura",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
     "proveedor": "CineFlix",
@@ -7673,11 +7673,11 @@
     "tipo": "Película",
     "anio": 2019,
     "generos": [
-      "Family",
-      "Animation",
-      "Adventure",
-      "Comedy",
-      "Fantasy"
+      "Familia",
+      "Animación",
+      "Aventura",
+      "Comedia",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/mINJaa34MtknCYl5AjtNJzWj8cD.jpg",
     "proveedor": "CineFlix",
@@ -7692,10 +7692,10 @@
     "tipo": "Película",
     "anio": 2016,
     "generos": [
-      "Adventure",
-      "Comedy",
-      "Family",
-      "Animation"
+      "Aventura",
+      "Comedia",
+      "Familia",
+      "Animación"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/m5MDZOIFEFlxGiLuAzWzFSsWcye.jpg",
     "proveedor": "CineFlix",
@@ -7710,10 +7710,10 @@
     "tipo": "Película",
     "anio": 2021,
     "generos": [
-      "Animation",
-      "Comedy",
-      "Family",
-      "Fantasy"
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg",
     "proveedor": "CineFlix",
@@ -7728,10 +7728,10 @@
     "tipo": "Película",
     "anio": 2016,
     "generos": [
-      "Animation",
-      "Adventure",
-      "Family",
-      "Comedy"
+      "Animación",
+      "Aventura",
+      "Familia",
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
     "proveedor": "CineFlix",
@@ -7746,8 +7746,8 @@
     "tipo": "Película",
     "anio": 1994,
     "generos": [
-      "Animation",
-      "Family",
+      "Animación",
+      "Familia",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
@@ -7763,10 +7763,10 @@
     "tipo": "Película",
     "anio": 2019,
     "generos": [
-      "Adventure",
+      "Aventura",
       "Drama",
-      "Family",
-      "Animation"
+      "Familia",
+      "Animación"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/dzBtMocZuJbjLOXvrl4zGYigDzh.jpg",
     "proveedor": "CineFlix",
@@ -7781,10 +7781,10 @@
     "tipo": "Película",
     "anio": 2019,
     "generos": [
-      "Adventure",
-      "Fantasy",
+      "Aventura",
+      "Fantasía",
       "Romance",
-      "Family"
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/ykUEbfpkf8d0w49pHh0AD2KrT52.jpg",
     "proveedor": "CineFlix",
@@ -7800,9 +7800,9 @@
     "anio": 1991,
     "generos": [
       "Romance",
-      "Family",
-      "Animation",
-      "Fantasy"
+      "Familia",
+      "Animación",
+      "Fantasía"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg",
     "proveedor": "CineFlix",
@@ -7817,8 +7817,8 @@
     "tipo": "Película",
     "anio": 2017,
     "generos": [
-      "Family",
-      "Fantasy",
+      "Familia",
+      "Fantasía",
       "Romance"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/hKegSKIDep2ewJWPUQD7u0KqFIp.jpg",
@@ -7834,9 +7834,9 @@
     "tipo": "Película",
     "anio": 2023,
     "generos": [
-      "Adventure",
-      "Family",
-      "Fantasy",
+      "Aventura",
+      "Familia",
+      "Fantasía",
       "Romance"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/ym1dxyOk4jFcSl4Q2zmRrA5BEEN.jpg",
@@ -7852,11 +7852,11 @@
     "tipo": "Película",
     "anio": 2001,
     "generos": [
-      "Animation",
-      "Comedy",
-      "Fantasy",
-      "Adventure",
-      "Family"
+      "Animación",
+      "Comedia",
+      "Fantasía",
+      "Aventura",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
     "proveedor": "CineFlix",
@@ -7871,10 +7871,10 @@
     "tipo": "Película",
     "anio": 2004,
     "generos": [
-      "Animation",
-      "Comedy",
-      "Family",
-      "Fantasy",
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Fantasía",
       "Romance"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg",
@@ -7890,10 +7890,10 @@
     "tipo": "Película",
     "anio": 2008,
     "generos": [
-      "Action",
-      "Animation",
-      "Comedy",
-      "Family"
+      "Acción",
+      "Animación",
+      "Comedia",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
     "proveedor": "CineFlix",
@@ -7908,10 +7908,10 @@
     "tipo": "Película",
     "anio": 2011,
     "generos": [
-      "Animation",
-      "Family",
-      "Comedy",
-      "Action"
+      "Animación",
+      "Familia",
+      "Comedia",
+      "Acción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
     "proveedor": "CineFlix",
@@ -7926,11 +7926,11 @@
     "tipo": "Película",
     "anio": 2016,
     "generos": [
-      "Animation",
-      "Action",
-      "Adventure",
-      "Comedy",
-      "Family"
+      "Animación",
+      "Acción",
+      "Aventura",
+      "Comedia",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/oajNi4Su39WAByHI6EONu8G8HYn.jpg",
     "proveedor": "CineFlix",
@@ -7945,11 +7945,11 @@
     "tipo": "Película",
     "anio": 2024,
     "generos": [
-      "Animation",
-      "Comedy",
-      "Adventure",
-      "Action",
-      "Family"
+      "Animación",
+      "Comedia",
+      "Aventura",
+      "Acción",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
     "proveedor": "CineFlix",
@@ -7964,10 +7964,10 @@
     "tipo": "Película",
     "anio": 2005,
     "generos": [
-      "Adventure",
-      "Animation",
-      "Comedy",
-      "Family"
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/zMpJY5CJKUufG9OTw0In4eAFqPX.jpg",
     "proveedor": "CineFlix",
@@ -7982,10 +7982,10 @@
     "tipo": "Película",
     "anio": 2008,
     "generos": [
-      "Adventure",
-      "Animation",
-      "Comedy",
-      "Family"
+      "Aventura",
+      "Animación",
+      "Comedia",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/agRbLOHgN46TQO4YdKR462iR7To.jpg",
     "proveedor": "CineFlix",
@@ -8000,10 +8000,10 @@
     "tipo": "Película",
     "anio": 2014,
     "generos": [
-      "Family",
-      "Animation",
-      "Adventure",
-      "Comedy"
+      "Familia",
+      "Animación",
+      "Aventura",
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/dXbpNrPDZDMEbujFoOxmMNQVMHa.jpg",
     "proveedor": "CineFlix",
@@ -8018,10 +8018,10 @@
     "tipo": "Película",
     "anio": 2010,
     "generos": [
-      "Fantasy",
-      "Adventure",
-      "Animation",
-      "Family"
+      "Fantasía",
+      "Aventura",
+      "Animación",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/5MfK01Jpx6at2Q0bIxtwE6Cigmh.jpg",
     "proveedor": "CineFlix",
@@ -8036,11 +8036,11 @@
     "tipo": "Película",
     "anio": 2014,
     "generos": [
-      "Fantasy",
-      "Action",
-      "Adventure",
-      "Animation",
-      "Family"
+      "Fantasía",
+      "Acción",
+      "Aventura",
+      "Animación",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/d13Uj86LdbDLrfDoHR5aDOFYyJC.jpg",
     "proveedor": "CineFlix",
@@ -8055,11 +8055,11 @@
     "tipo": "Película",
     "anio": 2010,
     "generos": [
-      "Animation",
-      "Comedy",
-      "Crime",
-      "Science Fiction",
-      "Family"
+      "Animación",
+      "Comedia",
+      "Crimen",
+      "Ciencia ficción",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/b1BT309QWjtFUlJPLmXmrcHOWEL.jpg",
     "proveedor": "CineFlix",
@@ -8074,10 +8074,10 @@
     "tipo": "Película",
     "anio": 2013,
     "generos": [
-      "Animation",
-      "Comedy",
-      "Family",
-      "Science Fiction"
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Ciencia ficción"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/5Fh4NdoEnCjCK9wLjdJ9DJNFl2b.jpg",
     "proveedor": "CineFlix",
@@ -8092,11 +8092,11 @@
     "tipo": "Película",
     "anio": 2017,
     "generos": [
-      "Action",
-      "Animation",
-      "Comedy",
-      "Family",
-      "Adventure"
+      "Acción",
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/e72KCMHNkbZ6USRJmABeqwmaJ5n.jpg",
     "proveedor": "CineFlix",
@@ -8111,10 +8111,10 @@
     "tipo": "Película",
     "anio": 2015,
     "generos": [
-      "Family",
-      "Animation",
-      "Adventure",
-      "Comedy"
+      "Familia",
+      "Animación",
+      "Aventura",
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/dr02BdCNAUPVU07aOodwPYv6HCf.jpg",
     "proveedor": "CineFlix",
@@ -8129,11 +8129,11 @@
     "tipo": "Película",
     "anio": 2022,
     "generos": [
-      "Animation",
-      "Comedy",
-      "Crime",
-      "Science Fiction",
-      "Family"
+      "Animación",
+      "Comedia",
+      "Crimen",
+      "Ciencia ficción",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/4dBDk1LPdvdhcZdjQBmdXwiVKUA.jpg",
     "proveedor": "CineFlix",
@@ -8148,10 +8148,10 @@
     "tipo": "Película",
     "anio": 2016,
     "generos": [
-      "Animation",
-      "Comedy",
-      "Family",
-      "Music"
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Música"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/rwopfpHqPCYBSgBuZwkaXXqHp14.jpg",
     "proveedor": "CineFlix",
@@ -8166,10 +8166,10 @@
     "tipo": "Película",
     "anio": 2016,
     "generos": [
-      "Animation",
-      "Comedy",
-      "Family",
-      "Adventure"
+      "Animación",
+      "Comedia",
+      "Familia",
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/g3Hms6AE174doeGR1gz5zX5sVsv.jpg",
     "proveedor": "CineFlix",
@@ -8184,11 +8184,11 @@
     "tipo": "Película",
     "anio": 2022,
     "generos": [
-      "Animation",
-      "Adventure",
-      "Fantasy",
-      "Comedy",
-      "Family"
+      "Animación",
+      "Aventura",
+      "Fantasía",
+      "Comedia",
+      "Familia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/kuf6dutpsT0vSVehic3EZIqkOBt.jpg",
     "proveedor": "CineFlix",
@@ -8204,7 +8204,7 @@
     "anio": 1999,
     "generos": [
       "Drama",
-      "Thriller"
+      "Suspenso"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
     "proveedor": "CineFlix",
@@ -8219,9 +8219,9 @@
     "tipo": "Película",
     "anio": 1999,
     "generos": [
-      "Fantasy",
+      "Fantasía",
       "Drama",
-      "Crime"
+      "Crimen"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
     "proveedor": "CineFlix",
@@ -8236,7 +8236,7 @@
     "tipo": "Película",
     "anio": 1998,
     "generos": [
-      "Comedy",
+      "Comedia",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg",
@@ -8269,7 +8269,7 @@
     "anio": 2002,
     "generos": [
       "Drama",
-      "War"
+      "Bélica"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg",
     "proveedor": "CineFlix",
@@ -8284,7 +8284,7 @@
     "tipo": "Película",
     "anio": 2014,
     "generos": [
-      "Comedy",
+      "Comedia",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
@@ -8301,7 +8301,7 @@
     "anio": 2011,
     "generos": [
       "Drama",
-      "Comedy"
+      "Comedia"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/1QU7HKgsQbGpzsJbJK4pAVQV9F5.jpg",
     "proveedor": "CineFlix",
@@ -8363,7 +8363,7 @@
     "tipo": "Película",
     "anio": 2012,
     "generos": [
-      "Adventure",
+      "Aventura",
       "Drama"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/iLgRu4hhSr6V1uManX6ukDriiSc.jpg",
@@ -8381,7 +8381,7 @@
     "generos": [
       "Western",
       "Drama",
-      "Adventure"
+      "Aventura"
     ],
     "poster": "https://image.tmdb.org/t/p/w500/ji3ecJphATlVgWNY0B0RVXZizdf.jpg",
     "proveedor": "CineFlix",
