@@ -7342,5 +7342,545 @@
     "url": "https://cineflix.click/embed/movie/9532?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/9532?lang=es&audio=es-419",
     "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "toy-story-1995-862",
+    "titulo": "Toy Story",
+    "tituloOriginal": "Toy Story",
+    "tipo": "Película",
+    "anio": 1995,
+    "generos": [
+      "Family",
+      "Comedy",
+      "Animation",
+      "Adventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/862?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/862?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "toy-story-2-1999-863",
+    "titulo": "Toy Story 2",
+    "tituloOriginal": "Toy Story 2",
+    "tipo": "Película",
+    "anio": 1999,
+    "generos": [
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/863?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/863?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "toy-story-3-2010-10193",
+    "titulo": "Toy Story 3",
+    "tituloOriginal": "Toy Story 3",
+    "tipo": "Película",
+    "anio": 2010,
+    "generos": [
+      "Animation",
+      "Family",
+      "Comedy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/10193?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/10193?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "toy-story-4-2019-301528",
+    "titulo": "Toy Story 4",
+    "tituloOriginal": "Toy Story 4",
+    "tipo": "Película",
+    "anio": 2019,
+    "generos": [
+      "Family",
+      "Comedy",
+      "Animation",
+      "Adventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/301528?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/301528?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "finding-nemo-2003-12",
+    "titulo": "Finding Nemo",
+    "tituloOriginal": "Finding Nemo",
+    "tipo": "Película",
+    "anio": 2003,
+    "generos": [
+      "Animation",
+      "Family",
+      "Adventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/12?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/12?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "finding-dory-2016-127380",
+    "titulo": "Finding Dory",
+    "tituloOriginal": "Finding Dory",
+    "tipo": "Película",
+    "anio": 2016,
+    "generos": [
+      "Adventure",
+      "Animation",
+      "Family",
+      "Comedy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/3UVe8NL1E2ZdUZ9EDlKGJY5UzE.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/127380?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/127380?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "incredibles-2-2018-260513",
+    "titulo": "Incredibles 2",
+    "tituloOriginal": "Incredibles 2",
+    "tipo": "Película",
+    "anio": 2018,
+    "generos": [
+      "Action",
+      "Adventure",
+      "Animation",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/9lFKBtaVIhP7E2Pk0IY1CwTKTMZ.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/260513?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/260513?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "monsters-inc-2001-585",
+    "titulo": "Monsters, Inc.",
+    "tituloOriginal": "Monsters, Inc.",
+    "tipo": "Película",
+    "anio": 2001,
+    "generos": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/585?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/585?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "monsters-university-2013-62211",
+    "titulo": "Monsters University",
+    "tituloOriginal": "Monsters University",
+    "tipo": "Película",
+    "anio": 2013,
+    "generos": [
+      "Animation",
+      "Family",
+      "Comedy",
+      "Fantasy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/y7thwJ7z5Bplv6vwl6RI0yteaDD.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/62211?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/62211?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "cars-2006-920",
+    "titulo": "Cars",
+    "tituloOriginal": "Cars",
+    "tipo": "Película",
+    "anio": 2006,
+    "generos": [
+      "Animation",
+      "Adventure",
+      "Comedy",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/2Touk3m5gzsqr1VsvxypdyHY5ci.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/920?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/920?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "cars-2-2011-49013",
+    "titulo": "Cars 2",
+    "tituloOriginal": "Cars 2",
+    "tipo": "Película",
+    "anio": 2011,
+    "generos": [
+      "Animation",
+      "Family",
+      "Adventure",
+      "Comedy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/okIz1HyxeVOMzYwwHUjH2pHi74I.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/49013?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/49013?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "cars-3-2017-260514",
+    "titulo": "Cars 3",
+    "tituloOriginal": "Cars 3",
+    "tipo": "Película",
+    "anio": 2017,
+    "generos": [
+      "Animation",
+      "Drama",
+      "Family",
+      "Adventure",
+      "Comedy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/fyy1nDC8wm553FCiBDojkJmKLCs.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/260514?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/260514?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "ratatouille-2007-2062",
+    "titulo": "Ratatouille",
+    "tituloOriginal": "Ratatouille",
+    "tipo": "Película",
+    "anio": 2007,
+    "generos": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/2062?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/2062?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "up-2009-14160",
+    "titulo": "Up",
+    "tituloOriginal": "Up",
+    "tipo": "Película",
+    "anio": 2009,
+    "generos": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Adventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/14160?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/14160?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "coco-2017-354912",
+    "titulo": "Coco",
+    "tituloOriginal": "Coco",
+    "tipo": "Película",
+    "anio": 2017,
+    "generos": [
+      "Family",
+      "Animation",
+      "Music",
+      "Adventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/354912?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/354912?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "inside-out-2015-150540",
+    "titulo": "Inside Out",
+    "tituloOriginal": "Inside Out",
+    "tipo": "Película",
+    "anio": 2015,
+    "generos": [
+      "Animation",
+      "Family",
+      "Adventure",
+      "Drama",
+      "Comedy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/150540?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/150540?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "inside-out-2-2024-1022789",
+    "titulo": "Inside Out 2",
+    "tituloOriginal": "Inside Out 2",
+    "tipo": "Película",
+    "anio": 2024,
+    "generos": [
+      "Animation",
+      "Adventure",
+      "Comedy",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1022789?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1022789?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "frozen-2013-109445",
+    "titulo": "Frozen",
+    "tituloOriginal": "Frozen",
+    "tipo": "Película",
+    "anio": 2013,
+    "generos": [
+      "Animation",
+      "Family",
+      "Adventure",
+      "Fantasy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/109445?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/109445?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "frozen-ii-2019-330457",
+    "titulo": "Frozen II",
+    "tituloOriginal": "Frozen II",
+    "tipo": "Película",
+    "anio": 2019,
+    "generos": [
+      "Family",
+      "Animation",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/mINJaa34MtknCYl5AjtNJzWj8cD.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/330457?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/330457?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "moana-2016-277834",
+    "titulo": "Moana",
+    "tituloOriginal": "Moana",
+    "tipo": "Película",
+    "anio": 2016,
+    "generos": [
+      "Adventure",
+      "Comedy",
+      "Family",
+      "Animation"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/m5MDZOIFEFlxGiLuAzWzFSsWcye.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/277834?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/277834?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "encanto-2021-568124",
+    "titulo": "Encanto",
+    "tituloOriginal": "Encanto",
+    "tipo": "Película",
+    "anio": 2021,
+    "generos": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/568124?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/568124?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "zootopia-2016-269149",
+    "titulo": "Zootopia",
+    "tituloOriginal": "Zootopia",
+    "tipo": "Película",
+    "anio": 2016,
+    "generos": [
+      "Animation",
+      "Adventure",
+      "Family",
+      "Comedy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/269149?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/269149?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-lion-king-1994-8587",
+    "titulo": "The Lion King",
+    "tituloOriginal": "The Lion King",
+    "tipo": "Película",
+    "anio": 1994,
+    "generos": [
+      "Animation",
+      "Family",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/8587?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/8587?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-lion-king-2019-420818",
+    "titulo": "The Lion King",
+    "tituloOriginal": "The Lion King",
+    "tipo": "Película",
+    "anio": 2019,
+    "generos": [
+      "Adventure",
+      "Drama",
+      "Family",
+      "Animation"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/dzBtMocZuJbjLOXvrl4zGYigDzh.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/420818?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/420818?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "aladdin-2019-420817",
+    "titulo": "Aladdin",
+    "tituloOriginal": "Aladdin",
+    "tipo": "Película",
+    "anio": 2019,
+    "generos": [
+      "Adventure",
+      "Fantasy",
+      "Romance",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/ykUEbfpkf8d0w49pHh0AD2KrT52.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/420817?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/420817?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "beauty-and-the-beast-1991-10020",
+    "titulo": "Beauty and the Beast",
+    "tituloOriginal": "Beauty and the Beast",
+    "tipo": "Película",
+    "anio": 1991,
+    "generos": [
+      "Romance",
+      "Family",
+      "Animation",
+      "Fantasy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/hUJ0UvQ5tgE2Z9WpfuduVSdiCiU.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/10020?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/10020?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "beauty-and-the-beast-2017-321612",
+    "titulo": "Beauty and the Beast",
+    "tituloOriginal": "Beauty and the Beast",
+    "tipo": "Película",
+    "anio": 2017,
+    "generos": [
+      "Family",
+      "Fantasy",
+      "Romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/hKegSKIDep2ewJWPUQD7u0KqFIp.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/321612?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/321612?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-little-mermaid-2023-447277",
+    "titulo": "The Little Mermaid",
+    "tituloOriginal": "The Little Mermaid",
+    "tipo": "Película",
+    "anio": 2023,
+    "generos": [
+      "Adventure",
+      "Family",
+      "Fantasy",
+      "Romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/ym1dxyOk4jFcSl4Q2zmRrA5BEEN.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/447277?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/447277?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "shrek-2001-808",
+    "titulo": "Shrek",
+    "tituloOriginal": "Shrek",
+    "tipo": "Película",
+    "anio": 2001,
+    "generos": [
+      "Animation",
+      "Comedy",
+      "Fantasy",
+      "Adventure",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/808?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/808?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "shrek-2-2004-809",
+    "titulo": "Shrek 2",
+    "tituloOriginal": "Shrek 2",
+    "tipo": "Película",
+    "anio": 2004,
+    "generos": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Fantasy",
+      "Romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/809?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/809?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
   }
 ]
