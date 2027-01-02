@@ -1,3 +1,13 @@
 #EXTM3U
 #EXTINF:-1 group-title="Death Metal",RADIO BOB! Death Metal · Alemania
 https://streams.radiobob.de/deathmetal/mp3-192/streams.radiobob.de/
+#EXTINF:-1 group-title="Death Metal",Radio Caprice · Death Metal · Rusia
+http://79.120.77.11:9083/
+#EXTINF:-1 group-title="Death / Extreme Metal",ChroniX Radio · Aggression · Estados Unidos
+http://usa19.fastcast4u.com:5720/
+#EXTINF:-1 group-title="Extreme Metal",Radio Metal On · Extreme
+https://stream.rcast.net/289569
+#EXTINF:-1 group-title="Progressive Death Metal",Radio Caprice · Progressive Death · Rusia
+http://79.111.119.111:9001/
+#EXTINF:-1 group-title="Deathcore / Melodic Deathcore",Radio Caprice · Deathcore · Rusia
+http://79.120.39.202:9119/
