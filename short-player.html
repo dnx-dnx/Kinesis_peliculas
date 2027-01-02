@@ -1,50 +1,6 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100d0c"><title>Reproductor · Shorts KYNESIS</title><link rel="stylesheet" href="style.css?v=20261220-analytics-position2">
-<style>
-body:has(.short-watch){background:#100d0c!important;color:#fff0d1!important}
-.short-watch{width:min(1050px,94%);margin:25px auto 65px}
-.short-watch-back{display:inline-block;color:#ffd24d;text-decoration:none;font-weight:750;margin-bottom:20px}
-.short-watch-panel{overflow:hidden;border:1px solid #70452f;border-radius:15px;background:#140e0c;box-shadow:0 12px 32px #0008}
-.short-watch-head{padding:18px 20px;background:linear-gradient(120deg,#321b13,#1c110e)}
-.short-watch-head .eyebrow{margin:0 0 5px;color:#ffd24d;font-size:11px;letter-spacing:1.5px}
-.short-watch-head h1{margin:0;color:#fff0d1;font-size:clamp(20px,4vw,30px)}
-.short-watch-head p:last-child{margin:8px 0 0;color:#d6bda0}
-.short-watch-screen{position:relative;width:100%;aspect-ratio:16/9;background:#000;overflow:hidden}
-.short-watch-screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.short-watch-screen:fullscreen,.short-watch-screen:-webkit-full-screen{width:100vw;height:100vh;aspect-ratio:auto}
-.short-watch-screen:fullscreen iframe,.short-watch-screen:-webkit-full-screen iframe{width:100%;height:100%}
-.short-watch-screen:fullscreen .short-watch-watermark,.short-watch-screen:-webkit-full-screen .short-watch-watermark{bottom:max(14px,env(safe-area-inset-bottom));left:max(14px,env(safe-area-inset-left))}
-.short-watch-watermark{position:absolute;left:12px;bottom:12px;z-index:3;padding:5px 8px;border-radius:5px;background:#0009;color:#ffffffbd;font:700 10px Arial;letter-spacing:1px;pointer-events:none}
-.short-watch-tap{position:absolute;z-index:5;right:10px;top:10px;min-height:38px;padding:8px 12px;border:1px solid #ffffff75;border-radius:999px;background:#100d0cce;color:#fff;font-weight:700;cursor:pointer;touch-action:manipulation}
-.short-watch-nav{display:flex;justify-content:space-between;gap:12px;padding:15px;flex-wrap:wrap}
-.short-watch-nav button,.short-watch-nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:1px solid #8b5a37;border-radius:8px;background:#392319;color:#fff0d1;text-decoration:none;font-weight:750;cursor:pointer}
-.short-watch-nav button:disabled{opacity:.35;cursor:not-allowed}
-.short-watch-note{margin:0;padding:0 16px 14px;color:#cbb69b;font-size:12px;line-height:1.5}
-.short-watch-source{display:block;padding:0 16px 17px;color:#ffd24d;text-decoration:none;font-weight:750}
-@media(max-width:620px){.short-watch{width:96%;margin-top:16px}.short-watch-head{padding:14px}.short-watch-nav{padding:12px}.short-watch-nav button,.short-watch-nav a{flex:1;padding:9px 10px;font-size:13px}}
-</style></head><body>
-<header class="topbar"><a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><nav class="main-nav"><a href="./">Inicio</a><a class="active" href="./shorts-kynesis.html">Shorts</a><a href="./novelas.html">Novelas</a></nav></header>
-<main class="short-watch"><a class="short-watch-back" href="./shorts-kynesis.html">← Volver al catálogo de Shorts</a>
-<section class="short-watch-panel"><header class="short-watch-head"><p class="eyebrow">KYNESIS PLAYER · SHORT DRAMA</p><h1 id="watchTitle">Cargando drama…</h1><p id="watchMeta"></p></header>
-<div id="watchScreen" class="short-watch-screen"><iframe id="watchFrame" src="about:blank" title="Reproductor KYNESIS Shorts" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen webkitallowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><button id="watchToggle" class="short-watch-tap" type="button">Mostrar controles</button><span class="short-watch-watermark">KYNESIS PLAYER</span></div>
-<nav class="short-watch-nav"><button id="watchPrev" type="button">← Anterior</button><a href="./shorts-kynesis.html">Catálogo</a><button id="watchNext" type="button">Siguiente →</button><button id="watchFullscreen" type="button" aria-label="Pantalla completa">⛶</button></nav>
-<p class="short-watch-note">Los anuncios y el botón «Saltar anuncio» pertenecen a Dailymotion y permanecen intactos. Puedes usar sus controles originales dentro del video.</p><a id="watchSource" class="short-watch-source" href="#" target="_blank" rel="noopener noreferrer">Abrir en Dailymotion ↗</a></section></main>
-<footer><a class="brand footer-brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a><p>Tu entretenimiento. Tu universo.</p></footer>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#100d0c"><title>Abriendo Dailymotion · Shorts KYNESIS</title><link rel="stylesheet" href="style.css?v=20261220-analytics-position2">
+<style>body{background:#100d0c!important;color:#fff0d1!important}.redirect-box{width:min(560px,92%);margin:15vh auto;padding:28px;border:1px solid #70452f;border-radius:16px;background:#1b1210;text-align:center}.redirect-box h1{color:#ffd24d}.redirect-box a{color:#ffd24d;font-weight:700}</style></head><body><main class="redirect-box"><h1>Abriendo Dailymotion</h1><p id="status">Estamos preparando el vídeo en el reproductor oficial.</p><a id="openLink" href="./shorts-kynesis.html">Volver al catálogo</a></main>
 <script>
-(()=>{const $=id=>document.getElementById(id),screen=$("watchScreen"),frame=$("watchFrame");let items=[],index=-1,timer=null;
-const params=new URLSearchParams(location.search),id=params.get("id");
-const time=s=>{s=Number(s)||0;return Math.floor(s/3600)?Math.floor(s/3600)+" h "+Math.floor(s%3600/60)+" min":Math.floor(s/60)+" min"};
-function controls(){clearTimeout(timer);$("watchToggle").textContent="Controles visibles";timer=setTimeout(()=>$("watchToggle").textContent="Mostrar controles",1800)}
-function openAt(i){if(i<0||i>=items.length)return;const x=items[i];location.href="./short-player.html?id="+encodeURIComponent(x.id)}
-function load(){const x=items[index];if(!x){$("watchTitle").textContent="Drama no encontrado";$("watchMeta").textContent="Regresa al catálogo y selecciona otro título.";frame.src="about:blank";$("watchPrev").disabled=true;$("watchNext").disabled=true;return}
-document.title=x.titulo+" · Shorts KYNESIS";$("watchTitle").textContent=x.titulo;$("watchMeta").textContent=x.categoria+" · "+x.idioma+" · "+time(x.duracion);$("watchSource").href=x.sourceUrl;frame.src=x.embedUrl+"?autoplay=1&queue-enable=false";$("watchPrev").disabled=index===0;$("watchNext").disabled=index===items.length-1;controls()}
-$("watchPrev").addEventListener("click",()=>openAt(index-1));$("watchNext").addEventListener("click",()=>openAt(index+1));
-$("watchToggle").addEventListener("click",e=>{e.stopPropagation();controls()});
-screen.addEventListener("click",e=>{if(e.target!==frame&&e.target!==$("watchToggle"))controls()});
-screen.addEventListener("touchstart",e=>{if(e.target!==frame)controls()},{passive:true});
-const fs=()=>document.fullscreenElement||document.webkitFullscreenElement;
-async function fullscreen(){try{if(fs()===screen){if(document.exitFullscreen)await document.exitFullscreen();else document.webkitExitFullscreen();return}if(screen.requestFullscreen)await screen.requestFullscreen();else if(screen.webkitRequestFullscreen)screen.webkitRequestFullscreen();try{await window.screen.orientation?.lock?.("landscape")}catch(_){}}catch(e){console.warn("KYNESIS Shorts fullscreen",e)}}
-$("watchFullscreen").addEventListener("click",fullscreen);
-fetch("./catalogos/shorts.json?v=1",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(data=>{items=Array.isArray(data)?data:[];index=items.findIndex(x=>x.id===id);load()}).catch(e=>{$("watchTitle").textContent="No se pudo cargar el drama";$("watchMeta").textContent="Comprueba tu conexión e inténtalo de nuevo.";console.warn(e)});
-})();
+(()=>{const id=new URLSearchParams(location.search).get("id");fetch("./catalogos/shorts.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(items=>{const item=items.find(x=>x.id===id);if(!item)throw Error();document.getElementById("openLink").href=item.sourceUrl;document.getElementById("status").textContent="El vídeo se abrirá en Dailymotion.";location.replace(item.sourceUrl)}).catch(()=>{document.getElementById("status").textContent="No encontramos este vídeo. Regresa al catálogo."})})();
 </script></body></html>
