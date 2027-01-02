@@ -6707,5 +6707,640 @@
     "url": "https://cineflix.click/embed/movie/807?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/807?lang=es&audio=es-419",
     "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "gone-girl-2014-210577",
+    "titulo": "Gone Girl",
+    "tituloOriginal": "Gone Girl",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Mystery",
+      "Thriller",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/ts996lKsxvjkO2yiYG0ht4qAicO.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/210577?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/210577?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "shutter-island-2010-11324",
+    "titulo": "Shutter Island",
+    "tituloOriginal": "Shutter Island",
+    "tipo": "Película",
+    "anio": 2010,
+    "generos": [
+      "Thriller",
+      "Mystery",
+      "Crime"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/11324?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/11324?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-king-of-comedy-1982-262",
+    "titulo": "The King of Comedy",
+    "tituloOriginal": "The King of Comedy",
+    "tipo": "Película",
+    "anio": 1982,
+    "generos": [
+      "Drama",
+      "Comedy",
+      "Crime"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/m24EbHxT9NGYEkOlu29YcLOgjgK.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/262?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/262?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "i-am-legend-2007-6479",
+    "titulo": "I Am Legend",
+    "tituloOriginal": "I Am Legend",
+    "tipo": "Película",
+    "anio": 2007,
+    "generos": [
+      "Drama",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/fhbiz5BsGUVEZmzPP72SoPlbMz0.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/6479?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/6479?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "world-war-z-2013-72190",
+    "titulo": "World War Z",
+    "tituloOriginal": "World War Z",
+    "tipo": "Película",
+    "anio": 2013,
+    "generos": [
+      "Action",
+      "Horror",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/aCnVdvExw6UWSeQfr0tUH3jr4qG.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/72190?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/72190?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "i-robot-2004-2048",
+    "titulo": "I, Robot",
+    "tituloOriginal": "I, Robot",
+    "tipo": "Película",
+    "anio": 2004,
+    "generos": [
+      "Action",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/efwv6F2lGaghjPpBRSINHtoEiZB.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/2048?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/2048?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "minority-report-2002-180",
+    "titulo": "Minority Report",
+    "tituloOriginal": "Minority Report",
+    "tipo": "Película",
+    "anio": 2002,
+    "generos": [
+      "Science Fiction",
+      "Action",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/qtgFcnwh9dAFLocsDk2ySDVS8UF.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/180?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/180?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "district-9-2009-17654",
+    "titulo": "District 9",
+    "tituloOriginal": "District 9",
+    "tipo": "Película",
+    "anio": 2009,
+    "generos": [
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/tuGlQkqLxnodDSk6mp5c2wvxUEd.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/17654?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/17654?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "elysium-2013-68724",
+    "titulo": "Elysium",
+    "tituloOriginal": "Elysium",
+    "tipo": "Película",
+    "anio": 2013,
+    "generos": [
+      "Science Fiction",
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/aRjuJuPXHtVs6YegfeeQWXGRs1E.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/68724?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/68724?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "chappie-2015-198184",
+    "titulo": "Chappie",
+    "tituloOriginal": "Chappie",
+    "tipo": "Película",
+    "anio": 2015,
+    "generos": [
+      "Crime",
+      "Action",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/uuDUpzlMFomdSfNWlpEPS9nVZWV.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/198184?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/198184?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "ex-machina-2015-264660",
+    "titulo": "Ex Machina",
+    "tituloOriginal": "Ex Machina",
+    "tipo": "Película",
+    "anio": 2015,
+    "generos": [
+      "Drama",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/dmJW8IAKHKxFNiUnoDR7JfsK7Rp.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/264660?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/264660?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "her-2013-152601",
+    "titulo": "Her",
+    "tituloOriginal": "Her",
+    "tipo": "Película",
+    "anio": 2013,
+    "generos": [
+      "Romance",
+      "Science Fiction",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/eCOtqtfvn7mxGl6nfmq4b1exJRc.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/152601?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/152601?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "in-time-2011-49530",
+    "titulo": "In Time",
+    "tituloOriginal": "In Time",
+    "tipo": "Película",
+    "anio": 2011,
+    "generos": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/3Mwj2sIONQckOZP3YwsUXF7U5I4.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/49530?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/49530?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "looper-2012-59967",
+    "titulo": "Looper",
+    "tituloOriginal": "Looper",
+    "tipo": "Película",
+    "anio": 2012,
+    "generos": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/sNjL6SqErDBE8OUZlrDLkexfsCj.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/59967?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/59967?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "dredd-2012-49049",
+    "titulo": "Dredd",
+    "tituloOriginal": "Dredd",
+    "tipo": "Película",
+    "anio": 2012,
+    "generos": [
+      "Action",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/wLx65gtGVnUFCxceHWGszcruCZj.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/49049?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/49049?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "robocop-1987-5548",
+    "titulo": "RoboCop",
+    "tituloOriginal": "RoboCop",
+    "tipo": "Película",
+    "anio": 1987,
+    "generos": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/hHtOgGb3NihlyRATHlKPaFApbrd.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/5548?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/5548?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "robocop-2014-97020",
+    "titulo": "RoboCop",
+    "tituloOriginal": "RoboCop",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Action",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/gM5ql3BKYmHG3WtZ0buKXN7xY8O.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/97020?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/97020?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "tron-legacy-2010-20526",
+    "titulo": "TRON: Legacy",
+    "tituloOriginal": "TRON: Legacy",
+    "tipo": "Película",
+    "anio": 2010,
+    "generos": [
+      "Adventure",
+      "Action",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/xcO8Uun0mfmE3N9CaiCy0tvjpiu.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/20526?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/20526?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "oblivion-2013-75612",
+    "titulo": "Oblivion",
+    "tituloOriginal": "Oblivion",
+    "tipo": "Película",
+    "anio": 2013,
+    "generos": [
+      "Action",
+      "Science Fiction",
+      "Adventure",
+      "Mystery"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/eO3r38fwnhb58M1YgcjQBd3VNcp.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/75612?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/75612?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-day-after-tomorrow-2004-435",
+    "titulo": "The Day After Tomorrow",
+    "tituloOriginal": "The Day After Tomorrow",
+    "tipo": "Película",
+    "anio": 2004,
+    "generos": [
+      "Science Fiction",
+      "Thriller",
+      "Adventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/Wr4HeYQRvwVCxzOV5TmGE7UkXq.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/435?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/435?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "2012-2009-14161",
+    "titulo": "2012",
+    "tituloOriginal": "2012",
+    "tipo": "Película",
+    "anio": 2009,
+    "generos": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/c2PkTPT5D9zB8SIm5wNlDAANEqM.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/14161?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/14161?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "geostorm-2017-274855",
+    "titulo": "Geostorm",
+    "tituloOriginal": "Geostorm",
+    "tipo": "Película",
+    "anio": 2017,
+    "generos": [
+      "Action",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/nrsx0jEaBgXq4PWo7SooSnYJTv.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/274855?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/274855?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "a-second-chance-2015-254200",
+    "titulo": "A Second Chance",
+    "tituloOriginal": "A Second Chance",
+    "tipo": "Película",
+    "anio": 2015,
+    "generos": [
+      "Thriller",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/89jXZYnP7RB6xTHhZCMUxk14HaZ.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/254200?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/254200?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "twister-1996-664",
+    "titulo": "Twister",
+    "tituloOriginal": "Twister",
+    "tipo": "Película",
+    "anio": 1996,
+    "generos": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/d4ie3f6QTvNw40V770Uzo87SDZn.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/664?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/664?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "nope-2022-762504",
+    "titulo": "Nope",
+    "tituloOriginal": "Nope",
+    "tipo": "Película",
+    "anio": 2022,
+    "generos": [
+      "Horror",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/AcKVlWaNVVVFQwro3nLXqPljcYA.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/762504?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/762504?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "a-quiet-place-part-ii-2021-520763",
+    "titulo": "A Quiet Place Part II",
+    "tituloOriginal": "A Quiet Place Part II",
+    "tipo": "Película",
+    "anio": 2021,
+    "generos": [
+      "Science Fiction",
+      "Thriller",
+      "Horror"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/4q2hz2m8hubgvijz8Ez0T2Os2Yv.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/520763?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/520763?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-invisible-man-2020-570670",
+    "titulo": "The Invisible Man",
+    "tituloOriginal": "The Invisible Man",
+    "tipo": "Película",
+    "anio": 2020,
+    "generos": [
+      "Thriller",
+      "Science Fiction",
+      "Horror"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/5EufsDwXdY2CVttYOk2WtYhgKpa.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/570670?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/570670?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-witch-2016-310131",
+    "titulo": "The Witch",
+    "tituloOriginal": "The Witch",
+    "tipo": "Película",
+    "anio": 2016,
+    "generos": [
+      "Horror",
+      "Fantasy",
+      "Mystery"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/zap5hpFCWSvdWSuPGAQyjUv2wAC.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/310131?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/310131?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "it-chapter-two-2019-474350",
+    "titulo": "IT Chapter Two",
+    "tituloOriginal": "IT Chapter Two",
+    "tipo": "Película",
+    "anio": 2019,
+    "generos": [
+      "Horror",
+      "Thriller",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/zfE0R94v1E8cuKAerbskfD3VfUt.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/474350?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/474350?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-conjuring-2-2016-259693",
+    "titulo": "The Conjuring 2",
+    "tituloOriginal": "The Conjuring 2",
+    "tipo": "Película",
+    "anio": 2016,
+    "generos": [
+      "Horror"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/zEqyD0SBt6HL7W9JQoWwtd5Do1T.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/259693?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/259693?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "insidious-chapter-2-2013-91586",
+    "titulo": "Insidious: Chapter 2",
+    "tituloOriginal": "Insidious: Chapter 2",
+    "tipo": "Película",
+    "anio": 2013,
+    "generos": [
+      "Horror",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/w5JjiB3O1CLDXbTJe1QpU5RHmlU.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/91586?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/91586?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "paranormal-activity-2009-23827",
+    "titulo": "Paranormal Activity",
+    "tituloOriginal": "Paranormal Activity",
+    "tipo": "Película",
+    "anio": 2009,
+    "generos": [
+      "Horror",
+      "Mystery"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/tmclkEpjeo4Zu564gf3KrwIOuKw.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/23827?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/23827?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "deep-red-1975-20126",
+    "titulo": "Deep Red",
+    "tituloOriginal": "Deep Red",
+    "tipo": "Película",
+    "anio": 1975,
+    "generos": [
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/wq7RxV5gMvgO0EKeWpNhegnpJBh.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/20126?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/20126?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-ring-two-2005-10320",
+    "titulo": "The Ring Two",
+    "tituloOriginal": "The Ring Two",
+    "tipo": "Película",
+    "anio": 2005,
+    "generos": [
+      "Drama",
+      "Horror",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/bHbz7z2pecTawhkqLpuC2m0qywe.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/10320?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/10320?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "scream-1996-4232",
+    "titulo": "Scream",
+    "tituloOriginal": "Scream",
+    "tipo": "Película",
+    "anio": 1996,
+    "generos": [
+      "Crime",
+      "Horror",
+      "Mystery"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/lr9ZIrmuwVmZhpZuTCW8D9g0ZJe.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/4232?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/4232?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "scream-2-1997-4233",
+    "titulo": "Scream 2",
+    "tituloOriginal": "Scream 2",
+    "tipo": "Película",
+    "anio": 1997,
+    "generos": [
+      "Horror",
+      "Mystery"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/dORlVasiaDkJXTqt9bdH7nFNs6C.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/4233?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/4233?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "scream-vi-2023-934433",
+    "titulo": "Scream VI",
+    "tituloOriginal": "Scream VI",
+    "tipo": "Película",
+    "anio": 2023,
+    "generos": [
+      "Horror",
+      "Thriller",
+      "Crime"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/wDWwtvkRRlgTiUr6TyLSMX8FCuZ.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/934433?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/934433?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "final-destination-2000-9532",
+    "titulo": "Final Destination",
+    "tituloOriginal": "Final Destination",
+    "tipo": "Película",
+    "anio": 2000,
+    "generos": [
+      "Horror"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/1mXhlQMnlfvJ2frxTjZSQNnA9Vp.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/9532?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/9532?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
   }
 ]
