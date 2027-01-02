@@ -8452,5 +8452,22 @@
     "url": "https://cineflix.click/embed/movie/637?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/637?lang=es&audio=es-419",
     "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "500-days-of-summer-2009-19913",
+    "titulo": "(500) Days of Summer",
+    "tituloOriginal": "(500) Days of Summer",
+    "tipo": "Película",
+    "anio": 2009,
+    "generos": [
+      "Comedia",
+      "Drama",
+      "Romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/qXAuQ9hF30sQRsXf40OfRVl0MJZ.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/19913?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/19913?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
   }
 ]
