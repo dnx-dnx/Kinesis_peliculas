@@ -142,7 +142,14 @@ html[data-kynesis-home-theme="light"] .kynesis-home .filter-chip.selected{backgr
   box-shadow:0 0 0 3px #ffd45a45,0 0 22px #ffd45a70,0 5px 18px #0009;
  }
 }
-</style></head>
+</style>
+<style>
+/* Acceso a Novelas visible y separado debajo de Dragon Ball */
+.kynesis-home .hero-copy>.novelas-home-btn{display:flex;align-items:center;justify-content:space-between;gap:22px;width:min(100%,320px);box-sizing:border-box;margin:12px 0 0;padding:13px 18px;border:1px solid #e5b66c;border-radius:7px;background:linear-gradient(110deg,rgba(58,35,23,.98),rgba(24,16,12,.98));color:#f5d39a;font:800 14px Inter,Arial,sans-serif;letter-spacing:1.2px;text-decoration:none;box-shadow:0 6px 22px #0006,0 0 0 2px #e5b66c20;position:relative;z-index:4}
+.kynesis-home .hero-copy>.novelas-home-btn span{font-size:19px;line-height:1}
+.kynesis-home .hero-copy>.novelas-home-btn:hover,.kynesis-home .hero-copy>.novelas-home-btn:focus-visible{border-color:#ffd78d;background:linear-gradient(110deg,#694020,#302015);outline:2px solid #ffd78d;outline-offset:3px}
+</style>
+</head>
 <body class="kynesis-home">
   <header class="topbar">
     <a class="brand" href="./"><span class="brand-mark">K</span><span>KYNESIS</span></a>
@@ -237,7 +244,7 @@ html[data-kynesis-home-theme="light"] .kynesis-home .filter-chip.selected{backgr
         <p class="hero-text">Explora historias, descubre nuevos mundos y encuentra tu próxima película.</p>
         <a class="primary-btn" href="#catalogo">Explorar catálogo <span>→</span></a>
         <a class="dragon-ball-btn" href="https://dnx-dnx.github.io/dragon-ball-super-dnx./" target="_blank" rel="noopener">DRAGON BALL <span>→</span></a>
-        <a class="dragon-ball-btn" href="novelas.html">NOVELAS <span>→</span></a>
+        <a class="novelas-home-btn" href="./novelas.html">NOVELAS <span aria-hidden="true">→</span></a>
       </div>
       <div class="orbital" aria-hidden="true"><div class="orbital-core">K</div><i></i><b></b></div>
       <div class="hero-artifacts" aria-hidden="true">
@@ -396,7 +403,7 @@ html[data-kynesis-home-theme="light"] .kynesis-home .filter-chip.selected{backgr
         });
 
         // Entrada cinematográfica del encabezado principal.
-        const heroItems=$('.hero-copy .eyebrow, .hero-copy h1, .hero-copy .support-dropdown, .hero-copy .hero-text, .hero-copy .primary-btn, .hero-copy .dragon-ball-btn');
+        const heroItems=$('.hero-copy .eyebrow, .hero-copy h1, .hero-copy .support-dropdown, .hero-copy .hero-text, .hero-copy .primary-btn, .hero-copy .dragon-ball-btn, .hero-copy .novelas-home-btn');
         animate(heroItems,{
           opacity:[0,1],
           y:[24,0],
