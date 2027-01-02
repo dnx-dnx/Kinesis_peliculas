@@ -1,9 +1,9 @@
-const CACHE_NAME = "kynesis-shell-v31";
+const CACHE_NAME = "kynesis-shell-v32";
 const APP_SHELL = [
   "./", "./index.html", "./radio.html", "./en-vivo.html",
-  "./listas.html", "./listas2.html", "./tv2.html", "./metal-tv.html", "./metal.m3u", "./ver.html", "./serie.html",
+  "./listas.html", "./listas2.html", "./tv2.html", "./metal-tv.html", "./metal.m3u", "./ver.html", "./serie.html", "./novelas.html", "./novela.html",
   "./style.css", "./app.js", "./analytics.js?v=5",
-  "./catalogos/catalogo.json", "./catalogos/series.json",
+  "./catalogos/catalogo.json", "./catalogos/series.json", "./catalogos/novelas.json",
   "./icons/kynesis.svg"
 ];
 
@@ -45,6 +45,7 @@ self.addEventListener("fetch", event => {
     path.endsWith("/library-backup.js") ||
     path.endsWith("/catalogos/catalogo.json") ||
     path.endsWith("/catalogos/series.json") ||
+    path.endsWith("/catalogos/novelas.json") ||
     path.endsWith("/metal.m3u");
 
   if (request.mode === "navigate") {
