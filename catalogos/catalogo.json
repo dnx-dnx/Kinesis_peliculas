@@ -1,5 +1,750 @@
 [
   {
+    "id": "no-respires-2016-300671",
+    "titulo": "No respires",
+    "tituloOriginal": "Don't Breathe",
+    "tipo": "Película",
+    "anio": 2016,
+    "generos": [
+      "Terror",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/300671?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/300671?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "camino-hacia-el-terror-2003-9902",
+    "titulo": "Camino hacia el terror",
+    "tituloOriginal": "Wrong Turn",
+    "tipo": "Película",
+    "anio": 2003,
+    "generos": [
+      "Terror",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/9902?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/9902?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "camino-hacia-el-terror-2021-630586",
+    "titulo": "Camino hacia el terror",
+    "tituloOriginal": "Wrong Turn",
+    "tipo": "Película",
+    "anio": 2021,
+    "generos": [
+      "Terror",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/630586?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/630586?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "el-descenso-2005-9392",
+    "titulo": "El descenso",
+    "tituloOriginal": "The Descent",
+    "tipo": "Película",
+    "anio": 2005,
+    "generos": [
+      "Terror",
+      "Aventura"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/9392?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/9392?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "el-conjuro-2013-138843",
+    "titulo": "El conjuro",
+    "tituloOriginal": "The Conjuring",
+    "tipo": "Película",
+    "anio": 2013,
+    "generos": [
+      "Terror",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/138843?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/138843?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "la-noche-del-demonio-2010-49018",
+    "titulo": "La noche del demonio",
+    "tituloOriginal": "Insidious",
+    "tipo": "Película",
+    "anio": 2010,
+    "generos": [
+      "Terror",
+      "Misterio"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/49018?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/49018?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "el-legado-del-diablo-2018-493922",
+    "titulo": "El legado del diablo",
+    "tituloOriginal": "Hereditary",
+    "tipo": "Película",
+    "anio": 2018,
+    "generos": [
+      "Terror",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/493922?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/493922?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "midsommar-el-terror-no-espera-la-noche-2019-530385",
+    "titulo": "Midsommar: El terror no espera la noche",
+    "tituloOriginal": "Midsommar",
+    "tipo": "Película",
+    "anio": 2019,
+    "generos": [
+      "Terror",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/530385?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/530385?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "sonrie-2022-882598",
+    "titulo": "Sonríe",
+    "tituloOriginal": "Smile",
+    "tipo": "Película",
+    "anio": 2022,
+    "generos": [
+      "Terror",
+      "Misterio"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/882598?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/882598?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "hablame-2023-1008042",
+    "titulo": "Háblame",
+    "tituloOriginal": "Talk to Me",
+    "tipo": "Película",
+    "anio": 2023,
+    "generos": [
+      "Terror",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1008042?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1008042?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "barbaro-2022-913290",
+    "titulo": "Bárbaro",
+    "tituloOriginal": "Barbarian",
+    "tipo": "Película",
+    "anio": 2022,
+    "generos": [
+      "Terror",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/913290?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/913290?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "it-eso-2017-346364",
+    "titulo": "It (Eso)",
+    "tituloOriginal": "It",
+    "tipo": "Película",
+    "anio": 2017,
+    "generos": [
+      "Terror",
+      "Fantasía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/346364?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/346364?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "un-lugar-en-silencio-2018-447332",
+    "titulo": "Un lugar en silencio",
+    "tituloOriginal": "A Quiet Place",
+    "tipo": "Película",
+    "anio": 2018,
+    "generos": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/447332?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/447332?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "huye-2017-419430",
+    "titulo": "¡Huye!",
+    "tituloOriginal": "Get Out",
+    "tipo": "Película",
+    "anio": 2017,
+    "generos": [
+      "Terror",
+      "Misterio"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/419430?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/419430?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "el-telefono-negro-2022-756999",
+    "titulo": "El teléfono negro",
+    "tituloOriginal": "The Black Phone",
+    "tipo": "Película",
+    "anio": 2022,
+    "generos": [
+      "Terror",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/756999?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/756999?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "el-babadook-2014-242224",
+    "titulo": "El babadook",
+    "tituloOriginal": "The Babadook",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Terror",
+      "Drama"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/242224?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/242224?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "rec-2007-8329",
+    "titulo": "REC",
+    "tituloOriginal": "[REC]",
+    "tipo": "Película",
+    "anio": 2007,
+    "generos": [
+      "Terror",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/8329?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/8329?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "la-niebla-2007-5876",
+    "titulo": "La niebla",
+    "tituloOriginal": "The Mist",
+    "tipo": "Película",
+    "anio": 2007,
+    "generos": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/5876?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/5876?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "el-juego-del-miedo-2004-176",
+    "titulo": "El juego del miedo",
+    "tituloOriginal": "Saw",
+    "tipo": "Película",
+    "anio": 2004,
+    "generos": [
+      "Terror",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/176?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/176?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "la-llamada-2002-565",
+    "titulo": "La llamada",
+    "tituloOriginal": "The Ring",
+    "tipo": "Película",
+    "anio": 2002,
+    "generos": [
+      "Terror",
+      "Misterio"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/565?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/565?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "la-masacre-de-texas-1974-30497",
+    "titulo": "La masacre de Texas",
+    "tituloOriginal": "The Texas Chain Saw Massacre",
+    "tipo": "Película",
+    "anio": 1974,
+    "generos": [
+      "Terror"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/30497?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/30497?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "las-colinas-tienen-ojos-2006-9792",
+    "titulo": "Las colinas tienen ojos",
+    "tituloOriginal": "The Hills Have Eyes",
+    "tipo": "Película",
+    "anio": 2006,
+    "generos": [
+      "Terror",
+      "Suspenso"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/9792?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/9792?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "la-purga-la-noche-de-las-bestias-2013-97370",
+    "titulo": "La purga: La noche de las bestias",
+    "tituloOriginal": "The Purge",
+    "tipo": "Película",
+    "anio": 2013,
+    "generos": [
+      "Terror",
+      "Ciencia ficción"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/97370?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/97370?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "siniestro-2012-102",
+    "titulo": "Siniestro",
+    "tituloOriginal": "Sinister",
+    "tipo": "Película",
+    "anio": 2012,
+    "generos": [
+      "Terror",
+      "Misterio"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/102?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/102?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "annabelle-2014-250546",
+    "titulo": "Annabelle",
+    "tituloOriginal": "Annabelle",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Terror",
+      "Misterio"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/250546?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/250546?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "la-monja-2018-439079",
+    "titulo": "La monja",
+    "tituloOriginal": "The Nun",
+    "tipo": "Película",
+    "anio": 2018,
+    "generos": [
+      "Terror",
+      "Misterio"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/439079?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/439079?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "el-orfanato-2007-6537",
+    "titulo": "El orfanato",
+    "tituloOriginal": "The Orphanage",
+    "tipo": "Película",
+    "anio": 2007,
+    "generos": [
+      "Terror",
+      "Misterio"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/6537?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/6537?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "los-otros-2001-1933",
+    "titulo": "Los otros",
+    "tituloOriginal": "The Others",
+    "tipo": "Película",
+    "anio": 2001,
+    "generos": [
+      "Terror",
+      "Misterio"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1933?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1933?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "free-solo-2018-520594",
+    "titulo": "Free Solo",
+    "tituloOriginal": "Free Solo",
+    "tipo": "Película",
+    "anio": 2018,
+    "generos": [
+      "Documental",
+      "Aventura",
+      "Deportes"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/520594?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/520594?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "mi-maestro-el-pulpo-2020-775996",
+    "titulo": "Mi maestro el pulpo",
+    "tituloOriginal": "My Octopus Teacher",
+    "tipo": "Película",
+    "anio": 2020,
+    "generos": [
+      "Documental",
+      "Naturaleza"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/775996?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/775996?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "el-dilema-de-las-redes-sociales-2020-656663",
+    "titulo": "El dilema de las redes sociales",
+    "tituloOriginal": "The Social Dilemma",
+    "tipo": "Película",
+    "anio": 2020,
+    "generos": [
+      "Documental"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/656663?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/656663?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "icaro-2017-430231",
+    "titulo": "Ícaro",
+    "tituloOriginal": "Icarus",
+    "tipo": "Película",
+    "anio": 2017,
+    "generos": [
+      "Documental",
+      "Deportes"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/430231?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/430231?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "blackfish-2013-139",
+    "titulo": "Blackfish",
+    "tituloOriginal": "Blackfish",
+    "tipo": "Película",
+    "anio": 2013,
+    "generos": [
+      "Documental"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/139?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/139?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "bowling-for-columbine-2002-1430",
+    "titulo": "Bowling for Columbine",
+    "tituloOriginal": "Bowling for Columbine",
+    "tipo": "Película",
+    "anio": 2002,
+    "generos": [
+      "Documental"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1430?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1430?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "trabajo-interno-2010-44639",
+    "titulo": "Trabajo interno",
+    "tituloOriginal": "Inside Job",
+    "tipo": "Película",
+    "anio": 2010,
+    "generos": [
+      "Documental"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/44639?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/44639?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "the-cove-la-bahia-2009-23128",
+    "titulo": "The Cove: La bahía",
+    "tituloOriginal": "The Cove",
+    "tipo": "Película",
+    "anio": 2009,
+    "generos": [
+      "Documental",
+      "Naturaleza"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/23128?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/23128?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "buscando-a-sugar-man-2012-84355",
+    "titulo": "Buscando a Sugar Man",
+    "tituloOriginal": "Searching for Sugar Man",
+    "tipo": "Película",
+    "anio": 2012,
+    "generos": [
+      "Documental",
+      "Música"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/84355?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/84355?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "man-on-wire-el-hombre-sobre-el-alambre-2008-14048",
+    "titulo": "Man on Wire: El hombre sobre el alambre",
+    "tituloOriginal": "Man on Wire",
+    "tipo": "Película",
+    "anio": 2008,
+    "generos": [
+      "Documental",
+      "Biografía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/14048?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/14048?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "senna-2010-58496",
+    "titulo": "Senna",
+    "tituloOriginal": "Senna",
+    "tipo": "Película",
+    "anio": 2010,
+    "generos": [
+      "Documental",
+      "Deportes",
+      "Biografía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/58496?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/58496?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "amy-2015-321741",
+    "titulo": "Amy",
+    "tituloOriginal": "Amy",
+    "tipo": "Película",
+    "anio": 2015,
+    "generos": [
+      "Documental",
+      "Música",
+      "Biografía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/321741?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/321741?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "jiro-suena-con-sushi-2011-11831",
+    "titulo": "Jiro sueña con sushi",
+    "tituloOriginal": "Jiro Dreams of Sushi",
+    "tipo": "Película",
+    "anio": 2011,
+    "generos": [
+      "Documental"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/11831?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/11831?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "citizenfour-2014-293310",
+    "titulo": "Citizenfour",
+    "tituloOriginal": "Citizenfour",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Documental"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/293310?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/293310?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "navalny-2022-964980",
+    "titulo": "Navalny",
+    "tituloOriginal": "Navalny",
+    "tipo": "Película",
+    "anio": 2022,
+    "generos": [
+      "Documental",
+      "Historia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/964980?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/964980?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "la-marcha-de-los-pinguinos-2005-1",
+    "titulo": "La marcha de los pingüinos",
+    "tituloOriginal": "March of the Penguins",
+    "tipo": "Película",
+    "anio": 2005,
+    "generos": [
+      "Documental",
+      "Naturaleza"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "quieres-ser-mi-vecino-2018-489925",
+    "titulo": "¿Quieres ser mi vecino?",
+    "tituloOriginal": "Won't You Be My Neighbor?",
+    "tipo": "Película",
+    "anio": 2018,
+    "generos": [
+      "Documental",
+      "Biografía"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/489925?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/489925?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "fahrenheit-9-11-2004-1777",
+    "titulo": "Fahrenheit 9/11",
+    "tituloOriginal": "Fahrenheit 9/11",
+    "tipo": "Película",
+    "anio": 2004,
+    "generos": [
+      "Documental",
+      "Historia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1777?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1777?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "sicko-2007-14290",
+    "titulo": "Sicko",
+    "tituloOriginal": "Sicko",
+    "tipo": "Película",
+    "anio": 2007,
+    "generos": [
+      "Documental"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/14290?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/14290?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "grizzly-man-2005-501",
+    "titulo": "Grizzly Man",
+    "tituloOriginal": "Grizzly Man",
+    "tipo": "Película",
+    "anio": 2005,
+    "generos": [
+      "Documental",
+      "Naturaleza"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/501?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/501?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "exit-through-the-gift-shop-2010-45649",
+    "titulo": "Exit Through the Gift Shop",
+    "tituloOriginal": "Exit Through the Gift Shop",
+    "tipo": "Película",
+    "anio": 2010,
+    "generos": [
+      "Documental",
+      "Arte"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/45649?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/45649?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
+    "id": "el-acto-de-matar-2012-121778",
+    "titulo": "El acto de matar",
+    "tituloOriginal": "The Act of Killing",
+    "tipo": "Película",
+    "anio": 2012,
+    "generos": [
+      "Documental",
+      "Historia"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/121778?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/121778?lang=es&audio=es-419",
+    "nota": "Registro añadido al catálogo. Disponibilidad de la fuente, póster y reproducción individual pendientes de verificación."
+  },
+  {
     "id": "las-nuevas-desventuras-de-cliff-booth-2026-1457866",
     "titulo": "Las nuevas desventuras de Cliff Booth",
     "tituloOriginal": "The Further Mis-Adventures of Cliff Booth",
