@@ -5071,5 +5071,340 @@
     "embedUrl": "https://cineflix.click/embed/movie/16859?lang=es&audio=es-419",
     "poster": "https://image.tmdb.org/t/p/w500/Aufa4YdZIv4AXpR9rznwVA5SEfd.jpg",
     "nota": "Ficha y póster verificados en CineFlix. Embed configurado en español latino; reproducción no verificada."
+  },
+  {
+    "id": "the-godfather-1972-238",
+    "titulo": "The Godfather",
+    "tituloOriginal": "The Godfather",
+    "tipo": "Película",
+    "anio": 1972,
+    "generos": [
+      "Drama",
+      "Crime"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/238?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/238?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-godfather-part-ii-1974-240",
+    "titulo": "The Godfather Part II",
+    "tituloOriginal": "The Godfather Part II",
+    "tipo": "Película",
+    "anio": 1974,
+    "generos": [
+      "Drama",
+      "Crime"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/240?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/240?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-shawshank-redemption-1994-278",
+    "titulo": "The Shawshank Redemption",
+    "tituloOriginal": "The Shawshank Redemption",
+    "tipo": "Película",
+    "anio": 1994,
+    "generos": [
+      "Drama",
+      "Crime"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/278?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/278?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "pulp-fiction-1994-680",
+    "titulo": "Pulp Fiction",
+    "tituloOriginal": "Pulp Fiction",
+    "tipo": "Película",
+    "anio": 1994,
+    "generos": [
+      "Thriller",
+      "Crime",
+      "Comedy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/vQWk5YBFWF4bZaofAbv0tShwBvQ.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/680?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/680?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-matrix-reloaded-2003-604",
+    "titulo": "The Matrix Reloaded",
+    "tituloOriginal": "The Matrix Reloaded",
+    "tipo": "Película",
+    "anio": 2003,
+    "generos": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/8xEVAe84zlL9rkfYT6dZXero4KK.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/604?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/604?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-matrix-revolutions-2003-605",
+    "titulo": "The Matrix Revolutions",
+    "tituloOriginal": "The Matrix Revolutions",
+    "tipo": "Película",
+    "anio": 2003,
+    "generos": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/qEWiBXJGXK28jGBAm8oFKKTB0WD.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/605?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/605?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "joker-folie-a-deux-2024-889737",
+    "titulo": "Joker: Folie à Deux",
+    "tituloOriginal": "Joker: Folie à Deux",
+    "tipo": "Película",
+    "anio": 2024,
+    "generos": [
+      "Drama",
+      "Crime",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/aciP8Km0waTLXEYf5ybFK5CSUxl.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/889737?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/889737?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "django-unchained-2012-68718",
+    "titulo": "Django Unchained",
+    "tituloOriginal": "Django Unchained",
+    "tipo": "Película",
+    "anio": 2012,
+    "generos": [
+      "Drama",
+      "Western"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/68718?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/68718?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "inglourious-basterds-2009-16869",
+    "titulo": "Inglourious Basterds",
+    "tituloOriginal": "Inglourious Basterds",
+    "tipo": "Película",
+    "anio": 2009,
+    "generos": [
+      "Drama",
+      "Thriller",
+      "War"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/16869?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/16869?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "kill-bill-vol-1-2003-24",
+    "titulo": "Kill Bill: Vol. 1",
+    "tituloOriginal": "Kill Bill: Vol. 1",
+    "tipo": "Película",
+    "anio": 2003,
+    "generos": [
+      "Action",
+      "Crime"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/24?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/24?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "kill-bill-vol-2-2004-393",
+    "titulo": "Kill Bill: Vol. 2",
+    "tituloOriginal": "Kill Bill: Vol. 2",
+    "tipo": "Película",
+    "anio": 2004,
+    "generos": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/2yhg0mZQMhDyvUQ4rG1IZ4oIA8L.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/393?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/393?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-wolf-of-wall-street-2013-106646",
+    "titulo": "The Wolf of Wall Street",
+    "tituloOriginal": "The Wolf of Wall Street",
+    "tipo": "Película",
+    "anio": 2013,
+    "generos": [
+      "Crime",
+      "Drama",
+      "Comedy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/106646?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/106646?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "schindler-s-list-1993-424",
+    "titulo": "Schindler's List",
+    "tituloOriginal": "Schindler's List",
+    "tipo": "Película",
+    "anio": 1993,
+    "generos": [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/424?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/424?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "saving-private-ryan-1998-857",
+    "titulo": "Saving Private Ryan",
+    "tituloOriginal": "Saving Private Ryan",
+    "tipo": "Película",
+    "anio": 1998,
+    "generos": [
+      "War",
+      "Drama",
+      "History"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/857?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/857?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "braveheart-1995-197",
+    "titulo": "Braveheart",
+    "tituloOriginal": "Braveheart",
+    "tipo": "Película",
+    "anio": 1995,
+    "generos": [
+      "History",
+      "Drama",
+      "War",
+      "Action"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/or1gBugydmjToAEq7OZY0owwFk.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/197?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/197?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-sixth-sense-1999-745",
+    "titulo": "The Sixth Sense",
+    "tituloOriginal": "The Sixth Sense",
+    "tipo": "Película",
+    "anio": 1999,
+    "generos": [
+      "Mystery",
+      "Thriller",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/vOyfUXNFSnaTk7Vk5AjpsKTUWsu.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/745?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/745?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "memento-2000-77",
+    "titulo": "Memento",
+    "tituloOriginal": "Memento",
+    "tipo": "Película",
+    "anio": 2000,
+    "generos": [
+      "Mystery",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/77?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/77?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "whiplash-2014-244786",
+    "titulo": "Whiplash",
+    "tituloOriginal": "Whiplash",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Drama",
+      "Music",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/244786?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/244786?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "parasite-2019-496243",
+    "titulo": "Parasite",
+    "tituloOriginal": "Parasite",
+    "tipo": "Película",
+    "anio": 2019,
+    "generos": [
+      "Comedy",
+      "Thriller",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/496243?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/496243?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-boy-and-the-heron-2023-508883",
+    "titulo": "The Boy and the Heron",
+    "tituloOriginal": "The Boy and the Heron",
+    "tipo": "Película",
+    "anio": 2023,
+    "generos": [
+      "Animation",
+      "Fantasy",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/4GKye5dR4uJyYbcyTveSue1gATD.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/508883?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/508883?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
   }
 ]
