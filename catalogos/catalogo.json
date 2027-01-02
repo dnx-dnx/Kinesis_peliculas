@@ -7882,5 +7882,511 @@
     "url": "https://cineflix.click/embed/movie/809?lang=es&audio=es-419",
     "embedUrl": "https://cineflix.click/embed/movie/809?lang=es&audio=es-419",
     "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "kung-fu-panda-2008-9502",
+    "titulo": "Kung Fu Panda",
+    "tituloOriginal": "Kung Fu Panda",
+    "tipo": "Película",
+    "anio": 2008,
+    "generos": [
+      "Action",
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/9502?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/9502?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "kung-fu-panda-2-2011-49444",
+    "titulo": "Kung Fu Panda 2",
+    "tituloOriginal": "Kung Fu Panda 2",
+    "tipo": "Película",
+    "anio": 2011,
+    "generos": [
+      "Animation",
+      "Family",
+      "Comedy",
+      "Action"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/49444?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/49444?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "kung-fu-panda-3-2016-140300",
+    "titulo": "Kung Fu Panda 3",
+    "tituloOriginal": "Kung Fu Panda 3",
+    "tipo": "Película",
+    "anio": 2016,
+    "generos": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/oajNi4Su39WAByHI6EONu8G8HYn.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/140300?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/140300?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "kung-fu-panda-4-2024-1011985",
+    "titulo": "Kung Fu Panda 4",
+    "tituloOriginal": "Kung Fu Panda 4",
+    "tipo": "Película",
+    "anio": 2024,
+    "generos": [
+      "Animation",
+      "Comedy",
+      "Adventure",
+      "Action",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1011985?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1011985?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "madagascar-2005-953",
+    "titulo": "Madagascar",
+    "tituloOriginal": "Madagascar",
+    "tipo": "Película",
+    "anio": 2005,
+    "generos": [
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/zMpJY5CJKUufG9OTw0In4eAFqPX.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/953?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/953?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "madagascar-escape-2-africa-2008-10527",
+    "titulo": "Madagascar: Escape 2 Africa",
+    "tituloOriginal": "Madagascar: Escape 2 Africa",
+    "tipo": "Película",
+    "anio": 2008,
+    "generos": [
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/agRbLOHgN46TQO4YdKR462iR7To.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/10527?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/10527?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "penguins-of-madagascar-2014-270946",
+    "titulo": "Penguins of Madagascar",
+    "tituloOriginal": "Penguins of Madagascar",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Family",
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/dXbpNrPDZDMEbujFoOxmMNQVMHa.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/270946?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/270946?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "how-to-train-your-dragon-2010-10191",
+    "titulo": "How to Train Your Dragon",
+    "tituloOriginal": "How to Train Your Dragon",
+    "tipo": "Película",
+    "anio": 2010,
+    "generos": [
+      "Fantasy",
+      "Adventure",
+      "Animation",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/5MfK01Jpx6at2Q0bIxtwE6Cigmh.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/10191?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/10191?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "how-to-train-your-dragon-2-2014-82702",
+    "titulo": "How to Train Your Dragon 2",
+    "tituloOriginal": "How to Train Your Dragon 2",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Fantasy",
+      "Action",
+      "Adventure",
+      "Animation",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/d13Uj86LdbDLrfDoHR5aDOFYyJC.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/82702?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/82702?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "despicable-me-2010-20352",
+    "titulo": "Despicable Me",
+    "tituloOriginal": "Despicable Me",
+    "tipo": "Película",
+    "anio": 2010,
+    "generos": [
+      "Animation",
+      "Comedy",
+      "Crime",
+      "Science Fiction",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/b1BT309QWjtFUlJPLmXmrcHOWEL.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/20352?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/20352?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "despicable-me-2-2013-93456",
+    "titulo": "Despicable Me 2",
+    "tituloOriginal": "Despicable Me 2",
+    "tipo": "Película",
+    "anio": 2013,
+    "generos": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Science Fiction"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/5Fh4NdoEnCjCK9wLjdJ9DJNFl2b.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/93456?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/93456?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "despicable-me-3-2017-324852",
+    "titulo": "Despicable Me 3",
+    "tituloOriginal": "Despicable Me 3",
+    "tipo": "Película",
+    "anio": 2017,
+    "generos": [
+      "Action",
+      "Animation",
+      "Comedy",
+      "Family",
+      "Adventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/e72KCMHNkbZ6USRJmABeqwmaJ5n.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/324852?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/324852?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "minions-2015-211672",
+    "titulo": "Minions",
+    "tituloOriginal": "Minions",
+    "tipo": "Película",
+    "anio": 2015,
+    "generos": [
+      "Family",
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/dr02BdCNAUPVU07aOodwPYv6HCf.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/211672?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/211672?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "minions-the-rise-of-gru-2022-438148",
+    "titulo": "Minions: The Rise of Gru",
+    "tituloOriginal": "Minions: The Rise of Gru",
+    "tipo": "Película",
+    "anio": 2022,
+    "generos": [
+      "Animation",
+      "Comedy",
+      "Crime",
+      "Science Fiction",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/4dBDk1LPdvdhcZdjQBmdXwiVKUA.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/438148?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/438148?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "sing-2016-335797",
+    "titulo": "Sing",
+    "tituloOriginal": "Sing",
+    "tipo": "Película",
+    "anio": 2016,
+    "generos": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Music"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/rwopfpHqPCYBSgBuZwkaXXqHp14.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/335797?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/335797?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-secret-life-of-pets-2016-328111",
+    "titulo": "The Secret Life of Pets",
+    "tituloOriginal": "The Secret Life of Pets",
+    "tipo": "Película",
+    "anio": 2016,
+    "generos": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Adventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/g3Hms6AE174doeGR1gz5zX5sVsv.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/328111?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/328111?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "puss-in-boots-the-last-wish-2022-315162",
+    "titulo": "Puss in Boots: The Last Wish",
+    "tituloOriginal": "Puss in Boots: The Last Wish",
+    "tipo": "Película",
+    "anio": 2022,
+    "generos": [
+      "Animation",
+      "Adventure",
+      "Fantasy",
+      "Comedy",
+      "Family"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/kuf6dutpsT0vSVehic3EZIqkOBt.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/315162?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/315162?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "fight-club-1999-550",
+    "titulo": "Fight Club",
+    "tituloOriginal": "Fight Club",
+    "tipo": "Película",
+    "anio": 1999,
+    "generos": [
+      "Drama",
+      "Thriller"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/550?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/550?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-green-mile-1999-497",
+    "titulo": "The Green Mile",
+    "tituloOriginal": "The Green Mile",
+    "tipo": "Película",
+    "anio": 1999,
+    "generos": [
+      "Fantasy",
+      "Drama",
+      "Crime"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/497?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/497?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-truman-show-1998-37165",
+    "titulo": "The Truman Show",
+    "tituloOriginal": "The Truman Show",
+    "tipo": "Película",
+    "anio": 1998,
+    "generos": [
+      "Comedy",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/37165?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/37165?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "a-beautiful-mind-2001-453",
+    "titulo": "A Beautiful Mind",
+    "tituloOriginal": "A Beautiful Mind",
+    "tipo": "Película",
+    "anio": 2001,
+    "generos": [
+      "Drama",
+      "Romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/rEIg5yJdNOt9fmX4P8gU9LeNoTQ.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/453?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/453?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-pianist-2002-423",
+    "titulo": "The Pianist",
+    "tituloOriginal": "The Pianist",
+    "tipo": "Película",
+    "anio": 2002,
+    "generos": [
+      "Drama",
+      "War"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/423?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/423?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-grand-budapest-hotel-2014-120467",
+    "titulo": "The Grand Budapest Hotel",
+    "tituloOriginal": "The Grand Budapest Hotel",
+    "tipo": "Película",
+    "anio": 2014,
+    "generos": [
+      "Comedy",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/120467?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/120467?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-intouchables-2011-77338",
+    "titulo": "The Intouchables",
+    "tituloOriginal": "The Intouchables",
+    "tipo": "Película",
+    "anio": 2011,
+    "generos": [
+      "Drama",
+      "Comedy"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/1QU7HKgsQbGpzsJbJK4pAVQV9F5.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/77338?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/77338?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "a-walk-to-remember-2002-10229",
+    "titulo": "A Walk to Remember",
+    "tituloOriginal": "A Walk to Remember",
+    "tipo": "Película",
+    "anio": 2002,
+    "generos": [
+      "Drama",
+      "Romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/8lUYMvWdHA0Q0k5F76RQCeCBUkA.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/10229?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/10229?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-pursuit-of-happyness-2006-1402",
+    "titulo": "The Pursuit of Happyness",
+    "tituloOriginal": "The Pursuit of Happyness",
+    "tipo": "Película",
+    "anio": 2006,
+    "generos": [
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/lBYOKAMcxIvuk9s9hMuecB9dPBV.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/1402?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/1402?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "slumdog-millionaire-2008-12405",
+    "titulo": "Slumdog Millionaire",
+    "tituloOriginal": "Slumdog Millionaire",
+    "tipo": "Película",
+    "anio": 2008,
+    "generos": [
+      "Drama",
+      "Romance"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/5leCCi7ZF0CawAfM5Qo2ECKPprc.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/12405?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/12405?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "life-of-pi-2012-87827",
+    "titulo": "Life of Pi",
+    "tituloOriginal": "Life of Pi",
+    "tipo": "Película",
+    "anio": 2012,
+    "generos": [
+      "Adventure",
+      "Drama"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/iLgRu4hhSr6V1uManX6ukDriiSc.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/87827?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/87827?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
+  },
+  {
+    "id": "the-revenant-2015-281957",
+    "titulo": "The Revenant",
+    "tituloOriginal": "The Revenant",
+    "tipo": "Película",
+    "anio": 2015,
+    "generos": [
+      "Western",
+      "Drama",
+      "Adventure"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/ji3ecJphATlVgWNY0B0RVXZizdf.jpg",
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/281957?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/281957?lang=es&audio=es-419",
+    "nota": "Ficha y póster TMDB verificados. Disponibilidad de la fuente y reproducción individual no verificadas."
   }
 ]
