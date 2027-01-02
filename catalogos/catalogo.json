@@ -3431,5 +3431,39 @@
     "embedUrl": "https://cineflix.click/embed/movie/4348?lang=es&audio=es-419",
     "poster": "https://image.tmdb.org/t/p/w500/o8UhmEbWPHmTUxP0lMuCoqNkbB3.jpg",
     "nota": "Ficha y póster obtenidos de CineFlix. Enlace embed configurado para español latino; reproducción no verificada."
+  },
+  {
+    "id": "la-tumba-de-las-luciernagas-1988-12477",
+    "titulo": "La tumba de las luciérnagas",
+    "tituloOriginal": "Grave of the Fireflies",
+    "tipo": "Película",
+    "anio": 1988,
+    "generos": [
+      "Animación",
+      "Drama",
+      "Bélica"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/12477?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/12477?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/k9tv1rXZbOhH7eiCk378x61kNQ1.jpg",
+    "nota": "Ficha y póster verificados en CineFlix. Embed configurado en español latino; reproducción no verificada."
+  },
+  {
+    "id": "rashomon-1950-548",
+    "titulo": "Rashomon",
+    "tituloOriginal": "Rashomon",
+    "tipo": "Película",
+    "anio": 1950,
+    "generos": [
+      "Crimen",
+      "Drama",
+      "Misterio"
+    ],
+    "proveedor": "CineFlix",
+    "url": "https://cineflix.click/embed/movie/548?lang=es&audio=es-419",
+    "embedUrl": "https://cineflix.click/embed/movie/548?lang=es&audio=es-419",
+    "poster": "https://image.tmdb.org/t/p/w500/vL7Xw04nFMHwnvXRFCmYYAzMUvY.jpg",
+    "nota": "Ficha y póster verificados en CineFlix. Embed configurado en español latino; reproducción no verificada."
   }
 ]
